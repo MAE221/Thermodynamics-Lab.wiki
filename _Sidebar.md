@@ -1,1 +1,1 @@
-[Hi](https://mae221.github.io/Thermodynamics/)
+[Thermodynamics Home Page](https://mae221.github.io/Thermodynamics/)
