@@ -6,7 +6,9 @@
 ## Background:
 Dial thermometers contain a coil of bimetallic (made from 2 bonded metals that respond differently to heat) material connected to the indicator. As the coil heats up or cools down, the bimetallic strip coils tighter or looser, thus moving the indicator around the dial. The PASCO temperature sensor contains a standard 10kΩ at 25°C thermistor, a resistor whose resistance changes with its temperature. The temperature vs. resistance relationship for this particular thermistor is shown below:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Temp%20Resistance%20Graph%201.1a.png)
+
 _Taken from PASCO Stainless Steel Temperature Sensor Instruction Sheet_
+
 The thermistor is part of a voltage divider circuit, so the readout from the sensor is a voltage. You will explore the relationship between temperature and voltage in this experiment.
 ## Materials:
 -dial thermometer
