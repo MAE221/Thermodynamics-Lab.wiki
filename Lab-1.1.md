@@ -76,22 +76,26 @@ The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor m
 ## Procedure (Honeywell Sensor):
 Connect the Heat Engine to the Honeywell pressure sensor, and make sure the channel to which the pressure sensor is connected matches the channel selected in the VI. This sensor should be RSE.
 
-Set the piston at a height of about 20mm, then close the stopcock on the end of the tubing not connected to the pressure sensor to seal in the air. Make note of this starting point in a table. Start the VI.
+Set the piston at a height of about 30mm, then close the stopcock on the end of the tubing not connected to the pressure sensor to seal in the air. Start the VI and make note of the starting voltage.
 
-Gently place a mass on top of the piston. The piston should lower slightly. Record the new height of the piston, along with the mass you placed on top and the voltage readout from the VI.
+Gently place a mass on top of the piston. The piston should lower slightly. Record the total mass placed on top and the voltage readout from the VI.
 
-Keep adding masses and recording their mass, the new position of the piston, and the voltage readout in your table, until you have at least 5 data points.
+Keep adding masses and recording total mass and the voltage readout in your table, until you have at least 5 data points.
 
 Repeat the experiment 2-3 more times.
 
 ## Analysis (Honeywell Sensor):
 The diameter of the piston is 32.5mm. Use this to calculate the cross-sectional area (A) of the cylinder.
 
-Calculate the force pushing down on the piston at each data point due to the added mass using F = mg (where g = ~9.8m/s) and record it in your table next to its corresponding mass, piston height, and voltage.
+Calculate the force pushing down on the piston at each data point due to the added mass using F = mg (where g = ~9.8m/s) and record it in your table next to its corresponding mass and voltage.
+
+Subtract the initial voltage (from before any masses were placed on the piston) from each recorded voltage. You now have the change in voltage resulting from increasing the force.
 
 Use the equation P = F/A to calculate the gauge pressure (P) inside the piston at each point. NOTE: gauge pressure refers to the additional pressure, which is why you did not account for the mass of the air column above the piston also pushing down on it. In this experiment, you are calculating the difference between the outside pressure (atmospheric pressure) and the pressure after adding a mass.
 
-In MATLAB or Excel, make a plot of the calculated pressure vs. the recorded voltage, and fit a line to it to show you the relationship between the voltage and gauge pressure. The relationship should be linear.
+Your pressure will be in N/mm^2. 1 N/mm^2 is equivalent to 1 MPa. Convert your values to kPa.
+
+In MATLAB or Excel, make a plot of the calculated pressure vs. the recorded voltage, and fit a line to it to show you the relationship between the voltage and gauge pressure. The relationship should be linear. Record the equation of the trendline, as you will need it to convert from voltage to pressure in next week's lab.
 
 ## Procedure (PASCO Sensor):
 Set the PASCO Ideal Gas Law Syringe to a volume of 60ml and connect it to the PASCO pressure sensor. You can leave the temperature probe (mini stereo jack) unplugged.
