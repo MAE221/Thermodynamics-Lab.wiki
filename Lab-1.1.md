@@ -63,9 +63,11 @@ The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor m
 
 -set of masses (~20g increments)
 
--pressure cooker
+-PASCO Ideal Gas Law Syringe
 
 -LabView Analog 1Chan Graph VI
+
+-DIN receptacle to DIN plug cable
 
 -pre-wired trainer board
 
@@ -89,10 +91,26 @@ Use the equation P = F/A to calculate the gauge pressure (P) inside the piston a
 In MATLAB or Excel, make a plot of the calculated pressure vs. the recorded voltage, and fit a line to it to show you the relationship between the voltage and gauge pressure. The relationship should be linear.
 
 ## Procedure (PASCO Sensor):
-Make sure you select Differential from the dropdown menu.
+Set the PASCO Ideal Gas Law Syringe to a volume of 60ml and connect it to the PASCO pressure sensor. You can leave the temperature probe (mini stereo jack) unplugged.
+
+Use the DIN to DIN cable to connect the pressure sensor to the receptacle in the trainer board.
+
+Select the appropriate channel to which the pressure sensor is wired in the VI. Make sure you select Differential from the input configuration dropdown menu. Start the VI.
+
+Hold the base of the Syringe steady and push the plunger down until it bottoms out to 20ml. Hold it until you see the voltage flatten out, then let go and export your data to Excel or MATLAB (make note of the starting volume).
+
+Repeat this procedure starting at 50ml and 40ml. Also disconnect the Syringe completely, and record a short run where the pressure sensor is only exposed to the atmosphere. You will notice that the voltage at atmospheric pressure is slightly less than the voltage when the plunger is simply at rest--what might cause this discrepancy?
 
 ## Analysis (PASCO Sensor):
+In your data for starting volumes of 40, 50, and 60ml, identify a point at which the pressure has stabilized after the compression, and record the voltage. Also record the stable voltage at atmospheric pressure (when the sensor is left open to the air).
 
+By the Ideal Gas Law, it is clear that if you reduce the volume of a gas by a factor of _k_ and hold everything but pressure constant, the pressure will increase by that same factor of _k_. To calculate _k_ for each run, take the ratio of the starting volume to the final volume (20ml). If we assume that the initial pressure in the syringe before depressing the plunger was 1 atm, the _k_ factor gives you the pressure (in atm) after each compression.
+
+Plot the voltage of the final pressure against the _k_ of each run, and fit a line to it.
+
+Just like the Honeywell sensor, you should observe a linear relationship. In fact, the PASCO sensor is calibrated so that a pressure of 1 atm (~101 kPa) corresponds to 1V of pressure. This means that your value of _k_ should be very close to the voltage output of the pressure sensor. Is it?
+
+You will notice a slight discrepancy. This is due in part to the extra volume of air contained in the tubing connecting the Syringe to the pressure sensor, which means that your calculated _k_ values are slightly off. We will explore this extra volume more next week.
 
 # Lab 1.1c: Displacement
 ## Background:
