@@ -26,11 +26,8 @@ The thermistor is part of a voltage divider circuit, so the readout from the sen
 -NI DAQ board
 
 ## Procedure:
-Connect the PASCO temperature sensor to the receptor on the trainer board.
+Connect the PASCO temperature sensor to the receptor on the trainer board. Select the correct channel from the dropdown menu in the VI. The temperature sensor should be RSE (Reference Single Ended).
 
-Open the VI, go to the block diagram (Window->Show Block Diagram) and near the top left where it says I/O, choose “Single-Ended Inputs” from the dropdown menu. Make sure the channel to which you connect the sensor matches the index number on the left side of the “Index Array” block (in this photo, the index number is 0).
-
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/VI%20Input%201.1a.PNG)
 
 Fill the beaker about 1/3 of the way up with ice, and pour in a small amount of water. Place it on the hot plate, but do not turn the heat on. Place the dial thermometer inside the water, and verify that it reads 0°C (add more ice and stir until it does). 
 
@@ -75,7 +72,7 @@ The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor m
 -NI DAQ board
 
 ## Procedure (Honeywell Sensor):
-Connect the Heat Engine to the Honeywell pressure sensor, and make sure the channel to which the pressure sensor is connected matches the channel selected in the VI.
+Connect the Heat Engine to the Honeywell pressure sensor, and make sure the channel to which the pressure sensor is connected matches the channel selected in the VI. This sensor should be RSE.
 
 Set the piston at a height of about 20mm, then close the stopcock on the end of the tubing not connected to the pressure sensor to seal in the air. Make note of this starting point in a table. Start the VI.
 Gently place a mass on top of the piston. The piston should lower slightly. Record the new height of the piston, along with the mass you placed on top and the voltage readout from the VI.
@@ -92,6 +89,8 @@ Use the equation P = F/A to calculate the gauge pressure (P) inside the piston a
 In MATLAB or Excel, make a plot of the calculated pressure vs. the recorded voltage, and fit a line to it to show you the relationship between the voltage and gauge pressure. The relationship should be linear.
 
 ## Procedure (PASCO Sensor):
+Make sure you select Differential from the dropdown menu.
+
 ## Analysis (PASCO Sensor):
 
 
@@ -125,7 +124,7 @@ Connect the Heat Engine to the air canister, and close off the other end of the 
 
 Use binder clips to connect the IR sensor to the bottom of a ring stand clamp, then slide the clamp onto the ring stand and secure it so that the IR sensor is 12cm above the platform at the top of the cylinder.
 
-As above, make sure the VI has “Single-Ended Inputs” selected and the channel number matches the one to which the IR sensor is wired.
+As above, make sure the VI has the correct channels selected and is reading RSE.
 
 Start the VI.
 
