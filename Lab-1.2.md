@@ -39,7 +39,7 @@ Slide the displacement sensor onto the ring stand rod several inches above the G
 
 Connect the displacement sensor to the DAQ board, making note of the channel.
 
-Open the LabView VI and choose the correct input channels so that pressure is the y-axis and volume is the x-axis.
+Open the LabView VI and choose the correct input channels so that pressure is the y-axis and volume is the x-axis. Both channels should be RSE (Reference Single Ended).
 
 Place the air canister in the cold water. If the piston is at the bottom of the cylinder, disconnect one of the tubes and move the piston up until it rests around the 15-20mm mark, then reconnect the tube so that the piston remains around that position.
 
@@ -80,7 +80,7 @@ In this experiment, you will use the Ideal Gas Law Syringe to take simultaneous 
 -LabView Ideal Gas Law VI
 
 ## Procedure:
-Plug the DIN cable into the pressure sensor and the receptacle on the circuit board, and the temperature sensor jack into its receptor.
+Plug the DIN cable into the pressure sensor and the receptacle on the circuit board, and the temperature sensor jack into its receptor. Select the correct channels for temperature and pressure in the VI. Temperature should be RSE, but pressure should be Differential.
 
 Set the syringe plunger to a volume of 40 cc and connect the pressure sensor to the tubing. Record this volume as V1.
 
