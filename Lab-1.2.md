@@ -10,7 +10,7 @@ In this experiment, you will “build” a heat engine that can lift a mass betw
 As the temperature of the air trapped inside the canister, tubing, and cylinder is increased, the pressure inside the cylinder increases, which pushes up on the piston and results in an increase in volume until the pressure inside and outside the cylinder is equal. The volume in the cylinder will decrease as the air canister is moved into the cold reservoir and the trapped air cools.
 
 ## Materials:
--PASCO Heat Engine Gas Law Apparatus
+-PASCO Heat Engine Gas Law Apparatus (Fig. 1)
 
 -Air canister with rubber stopper and connecting tubing
 
@@ -27,6 +27,10 @@ As the temperature of the air trapped inside the canister, tubing, and cylinder 
 -set of masses (100 and 200g suggested)
 
 -bucket of hot (approx. 80°C) and cold (ice/water mix) water
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Heat%20Engine%201.1b.jpg)
+
+**Fig. 1: The PASCO Heat Engine.**
 
 ## Procedure:
 Slide the Gas Law Apparatus onto a ring stand rod and secure it at the bottom.
@@ -55,20 +59,22 @@ Quickly switch the air canister back into the hot water, and observe as the pist
 
 Stop the program and export your data.
 
-Repeat the process until you can generate a clean PV diagram with two isobaric and two isothermal curves. Your data should resemble the sample data below.
+Repeat the process until you can generate a clean PV diagram with two isobaric and two isothermal curves. Your data should resemble the sample data in Fig. 2.
 
 Perform a few more runs so that you have 4 total saved run for analysis. 
 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/PV%201.2a.png)
 
-_Adapted from PASCO Heat Engine/Gas Law Apparatus Manual_
+**Fig. 2: A sample PV diagram for this experiment.**
+
+_Adapted from PASCO Heat Engine/Gas Law Apparatus Manual [013-14788A]_
 
 # Lab 1.2b: Ideal Gas Law Apparatus Experiment
 ## Background:
 In this experiment, you will use the Ideal Gas Law Syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. The temperature is measured by a thermistor built into the base of the syringe, whose response time is approximately half a second.
 ## Materials:
--PASCO Ideal Gas Law Syringe
+-PASCO Ideal Gas Law Syringe (Fig. 3)
 
 -PASCO pressure sensor
 
@@ -78,6 +84,10 @@ In this experiment, you will use the Ideal Gas Law Syringe to take simultaneous 
 -NI DAQ board
 
 -LabView Ideal Gas Law VI
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Ideal%20Gas%20Apparatus%201.1b.jpg)
+
+**Fig. 3: The PASCO Ideal Gas Law Syringe.**
 
 ## Procedure:
 Plug the DIN cable into the pressure sensor and the receptacle on the circuit board, and the temperature sensor jack into its receptor. Select the correct channels for temperature and pressure in the VI. Temperature should be RSE, but pressure should be Differential.
@@ -90,9 +100,11 @@ Release the plunger, but continue collecting data until the plunger has returned
 
 Repeat the experiment 2 more times.
 
-Your data should resemble the sample data below.
+Your data should resemble the sample data in Fig. 4.
  
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Ideal%20Gas%201.2b.png)
+
+**Fig. 4: Sample temperature and pressure data for this experiment.**
 
 ## Analysis:
 ### Constant Temperature:
@@ -146,4 +158,4 @@ When you compress the syringe, both the temperature and the pressure go up. Afte
 
 When the plunger is released, what happens to the temperature? Why?
 
-_Adapted from PASCO Ideal Gas Law Apparatus Manual_
+_Adapted from PASCO Ideal Gas Law Apparatus Manual [012-08420A]_
