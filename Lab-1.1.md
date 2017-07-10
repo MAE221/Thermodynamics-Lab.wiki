@@ -11,7 +11,11 @@ Dial thermometers contain a coil of bimetallic (made from 2 bonded metals that r
 
 _Taken from PASCO Stainless Steel Temperature Sensor Instruction Sheet [012-08060C]_
 
-The thermistor is part of a voltage divider circuit, so the readout from the sensor is a voltage. You will explore the relationship between temperature and voltage in this experiment.
+The thermistor is part of a voltage divider circuit (Fig. 2), so the readout from the sensor is a voltage. You will explore the relationship between temperature and voltage in this experiment.
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermistor%20Circuit%20Diagram%201.1a.PNG)
+**Fig. 2: A voltage divider circuit for a thermistor.**
+
 ## Materials:
 -dial thermometer
 
@@ -61,11 +65,11 @@ The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor m
 
 -PASCO pressure sensor
 
--PASCO Heat Engine (Fig. 2)
+-PASCO Heat Engine (Fig. 3)
 
 -set of masses (~20g increments)
 
--PASCO Ideal Gas Law Syringe (Fig. 3)
+-PASCO Ideal Gas Law Syringe (Fig. 4)
 
 -LabView Analog 1Chan Graph VI
 
@@ -77,11 +81,11 @@ The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor m
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Heat%20Engine%201.1b.jpg)
 
-**Fig. 2: The PASCO Heat Engine.**
+**Fig. 3: The PASCO Heat Engine.**
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Ideal%20Gas%20Apparatus%201.1b.jpg)
 
-**Fig. 3: The PASCO Ideal Gas Law Syringe.**
+**Fig. 4: The PASCO Ideal Gas Law Syringe.**
 
 ## Procedure (Honeywell Sensor):
 Connect the Heat Engine to the Honeywell pressure sensor, and make sure the channel to which the pressure sensor is connected matches the channel selected in the VI. This sensor should be RSE.
@@ -136,7 +140,7 @@ The Infrared distance sensor emits an IR beam and then detects the angle at whic
 ## Materials:
 -Sharp IR distance sensor, 2-15cm
 
--PASCO Heat Engine Apparatus and air canister (Fig. 2)
+-PASCO Heat Engine Apparatus and air canister (Fig. 3)
 
 -pre-wired trainer board
 
