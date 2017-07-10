@@ -5,7 +5,7 @@
 
 # Lab 1.2a: PV Diagram/Heat Engine Experiment
 ## Background:
-In this experiment, you will “build” a heat engine that can lift a mass between 100 and 200g (this could be useful for lifting an apple from the processing conveyor belt onto the packing conveyor belt). This thermal engine will have a four-stage cycle in which it undergoes both expansion and compression and performs useful mechanical work by lifting small masses from one height to another. The heat engine consists of a hollow cylinder containing a graphite piston with a diameter of 32.5mm that can move up and down with minimal friction. It is connected by tubing to the air canister, which can be alternated between the hot and cold reservoirs in order to change the pressure, and thus the volume, in the cylinder.
+In this experiment, you will “build” a heat engine that can lift a mass between 100 and 200g (this could be useful for lifting an apple from the processing conveyor belt onto the packing conveyor belt). This thermal engine will have a four-stage cycle in which it undergoes both expansion and compression and performs useful mechanical work by lifting small masses from one height to another. The heat engine consists of a hollow cylinder containing a graphite piston with a diameter of 32.5mm that can move up and down with minimal friction. It is connected by tubing to the air canister, which can be alternated between the hot and cold reservoirs in order to change the pressure, and thus the volume, in the cylinder. The pressure is recorded by a Honeywell sensor identical to the one you calibrated last week that has been installed in the base of the Heat Engine Apparatus.
 ## Thermodynamics at Work:
 As the temperature of the air trapped inside the canister, tubing, and cylinder is increased, the pressure inside the cylinder increases, which pushes up on the piston and results in an increase in volume until the pressure inside and outside the cylinder is equal. The volume in the cylinder will decrease as the air canister is moved into the cold reservoir and the trapped air cools.
 
@@ -14,7 +14,7 @@ As the temperature of the air trapped inside the canister, tubing, and cylinder 
 
 -Air canister with rubber stopper and connecting tubing
 
--Honeywell diaphragm pressure sensor
+-Honeywell diaphragm pressure sensor (connected to Heat Engine)
 
 -volume (displacement) IR sensor
 
