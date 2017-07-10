@@ -14,6 +14,7 @@ _Taken from PASCO Stainless Steel Temperature Sensor Instruction Sheet [012-0806
 The thermistor is part of a voltage divider circuit (Fig. 2), so the readout from the sensor is a voltage. You will explore the relationship between temperature and voltage in this experiment.
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermistor%20Circuit%20Diagram%201.1a.PNG)
+
 **Fig. 2: A voltage divider circuit for a thermistor.**
 
 ## Materials:
