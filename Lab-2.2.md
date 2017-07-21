@@ -53,4 +53,42 @@ Now that you have all the parameters, you can solve for the specific heat (C) of
 
 # Lab 2.2b: Pressure Cooker Experiment
 
+## Background:
+
+## Materials:
+-pressure cooker with pressure relief port cap
+
+-4 masses
+
+-pressure transducer (mounted on pressure cooker)
+
+-hot plate
+
+-thermocouple
+
+-NI DAQ board
+
+-LabView Pressure Cooker VI
+
+-safety glasses
+
+-tongs
+
+## Procedure:
+Fill the pressure cooker with about 1 inch of water and place it on the hot plate. Do not turn the hot plate on.
+
+Plug the pressure transducer and thermocouple into the DAQ board. Select the appropriate channels on the VI. The thermocouple should be Differential, while the pressure transducer will be RSE.
+
+Remove the pressure relief port cap from the pressure cooker.
+
+Turn on the hot plate and start the VI. Wait until the water starts to boil (should be at 100°C). You will see the temperature graph flatten out, as the heat energy from the hot plate is used to vaporize the water rather than to continue increasing its temperature.
+
+Use the tongs to carefully place the cap back on the pressure relief port. **Do not remove the cap until the water has cooled after you have finished the experiment.**
+
+You should see the pressure increase. The temperature will once again start to rise, until the water reaches its new boiling point and the graph flattens out once again.
+
+Once the water is boiling again, use the tongs to carefully place a mass on top of the cap. Repeat this process until you have used all four masses.
+
+When you are finished, turn the hot plate off.
+
 # Lab 2.2c: Indium Experiment
