@@ -4,7 +4,7 @@
 3)	Learn to capture and plot data, fit a curve using at least 4 data points
 # Lab 1.1a: Temperature
 ## Background:
-Dial thermometers contain a coil of bimetallic (made from 2 bonded metals that respond differently to heat) material connected to the indicator. As the coil heats up or cools down, the bimetallic strip coils tighter or looser, thus moving the indicator around the dial. The PASCO temperature sensor contains a standard 10kΩ at 25°C thermistor, a resistor whose resistance changes with its temperature. The temperature vs. resistance relationship for this particular thermistor is shown in Fig. 1:
+Dial thermometers contain a coil of bimetallic (made from 2 bonded metals that respond differently to heat) material connected to the indicator. As the coil heats up or cools down, the bimetallic strip coils tighter or looser, thus moving the indicator around the dial. The PASCO temperature sensor contains a standard 10kΩ at 25°C thermistor, a resistor whose resistance changes with its temperature. The temperature vs. resistance relationship for this particular thermistor is shown in Fig. 1:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Temp%20Resistance%20Graph%201.1a.png)
 
 **Fig. 1: The Temperature vs. Resistance graph for this thermistor.**
@@ -45,11 +45,11 @@ Turn on the hot plate, and begin heating the water up to 100°C (boiling). Recor
 Repeat the experiment at least twice more.
 
 ## Analysis:
-Plot your data points in MATLAB or Excel, and fit a curve to them. You will notice that the temperature and voltage do not have a linear relationship, but rather that they will form a curve similar to the temperature vs. resistance curve (Fig. 1). This is because the 10kΩ thermistor’s resistance (Rt) and the voltage output (Vout) are proportional. They are related by the equation
+Plot your data points in MATLAB or Excel, and fit a curve to them. You will notice that the temperature and voltage do not have a linear relationship, but rather that they will form a curve similar to the temperature vs. resistance curve (Fig. 1). This is because the 10kΩ thermistor’s resistance (Rt) and the voltage output (Vout) are proportional. They are related by the equation
 
 Rt = Vout*Rref/(Vin-Vout)
 
-where Vin is the reference voltage, 10VDC, and Rref is 13kΩ. We can use the Steinhart-Hart equation to convert from resistance to temperature. The equation takes the form
+where Vin is the reference voltage, 10VDC, and Rref is 13kΩ. We can use the Steinhart-Hart equation to convert from resistance to temperature. The equation takes the form
 
 T(°C) = 1/(a + b*ln(R10) + c*ln(R10)^2 + d*ln(R10)^3) – 273.15
 
@@ -141,37 +141,25 @@ The Infrared distance sensor emits an IR beam and then detects the angle at whic
 ## Materials:
 -Sharp IR distance sensor, 4-30cm
 
--PASCO Heat Engine Apparatus and air canister (Fig. 3)
+-PASCO Heat Engine Apparatus (Fig. 3)
 
 -pre-wired trainer board
 
 -NI DAQ board
 
--hot plate
-
--beaker
-
 -LabView Analog 1Chan Graph VI
 
 ## Procedure:
-Fill the beaker about 1/3 of the way up with water, and set it on the hot plate. Do not turn the hot plate on.
 
-Slide the heat engine onto the ring stand and secure it at the base.
+Slide the heat engine onto the ring stand and secure it at the base. Leave the pressure port open to the air.
 
-Place the air canister in the water. Line up the piston in the heat engine so that it reads 0mm.
-
-Connect the Heat Engine to the air canister, and close off the other end of the tubing with the stopcock.
-
-Slide the IR sensor onto the ring stand so that it is 12cm above the platform at the top of the cylinder.
+Slide the IR sensor onto the ring stand so that it is 11cm above the platform at the top of the cylinder.
 
 As above, make sure the VI has the correct channels selected and is reading RSE.
 
 Start the VI.
 
-Record the reading on the cylinder (should be 0mm) and the voltage reading on the digital display of the VI. Turn on the hot plate. As the air trapped in the canister, tubing, and cylinder heats up, it will expand and cause the piston to rise.
+Starting at 0mm, manually move the piston upwards and lock it in place using the screw at the top and then record the displacement (written on the side of the cylinder) and the voltage reading from the distance sensor. Collect at least 5 data points.
 
-Record at least 4 more data points (reading from cylinder graduations and IR sensor) as the water continues to heat up and the piston rises.
-
-Repeat the experiment 2-3 more times.
 ## Analysis:
 Plot your data on a voltage (IR sensor) vs. distance (cylinder readings) graph in Excel or MATLAB and find a best-fit line to show the relationship between the two. This will allow you to calibrate your IR sensor.
