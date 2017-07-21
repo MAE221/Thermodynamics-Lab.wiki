@@ -136,10 +136,10 @@ You will notice a slight discrepancy. This is due in part to the extra volume of
 
 # Lab 1.1c: Displacement
 ## Background:
-The Infrared distance sensor emits an IR beam and then detects the angle at which the light is reflected back to it. The changes in angle allow the sensor to calculate how far away the object is. This IR sensor detects the distance of objects moving between 2 and 15cm of the sensor. The heat engine cylinder has graduations along the side to show the height of the piston relative to the base of the cylinder, and the piston can be displaced up to 8.5cm.
+The Infrared distance sensor emits an IR beam and then detects the angle at which the light is reflected back to it. The changes in angle allow the sensor to calculate how far away the object is. This IR sensor detects the distance of objects moving between 4 and 30cm of the sensor. The heat engine cylinder has graduations along the side to show the height of the piston relative to the base of the cylinder, and the piston can be displaced up to 7.5cm.
 
 ## Materials:
--Sharp IR distance sensor, 2-15cm
+-Sharp IR distance sensor, 4-30cm
 
 -PASCO Heat Engine Apparatus and air canister (Fig. 3)
 
@@ -162,13 +162,13 @@ Place the air canister in the water. Line up the piston in the heat engine so th
 
 Connect the Heat Engine to the air canister, and close off the other end of the tubing with the stopcock.
 
-Use binder clips to connect the IR sensor to the bottom of a ring stand clamp, then slide the clamp onto the ring stand and secure it so that the IR sensor is 12cm above the platform at the top of the cylinder.
+Slide the IR sensor onto the ring stand so that it is 12cm above the platform at the top of the cylinder.
 
 As above, make sure the VI has the correct channels selected and is reading RSE.
 
 Start the VI.
 
-Record the reading on the cylinder (should be 0) and the reading on the digital display of the VI. Turn on the hot plate. As the air trapped in the canister, tubing, and cylinder heats up, it will expand and cause the piston to rise.
+Record the reading on the cylinder (should be 0mm) and the voltage reading on the digital display of the VI. Turn on the hot plate. As the air trapped in the canister, tubing, and cylinder heats up, it will expand and cause the piston to rise.
 
 Record at least 4 more data points (reading from cylinder graduations and IR sensor) as the water continues to heat up and the piston rises.
 
