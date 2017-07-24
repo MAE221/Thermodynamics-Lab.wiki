@@ -91,4 +91,18 @@ Once the water is boiling again, use the tongs to carefully place a mass on top 
 
 When you are finished, turn the hot plate off.
 
+## Analysis:
+Graph the data you collected and compare it to the vapor pressure vs. temperature graph (Fig. 1).
+
+![](https://www.chem.purdue.edu/gchelp/liquids/vpvst.gif)
+
+** Fig. 1: A vapor pressure vs. temperature graph for water.**
+
+_Taken from chem.purdue.edu_
+
 # Lab 2.2c: Indium Experiment
+## Background:
+## Materials:
+## Procedure:
+## Analysis:
+## Error:
