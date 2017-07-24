@@ -89,10 +89,10 @@ You should see the pressure increase. The temperature will once again start to r
 
 Once the water is boiling again, use the tongs to carefully place a mass on top of the cap. Repeat this process until you have used all four masses.
 
-When you are finished, turn the hot plate off.
+When you are finished, stop the VI, export your data, and turn the hot plate off.
 
 ## Analysis:
-Graph the data you collected and compare it to the vapor pressure vs. temperature graph (Fig. 1).
+For each plateau in temperature (i.e., each new boiling point), record the temperature and corresponding pressure. Plot these points and identify the slope between consecutive points, and compare your data to the vapor pressure vs. temperature graph in Fig. 1.
 
 ![](https://www.chem.purdue.edu/gchelp/liquids/vpvst.gif)
 
