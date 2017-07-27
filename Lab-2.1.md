@@ -9,20 +9,34 @@
 ## Background:
 A strain gauge is an instrument used to measure the static deformation of a material. It consists of a grid of thin wire deposited on a thin flexible insulating backing. The backing is stuck onto a material (e.g., a metal beam), so that as the beam deforms, the grid deforms with it. The deformation results in a change in resistance in the wire, since its length and cross-sectional area will change as it is stretched or compressed. This change in resistance can then be measured using a voltage divider. The changes in resistance are extremely small.
 
-The pattern of the grid means that while the gauge is sensitive to strain in the direction that the wires run, it is fairly insensitive to lateral strain across the gauge. Typical gauge resistances (unstrained) are 120, 350, 600 or 700 ohms. A magnified strain gauge is shown in Fig. 1.
+The pattern of the grid means that while the gauge is sensitive to strain in the direction that the wires run, it is fairly insensitive to lateral strain across the gauge. Typical gauge resistances (unstrained) are 120, 350, 600 or 700 ohms. A magnified strain gauge is shown in Fig. 1, and the configuration we will be using is shown in Fig. 2.
 
 ![](https://ueidaq.files.wordpress.com/2013/08/strain-gauge-figure1.jpg)
 
 **Fig. 1: A magnified strain gauge.**
 
+![](http://www.ni.com/cms/images/devzone/tut/full_bridge_1.gif)
+
+**Fig. 2: The strain gauge configuration on the steel beam.**
+_Taken from National Instruments_
+
 **INSERT BACKGROUND INFO ABOUT WHEATSTONE BRIDGES**
+
+Fig. 3 shows a Wheatstone bridge circuit diagram. This is how the four strain gauges need to be set up.
+
+![](http://www.ni.com/cms/images/devzone/tut/wheatstone2.png)
+
+**Fig. 3: A Wheatstone bridge.**
+
+_Taken from National Instruments_
+
 
 **INSERT Vout EQUATION**
 
 You will see from the equation that if the resistance of the strain gauge were to change from, say, 350 Ohms to 349 Ohms, it would only make a very small difference in the voltage output. As a result, we need to amplify the signal in order to see significant voltage changes. We could use an external amplifier, but the DAQ board we are using has a built-in amplifier that is activated for strain gauges.
 
 ## Materials:
--strain gauge mounted to a steel beam
+-4 strain gauges mounted to a steel beam
 
 -power supply
 
