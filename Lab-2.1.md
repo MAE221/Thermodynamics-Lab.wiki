@@ -1,12 +1,15 @@
 # Objectives
 1) Understand and build Wheatstone bridges
+
 2) Use strain gauges to measure the deformation of a beam under load
+
 3) Use a thermocouple to measure temperature
-4) Use a common Instrumentation Amplifier to collect data
+
 # Lab 2.1a: Strain Gauge
 ## Background:
 A strain gauge is an instrument used to measure the static deformation of a material. It consists of a grid of thin wire deposited on a thin flexible insulating backing. The backing is stuck onto a material (e.g., a metal beam), so that as the beam deforms, the grid deforms with it. The deformation results in a change in resistance in the wire, since its length and cross-sectional area will change as it is stretched or compressed. This change in resistance can then be measured using a voltage divider. The changes in resistance are extremely small.
-Typical gauge resistances (unstrained) are 120, 350, 600 or 700 ohms. A magnified strain gauge is shown in Fig. 1.
+
+The pattern of the grid means that while the gauge is sensitive to strain in the direction that the wires run, it is fairly insensitive to lateral strain across the gauge. Typical gauge resistances (unstrained) are 120, 350, 600 or 700 ohms. A magnified strain gauge is shown in Fig. 1.
 
 ![](https://ueidaq.files.wordpress.com/2013/08/strain-gauge-figure1.jpg)
 
