@@ -18,6 +18,7 @@ The pattern of the grid means that while the gauge is sensitive to strain in the
 ![](http://www.ni.com/cms/images/devzone/tut/full_bridge_1.gif)
 
 **Fig. 2: The strain gauge configuration on the steel beam.**
+
 _Taken from National Instruments_
 
 **INSERT BACKGROUND INFO ABOUT WHEATSTONE BRIDGES**
