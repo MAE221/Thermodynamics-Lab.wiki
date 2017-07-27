@@ -5,7 +5,7 @@
 4) Use a common Instrumentation Amplifier to collect data
 # Lab 2.1a: Strain Gauge
 ## Background:
-A strain gauge is an instrument used to measure the static deformation of a material. It consists of a grid of thin wire deposited on a thin flexible insulating backing. The backing is stuck onto a material (e.g., a metal beam), so that as the beam deforms, the grid deforms with it. The deformation results in a change in resistance in the wire, since its length and cross-sectional area will change as it is stretched or compressed. This change in resistance can then be measured using a voltage divider.
+A strain gauge is an instrument used to measure the static deformation of a material. It consists of a grid of thin wire deposited on a thin flexible insulating backing. The backing is stuck onto a material (e.g., a metal beam), so that as the beam deforms, the grid deforms with it. The deformation results in a change in resistance in the wire, since its length and cross-sectional area will change as it is stretched or compressed. This change in resistance can then be measured using a voltage divider. The changes in resistance are extremely small.
 Typical gauge resistances (unstrained) are 120, 350, 600 or 700 ohms. A magnified strain gauge is shown in Fig. 1.
 
 ![](https://ueidaq.files.wordpress.com/2013/08/strain-gauge-figure1.jpg)
@@ -14,8 +14,27 @@ Typical gauge resistances (unstrained) are 120, 350, 600 or 700 ohms. A magnifie
 
 **INSERT BACKGROUND INFO ABOUT WHEATSTONE BRIDGES**
 
+**INSERT Vout EQUATION**
+
+You will see from the equation that if the resistance of the strain gauge were to change from, say, 350 Ohms to 349 Ohms, it would only make a very small difference in the voltage output. As a result, we need to amplify the signal in order to see significant voltage changes. We could use an external amplifier, but the DAQ board we are using has a built-in amplifier that is activated for strain gauges.
+
 ## Materials:
+-strain gauge mounted to a steel beam
+
+-power supply
+
+-NI DAQ board
+
+-set of hanging masses
+
+
 ## Procedure:
+Take a strain gauge and ensure that it is wired correctly, using the Wheatstone bridge for reference. It should be connected to both the power supply (5V) and the DAQ board.
+
+Clamp the strain gauge to the table. Make sure that it is clamped all the way up to the table's edge, so that the pivot point is right along the corner of the table.
+
+Begin recording data. Hang masses from the hole in the steel beam and record the total mass and the change in output voltage from the strain gauge.
+
 # Lab 2.1b: Thermocouple
 ## Background:
 A thermocouple is a temperature measurement sensor consisting of two dissimilar metals joined together at one end (junction) that produces a small thermoelectric voltage. A change in that voltage is interpreted as a change in temperature. The thermocouple is not a linear sensor, but instead a Direct Polynomial is used when converting μV to °C and Inverse Polynomial converting °C to μV. 
