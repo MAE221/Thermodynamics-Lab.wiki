@@ -96,7 +96,7 @@ For each plateau in temperature (i.e., each new boiling point), record the tempe
 
 ![](https://www.chem.purdue.edu/gchelp/liquids/vpvst.gif)
 
-** Fig. 1: A vapor pressure vs. temperature graph for water.**
+**Fig. 1: A vapor pressure vs. temperature graph for water.**
 
 _Taken from chem.purdue.edu_
 
