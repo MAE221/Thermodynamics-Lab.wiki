@@ -112,6 +112,7 @@ _Taken from chem.purdue.edu_
 -NI DAQ board
 
 -Phase Change MX LabView VI
+
 ## Procedure:
 Hang the brass crucible filled with indium from a ring stand so that it rests about 2mm above the surface of the hot plate.
 
@@ -122,6 +123,14 @@ Open up the Phase Change MX Vi and press run, then turn on the hot plate. Watch 
 Let it continue to rise until the first time the program blinks the "OVER TEMPERATURE" warning, then remove the hot plate from below the crucible and turn it off.
 
 Allow the indium to cool, once again reaching a plateau in temperature and then beginning to drop again. You can stop recording data once it has dropped several degrees below the plateau.
+
+Your data should resemble the sample data in Fig. 2.
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/indium.JPG)
+
+**Fig. 2: The temperature vs. time graph showing the melting point of indium.**
+
+
 
 ## Analysis:
 ## Error:
