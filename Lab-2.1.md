@@ -73,4 +73,31 @@ This situation can be remedied in one of two ways. An electronic compensator can
 
 
 ## Materials:
+-thermocouple
+
+-ice bath in thermos
+
+-NI DAQ board
+
+-LabView Thermocouple VI
+
+-beaker
+
+-hot plate
+
+-dial thermometer
+
 ## Procedure:
+
+Fill the beaker about halfway up with water and place it on the hot plate.
+
+Put both the thermocouple (one end) and the dial thermometer into the water.
+
+Put the second end of the thermocouple inside the ice bath.
+
+Plug the thermocouple into the DAQ board and select the correct channel in the VI. Make sure the CJC is set to 0,
+
+Turn on the hot plate and start the VI. As the water heats up, record the reading on the dial thermometer (°C) and from the thermocouple (Volts). Take several data points as the water continues to heat up.
+
+## Analysis:
+Plot your data points and fit a line to them. This will allow you to see the temperature/voltage correspondence of a type T thermocouple. This should be similar to the curve shown in Fig. 4.
