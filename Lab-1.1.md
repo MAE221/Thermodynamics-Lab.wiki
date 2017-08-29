@@ -33,16 +33,16 @@ The thermistor is part of a voltage divider circuit (Fig. 2), so the readout fro
 -NI DAQ board
 
 ## Procedure:
-Connect the PASCO temperature sensor to the receptor on the trainer board. Select the correct channel from the dropdown menu in the VI. The temperature sensor should be RSE (Reference Single Ended).
+Connect the PASCO temperature sensor to the receptor on the trainer board. Connect channel 1 on the trainer board to the Analog Input channel 0 on the DAQ. Select the correct DAQ channel from the dropdown menu in the VI. The temperature sensor should be RSE (Reference Single Ended).
 
 
-Fill the beaker about 1/3 of the way up with ice, and pour in a small amount of water. Place it on the hot plate, but do not turn the heat on. Place the dial thermometer inside the water, and verify that it reads 0°C (add more ice and stir until it does). 
+Fill the beaker about 1/3 of the way up with ice, and pour in a small amount of deionized water. Place it on the hot plate, but do not turn the heat on. Place the dial thermometer inside the water, and verify that it reads 0°C (add more ice and stir until it does). 
 
-Place the PASCO sensor inside the water as well, run the VI, and record the voltage reading and the dial thermometer reading (should be 0°C) in a table.
+Place the PASCO sensor inside the water as well, run the VI, and record the voltage reading and the dial thermometer reading (should be 0°C) in a table. At least 2" of the PASCO sensor should be submerged for accurate readings.
 
-Turn on the hot plate, and begin heating the water up to 100°C (boiling). Record the temperature from the dial thermometer and the corresponding voltage from the PASCO sensor at a minimum of two more points (the more the better) between 0 and 100°C, and then record the readings at 100°C.
+Turn on the hot plate, and begin heating the water up to 100°C (boiling). Record the temperature from the dial thermometer and the corresponding voltage from the PASCO sensor at a minimum of ten points (the more the better), including the readings at 0°C and 100°C. While the water is boiling, begin experiments 1.1b and 1.1c.
 
-Repeat the experiment at least twice more.
+Repeat the experiment at least twice more. 
 
 ## Analysis:
 Plot your data points in MATLAB or Excel, and fit a curve to them. You will notice that the temperature and voltage do not have a linear relationship, but rather that they will form a curve similar to the temperature vs. resistance curve (Fig. 1). This is because the 10kΩ thermistor’s resistance (Rt) and the voltage output (Vout) are proportional. They are related by the equation
@@ -89,9 +89,9 @@ The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor m
 **Fig. 4: The PASCO Ideal Gas Law Syringe.**
 
 ## Procedure (Honeywell Sensor):
-Connect the Heat Engine to the Honeywell pressure sensor, and make sure the channel to which the pressure sensor is connected matches the channel selected in the VI. This sensor should be RSE.
+Set the piston of the Heat Engine at a height of about 30mm, and connect the Heat Engine to the Honeywell pressure sensor to seal in the air. Make sure the channel to which the pressure sensor is connected matches the channel selected in the VI. This sensor should be RSE.
 
-Set the piston at a height of about 30mm, then close the stopcock on the end of the tubing not connected to the pressure sensor to seal in the air. Start the VI and make note of the starting voltage.
+Start the VI and make note of the starting voltage.
 
 Gently place a mass on top of the piston. The piston should lower slightly. Record the total mass placed on top and the voltage readout from the VI.
 
@@ -139,7 +139,7 @@ You will notice a slight discrepancy. This is due in part to the extra volume of
 The Infrared distance sensor emits an IR beam and then detects the angle at which the light is reflected back to it. The changes in angle allow the sensor to calculate how far away the object is. This IR sensor detects the distance of objects moving between 4 and 30cm of the sensor. The heat engine cylinder has graduations along the side to show the height of the piston relative to the base of the cylinder, and the piston can be displaced up to 7.5cm.
 
 ## Materials:
--Sharp IR distance sensor, 4-30cm
+-Sharp IR distance sensor, 7-30cm
 
 -PASCO Heat Engine Apparatus (Fig. 3)
 
@@ -153,7 +153,9 @@ The Infrared distance sensor emits an IR beam and then detects the angle at whic
 
 Slide the heat engine onto the ring stand and secure it at the base. Leave the pressure port open to the air.
 
-Slide the IR sensor onto the ring stand so that it is 11cm above the platform at the top of the cylinder.
+Slide the IR sensor onto the ring stand so that it is 18cm above the platform at the top of the cylinder.
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Heat%20Engine%201.1b.jpg)
 
 As above, make sure the VI has the correct channels selected and is reading RSE.
 
