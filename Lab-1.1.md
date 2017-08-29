@@ -155,7 +155,7 @@ Slide the heat engine onto the ring stand and secure it at the base. Leave the p
 
 Slide the IR sensor onto the ring stand so that it is 18cm above the platform at the top of the cylinder.
 
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Heat%20Engine%201.1b.jpg)
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/SHARP_IRsensor_curve.png)
 
 As above, make sure the VI has the correct channels selected and is reading RSE.
 
