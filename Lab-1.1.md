@@ -62,8 +62,6 @@ The Honeywell pressure sensor (small black chip) contains a flexible membrane (d
 ## Materials:
 -Honeywell pressure sensor
 
--PASCO pressure sensor
-
 -PASCO Heat Engine (Fig. 3)
 
 -set of masses (~20g increments)
