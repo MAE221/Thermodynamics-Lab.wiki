@@ -62,6 +62,8 @@ The Honeywell pressure sensor (small black chip) contains a flexible membrane (d
 ## Materials:
 -Honeywell pressure sensor [ model 001NDAA5 +/- 249 Pa (+/- 1 inch water) ]
 
+-Jual pressure sensor [ model MPX5700AP (operating pressure 2.18 – 101.5 PSI) ]
+
 -PASCO Heat Engine (Fig. 3)
 
 -set of masses (~20g increments)
