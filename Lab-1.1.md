@@ -59,8 +59,6 @@ with R10 = Rt/10,000, and the coefficients provided by PASCO for this particular
 ## Background:
 The Honeywell pressure sensor (small black chip) contains a flexible membrane (diaphragm) that seals in a fluid of known pressure. As the pressure outside the sensor changes, it pushes against the diaphragm, which is attached to an electrical resistor (strain gauge). The resistance changes as it is stretched, thus changing the current running through it, which allows the chip to measure the change in pressure as a voltage. Since it is a differential (rather than absolute) pressure sensor, it measures the gauge pressure (i.e., the pressure difference between the outside air and the air in the tubing). This sensor is designed to detect pressure changes up to 5 PSI (~34.5 kPa), so it will be used to detect the small changes in pressure inside the Heat Engine.
 
-The PASCO Sensor also contains a diaphragm and a strain gauge, but this sensor measures absolute pressure as opposed to gauge pressure, meaning that it will measure atmospheric pressure as ~14.7 PSI rather than 0 PSI. This sensor detects up to about 101.5 PSI (700 kPa), so we will use it with the pressure cooker (and later with the PASCO Idea Gas Law Syringe, which reaches much higher pressures than the Heat Engine Apparatus).
-
 ## Materials:
 -Honeywell pressure sensor
 
