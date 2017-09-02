@@ -60,7 +60,7 @@ with R10 = Rt/10,000, and the coefficients provided by PASCO for this particular
 The Honeywell pressure sensor (small black chip) contains a flexible membrane (diaphragm) that seals in a fluid of known pressure. As the pressure outside the sensor changes, it pushes against the diaphragm, which is attached to an electrical resistor (strain gauge). The resistance changes as it is stretched, thus changing the current running through it, which allows the chip to measure the change in pressure as a voltage. Since it is a differential (rather than absolute) pressure sensor, it measures the gauge pressure (i.e., the pressure difference between the outside air and the air in the tubing). This sensor is designed to detect pressure changes up to 5 PSI (~34.5 kPa), so it will be used to detect the small changes in pressure inside the Heat Engine.
 
 ## Materials:
--Honeywell pressure sensor 001PDAA5
+-Honeywell pressure sensor [ model 001NDAA5 +/- 249 Pa (+/- 1 inch water) ]
 
 -PASCO Heat Engine (Fig. 3)
 
