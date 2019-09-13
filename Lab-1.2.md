@@ -1,4 +1,4 @@
-# Lab 2.2: Pressure Cooker Experiment
+# Lab 1.2: Pressure Cooker Experiment
 
 ## Background:
 
