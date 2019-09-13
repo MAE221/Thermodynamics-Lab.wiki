@@ -46,38 +46,3 @@ For each plateau in temperature (i.e., each new boiling point), record the tempe
 **Fig. 1: A vapor pressure vs. temperature graph for water.**
 
 _Taken from chem.purdue.edu_
-
-# Lab 2.2c: Indium Experiment
-## Background:
-## Materials:
--brass crucible with indium and one end of the thermocouple inside it
-
--ice bath in thermos
-
--hot plate
-
--NI DAQ board
-
--Phase Change MX LabView VI
-
-## Procedure:
-Hang the brass crucible filled with indium from a ring stand so that it rests about 2mm above the surface of the hot plate.
-
-Place one end of the thermocouple into the ice bath, and plug it into channel 0 on the DAQ board.
-
-Open up the Phase Change MX Vi and press run, then turn on the hot plate. Watch as the temperature rises, then eventually levels off, then begins to rise again.
-
-Let it continue to rise until the first time the program blinks the "OVER TEMPERATURE" warning, then remove the hot plate from below the crucible and turn it off.
-
-Allow the indium to cool, once again reaching a plateau in temperature and then beginning to drop again. You can stop recording data once it has dropped several degrees below the plateau.
-
-Your data should resemble the sample data in Fig. 2.
-
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/indium.JPG)
-
-**Fig. 2: The temperature vs. time graph showing the melting point of indium.**
-
-
-
-## Analysis:
-## Error:
