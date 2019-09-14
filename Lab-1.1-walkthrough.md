@@ -32,3 +32,30 @@
 8. Get the thermocouple. Put the two wires of the thermocouple into the beaker and container respectively.
 
 
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2265.jpeg)
+9. Get two extra wires. Connect one side of the wires to the thermocouple, and connect the rest to the DAQ board. **One to the red jack of Channel 0, the other to the red jack of Cannel 5.**
+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2256.jpeg)
+10. Get two extra wires. Connect one side of the wires to the thermocouple, and connect the rest to the multimeter.
+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2266.jpeg)
+11. Insert the dial thermometer to the beaker. Your setup should now look like this.
+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2269.jpeg)
+12. Turn on the hot plate. **Please be careful that the hot plate can be hot, and do not make wires close to the hot plate.** Also, start the LabView (just push the bottom).
+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2268.jpeg)
+13. When doing the temperature measurements, mix the fluids and make sure that the thermocouple and the dial thermometer are close, and are in the middle of the fluid (do not touch the walls of the container).
+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2262.jpeg)
+14. Read the temperature on the dial thermometer.
+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2263.jpeg)
+15. Read the voltage on the multimeter. Also, read the processed temperature of the thermocouple on the LabView.
+
