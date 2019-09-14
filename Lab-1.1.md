@@ -1,6 +1,6 @@
 # Lab 1.1: Thermocouple
 
-## Objectives
+## Objective
 Use a thermocouple to measure temperature.
 
 ## Materials:
