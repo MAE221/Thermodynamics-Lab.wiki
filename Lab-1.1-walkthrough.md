@@ -45,7 +45,7 @@
 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2269.jpeg)
-12. Turn on the hot plate. **Please be careful that the hot plate can be hot, and do not make wires close to the hot plate.** Also, start the LabView (just push the bottom).
+12. Turn on the hot plate. **Please be careful that the hot plate can be hot, and do not make wires close to the hot plate. Wear glove when necessary. ** Also, start the LabView (just push the bottom).
 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2268.jpeg)
