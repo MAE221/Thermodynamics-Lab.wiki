@@ -3,23 +3,23 @@
 ## Background:
 
 ## Materials:
--pressure cooker with pressure relief port cap
+* pressure cooker with pressure relief port cap
 
--4 masses
+* 4 (or 3) masses
 
--pressure transducer (mounted on pressure cooker)
+* pressure transducer (mounted on pressure cooker)
 
--hot plate
+* hot plate
 
--thermocouple
+* thermocouple
 
--NI DAQ board
+* NI DAQ board
 
--LabView Pressure Cooker VI
+* LabView Pressure Cooker VI
 
--safety glasses
+* safety glasses
 
--tongs
+* tongs
 
 ## Procedure:
 Fill the pressure cooker with about 1 inch of water and place it on the hot plate. Do not turn the hot plate on.
