@@ -6,7 +6,7 @@
 
 The individual portion should include your last name, your first name, your lab section and your lab number. For example: Xue_Nan_Tuesday_Lab1.PDF
 
-Your report for this experiment ### is expected to include:
+Your report for this experiment is expected to include:
 
 ### Abstract (5%)
 
