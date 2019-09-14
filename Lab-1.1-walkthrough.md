@@ -59,3 +59,5 @@
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2263.jpeg)
 15. Read the voltage on the multimeter. Also, read the processed temperature of the thermocouple on the LabView.
 
+
+16. Wait the temperature of the water in the container increases. **Take around 10 measurements from 0 °C to 100 °C. Note that the temperature might not reach 100 °C even when the water boils, so just record the temperature that you get highest. Record and save your data carefully.
