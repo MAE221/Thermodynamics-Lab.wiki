@@ -34,7 +34,7 @@ Turn on the hot plate and start the [LabView](https://github.com/MAE221/Thermody
 
 Usually three trials are needed to estimate the errors. **For this time we do not need to repeat the experiments**.
 
-**Please see the details for the experiments in [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough).**
+**Please see the details for the experiments in the [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough).**
 
 **Please see the guide of the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView).**
 
