@@ -3,7 +3,7 @@
 ## Lab
 
 ### [Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)
-  Lab 1.1 walkthrough
+* Lab 1.1 walkthrough
 
 ### [Lab 1.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2)
-  Lab 1.2 walkthrough
+* Lab 1.2 walkthrough
