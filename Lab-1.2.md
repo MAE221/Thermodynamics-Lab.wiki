@@ -1,7 +1,5 @@
 # Lab 1.2: Pressure Cooker Experiment
 
-## Background:
-
 ## Materials:
 * pressure cooker with pressure relief port cap
 
@@ -15,7 +13,7 @@
 
 * NI DAQ board
 
-* LabView Pressure Cooker VI
+* [LabView Pressure Cooker VI](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView)
 
 * safety glasses
 
@@ -24,11 +22,11 @@
 ## Procedure:
 Fill the pressure cooker with about 1 inch of water and place it on the hot plate. Do not turn the hot plate on.
 
-Plug the pressure transducer and thermocouple into the DAQ board. Select the appropriate channels on the VI. The thermocouple should be Differential, while the pressure transducer will be RSE.
+Plug the pressure transducer and thermocouple into the DAQ board. Select the appropriate channels on the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView). The thermocouple should be Differential, while the pressure transducer will be RSE (referenced single-ended).
 
 Remove the pressure relief port cap from the pressure cooker.
 
-Turn on the hot plate and start the VI. Wait until the water starts to boil (should be at 100°C). You will see the temperature graph flatten out, as the heat energy from the hot plate is used to vaporize the water rather than to continue increasing its temperature.
+Turn on the hot plate and start the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView). Wait until the water starts to boil (should be at 100°C). You will see the temperature graph flatten out, as the heat energy from the hot plate is used to vaporize the water rather than to continue increasing its temperature.
 
 Use the tongs to carefully place the cap back on the pressure relief port. **Do not remove the cap until the water has cooled after you have finished the experiment.**
 
@@ -38,9 +36,11 @@ Once the water is boiling again, use the tongs to carefully place a mass on top 
 
 **This time you need to repeat the experiments three times**.
 
-**Please see the details for the experiments in [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough).**
+**Please see the details for the experiments in the [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough).**
 
-When you are finished, stop the VI, export your data, and turn the hot plate off.
+**Please see the guide of the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView).**
+
+When you are finished, stop the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView), export your data, and turn the hot plate off.
 
 ## Analysis:
 For each plateau in temperature (i.e., each new boiling point), record the temperature and corresponding pressure. Plot these points and identify the slope between consecutive points, and compare your data to the vapor pressure vs. temperature graph in Fig. 1.
