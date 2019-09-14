@@ -2,35 +2,45 @@
 
 **Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 (single) pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This individual report must be a maximum of 2 (single) pages. A recommendation of the numbers of the pages are 3 (group) + 1 (single) pages.**
 
-All lab manuals are to be emailed to mae224lab@gmail.com as a PDF. The group portion of the lab should have group member last names, group number, and lab number in the filename. For example: Novoselov_Meehan_Huang_Group51_Lab1.PDF
+**All lab reports are to be emailed to mae221lab@gmail.com as a PDF.** The group portion of the lab should have group member last names, your lab section (Monday, Tuesday, Wednesday or Thursday), and lab number in the filename. For example: Xue_Wilson_Brunner_New-Tolley_Monday_Lab1.PDF
 
-The individual portion should include your name, your group number, and your lab number. For example: Novoselov_Group51_Lab1.PDF
+The individual portion should include your last name, your first name, your lab section and your lab number. For example: Xue_Nan_Tuesday_Lab1.PDF
 
-Your report is expected to include:
+Your report for this experiment ### is expected to include:
 
-Abstract (10%)
+### Abstract (5%)
 
 A short paragraph summarizing your work, including the task and the results.
-Introduction (15%)
+
+### Introduction (5%)
 
 Discuss the scientific concept of the lab.
 Effectively present the objectives and purpose of the lab.
-Experimental procedure (10%)
 
-Generally describe the procedure, including a basic sketch.
-Results (15%)
+### Experimental procedure (5%)
 
-Pressure distributions for the cylinder and airfoil.
-o	How did you calculate lift and drag from the pressure data?
-Lift and drag coefficient plots for both experiments and simulation.
-Detailed findings.
-Discussion (35%)
+Generally describe the procedure. You can also make a sketch (if necessary).
 
-Compare results from experiment and simulation for airfoil.
-Compare cylinder to theoretical prediction.
-Discuss flow separations for airfoil.
-Answer discussion questions for each part of the lab (see above in Lab Manual Procedure).
-Error analysis. Use a value of +- 9.95 Pa as the error in the pressure taps.
-Conclusion (15%)
+### Results (55%)
 
-Summarize your findings (don’t just state what you did!).
+For thermocouple ([Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)):
+
+* Make a table showing the measured output voltage and the temperature of the thermocouple, and the temperature recorded by the dial thermometer.
+* Make a graph of the tabulated data and the curve fit. **Plot all your results in one graph**.
+
+For pressure cooker ([Lab 1.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2)):
+
+* Make a table showing the saturation pressure and temperature based on data. Also, process your three trials of the data (do some average and error analysis on the data).
+
+* Make a plot of the saturation pressure curve for water based on the data. (Please plot your processed data, including the error bar, in one graph.) Also, do a curve fitting for your result.
+
+### Discussion (25%)
+
+Clearly discuss your experimental data.
+Discuss the trend that your experimental data shows, and for the pressure cooker experiments, do a comparison with published saturation curves.
+
+Discuss the possible uncertainties from the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
+
+### Conclusion (5%)
+
+Summarize your findings.
