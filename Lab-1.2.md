@@ -53,4 +53,7 @@ For each plateau in temperature (i.e., each new boiling point), record the tempe
 
 **Fig. 1: A vapor pressure vs. temperature graph for water.**
 
-_Taken from chem.purdue.edu_
+(Taken from chem.purdue.edu)
+
+## Lab Write-Up:
+See the instruction of the [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1).
