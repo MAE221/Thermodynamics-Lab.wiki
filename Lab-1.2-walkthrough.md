@@ -36,7 +36,7 @@
 8. Once the water is boiling again, use the tongs to carefully place a mass on top of the cap. Repeat this process until you have used all four masses.
 
 
-9. Repeat this experiment three times. Wait until the water has cooled. Fill in some more water before starting to repeat the experiment.
+9. **Repeat this experiment three times. Wait until the water has cooled.** Fill in some more water before starting to repeat the experiment.
 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2282.jpeg)
