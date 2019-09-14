@@ -22,6 +22,10 @@ Use a thermocouple to measure temperature.
 
 ## Procedure:
 
+**Please see the details for the experiments in the [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough).**
+
+**Please see the guide of the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView).**
+
 Fill the beaker about halfway up with water and place it on the hot plate.
 
 Put both the thermocouple (one end) and the dial thermometer into the water.
@@ -33,10 +37,6 @@ Plug the thermocouple into the DAQ board and select the correct channel in the [
 Turn on the hot plate and start the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView). As the water heats up, **record the reading on the dial thermometer (°C) and from the thermocouple (Volts on the multimeter and °C on the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView))**. **Take around 10 data points as the water continues to heat up**.
 
 Usually three trials are needed to estimate the errors. **For this time we do not need to repeat the experiments**.
-
-**Please see the details for the experiments in the [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough).**
-
-**Please see the guide of the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView).**
 
 ## Analysis:
 Plot your data points and fit a line to them. This will allow you to see the temperature/voltage correspondence of a type T thermocouple.
