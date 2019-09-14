@@ -47,7 +47,7 @@ Put the second end of the thermocouple inside the ice bath.
 
 Plug the thermocouple into the DAQ board and select the correct channel in the VI.
 
-Turn on the hot plate and start the VI. As the water heats up, record the reading on the dial thermometer (°C) and from the thermocouple (Volts). Take several data points as the water continues to heat up.
+Turn on the hot plate and start the LabView. As the water heats up, record the reading on the dial thermometer (°C) and from the thermocouple (Volts). Take several data points as the water continues to heat up.
 
 ## Analysis:
 Plot your data points and fit a line to them. This will allow you to see the temperature/voltage correspondence of a type T thermocouple. This should be similar to the curve shown in Fig. 1.
