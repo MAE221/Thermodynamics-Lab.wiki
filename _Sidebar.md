@@ -10,3 +10,7 @@
 ### [Lab 1.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2)
 * [Lab 1.2 walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough)
 * [Lab 1.2 LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView)
+
+## Lab Report
+
+### [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
