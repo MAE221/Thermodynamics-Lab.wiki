@@ -3,6 +3,7 @@
 ## Lab
 
 ### [Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)
+* [Thermocouple](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple)
 * [Lab 1.1 walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough)
 * [Lab 1.1 LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView)
 
