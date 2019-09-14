@@ -32,7 +32,6 @@
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2277.jpeg)
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2278.jpeg)
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2279.jpeg)
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2280.jpeg)
 (8) Once the water is boiling again, use the tongs to carefully place a mass on top of the cap. Repeat this process until you have used all four masses.
 
 
