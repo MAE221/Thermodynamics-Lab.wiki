@@ -36,6 +36,10 @@ You should see the pressure increase. The temperature will once again start to r
 
 Once the water is boiling again, use the tongs to carefully place a mass on top of the cap. Repeat this process until you have used all four masses.
 
+**This time you need to repeat the experiments three times**.
+
+**Please see the details for the experiments in [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough).**
+
 When you are finished, stop the VI, export your data, and turn the hot plate off.
 
 ## Analysis:
