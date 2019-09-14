@@ -1,5 +1,8 @@
 # Lab 1.2: Pressure Cooker Experiment
 
+## Objective
+Use Use pressure cooker to measure and plot the saturation pressure curve for water.
+
 ## Materials:
 * pressure cooker with pressure relief port cap
 
