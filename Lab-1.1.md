@@ -40,3 +40,6 @@ Usually three trials are needed to estimate the errors. **For this time we do no
 
 ## Analysis:
 Plot your data points and fit a line to them. This will allow you to see the temperature/voltage correspondence of a type T thermocouple.
+
+## Lab Write-Up:
+See the instruction of the [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1).
