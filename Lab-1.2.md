@@ -20,6 +20,11 @@
 * tongs
 
 ## Procedure:
+
+**Please see the details for the experiments in the [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough).**
+
+**Please see the guide of the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView).**
+
 Fill the pressure cooker with about 1 inch of water and place it on the hot plate. Do not turn the hot plate on.
 
 Plug the pressure transducer and thermocouple into the DAQ board. Select the appropriate channels on the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView). The thermocouple should be Differential, while the pressure transducer will be RSE (referenced single-ended).
@@ -35,10 +40,6 @@ You should see the pressure increase. The temperature will once again start to r
 Once the water is boiling again, use the tongs to carefully place a mass on top of the cap. Repeat this process until you have used all four masses.
 
 **This time you need to repeat the experiments three times**.
-
-**Please see the details for the experiments in the [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough).**
-
-**Please see the guide of the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView).**
 
 When you are finished, stop the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView), export your data, and turn the hot plate off.
 
