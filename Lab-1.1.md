@@ -21,21 +21,21 @@ This situation can be remedied in one of two ways. An electronic compensator can
 
 
 ## Materials:
--thermocouple
+* thermocouple
 
--ice bath in thermos
+* ice bath in thermos
 
--NI DAQ board
+* NI DAQ board
 
--LabView Thermocouple VI
+* LabView Thermocouple VI
 
--beaker
+* beaker
 
--hot plate
+* hot plate
 
--dial thermometer
+* dial thermometer
 
--multimeter
+* multimeter
 
 ## Procedure:
 
@@ -54,4 +54,4 @@ Usually three trials are needed to estimate the errors. **For this time we do no
 **Please see the details for the experiments in [walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough).**
 
 ## Analysis:
-Plot your data points and fit a line to them. This will allow you to see the temperature/voltage correspondence of a type T thermocouple. This should be similar to the curve shown in Fig. 1.
+Plot your data points and fit a line to them. This will allow you to see the temperature/voltage correspondence of a type T thermocouple.
