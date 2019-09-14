@@ -35,6 +35,8 @@ This situation can be remedied in one of two ways. An electronic compensator can
 
 -dial thermometer
 
+-multimeter
+
 ## Procedure:
 
 Fill the beaker about halfway up with water and place it on the hot plate.
