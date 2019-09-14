@@ -1,4 +1,4 @@
-[Thermodynamics Home Page](https://mae221.github.io/Thermodynamics-Lab/)
+# [Home Page](https://mae221.github.io/Thermodynamics-Lab/)
 
 ## Lab
 
