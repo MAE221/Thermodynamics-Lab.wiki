@@ -1,0 +1,1 @@
+**This is the LabView guide for Lab 1.2**
