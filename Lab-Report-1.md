@@ -1,5 +1,7 @@
 **This is the instruction and requirements for Lab Report 1.**
 
+See the instruction on the std on https://en.wikipedia.org/wiki/Standard_deviation.
+
 **Lab Report 1 is due on the end of Sep. 27th (Friday)!**
 
 **Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 (single) pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This individual report must be a maximum of 2 (single) pages. A recommendation of the numbers of the pages are 3 (group) + 1 (single) pages.**
