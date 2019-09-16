@@ -47,7 +47,7 @@ Once the water is boiling again, use the tongs to carefully place a mass on top 
 When you are finished, stop the [LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView), export your data, and turn the hot plate off.
 
 ## Analysis:
-For each plateau in temperature (i.e., each new boiling point), record the temperature and corresponding pressure. Plot these points and identify the slope between consecutive points, and compare your data to the vapor pressure vs. temperature graph in Fig. 1.
+For each plateau in temperature (i.e., each new boiling point), record the temperature and corresponding pressure. Plot these points and identify the slope between consecutive points, and compare your data to the vapor pressure vs. temperature graph from other resources.
 
 ![](https://www.chem.purdue.edu/gchelp/liquids/vpvst.gif)
 
