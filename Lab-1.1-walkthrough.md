@@ -1,5 +1,7 @@
 **This is the walkthrough for Lab 1.1.**
 
+**Please note that we no longer need to connect the thermocouple to the LabView for the thermocouple experiment. It is optional now.**
+
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/IMG_2225.jpeg)
 (1) The ice is stored by this ice-generator.
 
