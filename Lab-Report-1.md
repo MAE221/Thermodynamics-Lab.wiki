@@ -30,6 +30,9 @@ Generally describe the procedure. You can also make a sketch (if necessary).
 For thermocouple ([Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)):
 
 * Make a table showing the measured output voltage and the temperature of the thermocouple, and the temperature recorded by the dial thermometer.
+
+* Also, compare your data with the published calibration data that you got in the lab section.
+
 * Make a graph of the tabulated data and the curve fit. **Plot all your results in one graph**.
 
 For pressure cooker ([Lab 1.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2)):
@@ -41,7 +44,7 @@ For pressure cooker ([Lab 1.2](https://github.com/MAE221/Thermodynamics-Lab/wiki
 ### Discussion (25%)
 
 Clearly discuss your experimental data.
-Discuss the trend that your experimental data shows, and for the pressure cooker experiments, do a comparison with published saturation curves.
+Discuss the trend that your experimental data shows, and for the pressure cooker experiments, do a comparison with published data (both on the thermocouple experiment and on the pressure cooker experiment).
 
 Discuss the possible uncertainties from the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
 
