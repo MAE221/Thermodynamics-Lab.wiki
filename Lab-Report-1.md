@@ -29,7 +29,7 @@ Generally describe the procedure. You can also make a sketch (if necessary).
 
 For thermocouple ([Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)):
 
-* Make a table showing the measured output voltage and the temperature of the thermocouple, and the temperature recorded by the dial thermometer.
+* Make a table showing the measured output voltage of the thermocouple, and the temperature recorded by the dial thermometer.
 
 * Also, compare your data with the published calibration data that you got in the lab section.
 
