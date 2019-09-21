@@ -2,7 +2,7 @@
 1)	Learn to use and explore the differences between “old-fashioned” and digital temperature, pressure, and displacement (used to calculate volume) sensors
 2)	Calibrate these sensors
 3)	Learn to capture and plot data, fit a curve using at least 4 data points
-# Lab 1.1a: Temperature
+# Lab 2.1a: Temperature
 ## Background:
 Dial thermometers contain a coil of bimetallic (made from 2 bonded metals that respond differently to heat) material connected to the indicator. As the coil heats up or cools down, the bimetallic strip coils tighter or looser, thus moving the indicator around the dial. The PASCO temperature sensor contains a standard 10kΩ at 25°C thermistor, a resistor whose resistance changes with its temperature. The temperature vs. resistance relationship for this particular thermistor is shown in Fig. 1:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Temp%20Resistance%20Graph%201.1a.png)
@@ -55,7 +55,7 @@ T(°C) = 1/(a + b*ln(R10) + c*ln(R10)^2 + d*ln(R10)^3) – 273.15
 
 with R10 = Rt/10,000, and the coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
 
-# Lab 1.1b: Pressure
+# Lab 2.1b: Pressure
 ## Background:
 The Honeywell pressure sensor (small black chip) contains a flexible membrane (diaphragm) that seals in a fluid of known pressure. As the pressure outside the sensor changes, it pushes against the diaphragm, which is attached to an electrical resistor (strain gauge). The resistance changes as it is stretched, thus changing the current running through it, which allows the chip to measure the change in pressure as a voltage. Since it is a differential (rather than absolute) pressure sensor, it measures the gauge pressure (i.e., the pressure difference between the outside air and the air in the tubing). This sensor is designed to detect pressure changes up to 5 PSI (~34.5 kPa), so it will be used to detect the small changes in pressure inside the Heat Engine.
 
@@ -132,7 +132,7 @@ Just like the Honeywell sensor, you should observe a linear relationship. In fac
 
 You will notice a slight discrepancy. This is due in part to the extra volume of air contained in the tubing connecting the Syringe to the pressure sensor, which means that your calculated _k_ values are slightly off. We will explore this extra volume more next week.
 
-# Lab 1.1c: Displacement
+# Lab 2.1c: Displacement
 ## Background:
 The Infrared distance sensor emits an IR beam and then detects the angle at which the light is reflected back to it. The changes in angle allow the sensor to calculate how far away the object is. This IR sensor detects the distance of objects moving between 4 and 30cm of the sensor. The heat engine cylinder has graduations along the side to show the height of the piston relative to the base of the cylinder, and the piston can be displaced up to 7.5cm.
 
