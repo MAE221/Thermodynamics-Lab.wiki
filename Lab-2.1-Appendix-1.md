@@ -1,6 +1,6 @@
 # Appendix 1 -- Using the LabVIEW VI for Lab 2
 
-OOOOO Where do I mention the 5 page page limit? Do they get the template PDF? Should this go in my PPT?  
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/FrontPanel.png)
 
 1. Start the VI
 2. Channel selection (pick one that matches the NI DAQ box; e.g. aio = analog input 0)
