@@ -38,5 +38,5 @@ Discuss the possible uncertainties in the experiments. Which parameters might le
 Summarize your findings.
 
 ### Appendix: MATLAB or Python scripts (5%)
-You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel is acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, use Excel to complete the remainder of the lab report, you will only loose 5% of your grade.
+You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
 
