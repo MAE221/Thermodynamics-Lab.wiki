@@ -1,6 +1,6 @@
 # Appendix 1 -- Using the LabVIEW VI for Lab 2
 
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1images/FrontPannel.png)
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/FrontPanel.png)
 
 1. Start the VI
 2. Channel selection (pick one that matches the NI DAQ box; e.g. aio = analog input 0)
