@@ -1,4 +1,4 @@
-These are the instructions and rubric for Lab Report 2.
+# These are the instructions and rubric for Lab Report 2.
 
 Lab Report 2 is due the week of October 7th (it is due on your lab day).
 
@@ -10,33 +10,58 @@ The individual portion should include your last name, your first name, your lab 
 
 Your report for this experiment is expected to include:
 
-### Abstract (5%)
+## Abstract (5%)
 
 A short paragraph summarizing your work, including the task and the results.
 
-### Introduction (5%)
+## Introduction (5%)
 
 Discuss the scientific concept of the lab. Effectively present the objectives and purpose of the lab.
 
-### Experimental procedure (5%)
+## Experimental procedure (5%)
 
 Generally describe the procedure. It is best to make a sketch.
 
-### Results (50%)
+## Results (50%)
+### Thermistor: 
+* A table showing the measured temperature (dial thermometer) and output voltage from the thermistor
+* Analysis used to find the coefficients of the Steinhart-Hart equation
+* A graph of the tabulated experimental data and the Steinhart-Hart equation
 
-For Lab 2.1a:
+### Honeywell pressure sensor: 
+* A table showing the measured voltage and calculated pressure for each mass
+* A graph showing the measured voltage and the calculated pressure along with the curve fit of the data
+* The equation relating voltage and pressure for the Honeywell pressure sensor
+
+### Jual pressure sensor: 
+* A table showing the starting volume, volume ratio, output voltage, and final pressure in the cylinder
+* A graph of voltage and pressure along with a curve fit.
+* The equation relating voltage and pressure for the Jual pressure sensor
+
+### Displacement sensor: 
+* A table showing measured voltage and distance reading (cylinder). A graph of the data along with a curve fit.
+* The equation relating voltage and distance for the displacement sensor
+
+## Discussion (25%)
+
+Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
+
+### Thermistor: 
+* A brief (1-2 sentences) assessment/discussion of how well the experimental data fits the Steinhart-Hart equation.
+
+### Honeywell pressure sensor: 
+* A brief (1-2 sentences) assessment/discussion of the results.
+
+### Jual pressure sensor: 
+* A brief (1-2 sentences) assessment/discussion of the results.
+
+### Displacement sensor: 
+* A brief (1-2 sentences) assessment/discussion of the results.
 
 
-
-### Discussion (25%)
-
-Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s).
-
-Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
-
-### Conclusion (5%)
+## Conclusion (5%)
 Summarize your findings.
 
-### Appendix: MATLAB or Python scripts (5%)
+## Appendix: MATLAB or Python scripts (5%)
 You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
 
