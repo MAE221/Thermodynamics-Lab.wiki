@@ -33,7 +33,7 @@ Generally describe the procedure. It is best to make a sketch.
 * A graph showing the measured voltage and the calculated pressure along with the curve fit of the data
 * The equation relating voltage and pressure for the Honeywell pressure sensor
 
-### Jual pressure sensor: 
+### PASCO pressure sensor: 
 * A table showing the starting volume, volume ratio, output voltage, and final pressure in the cylinder
 * A graph of voltage and pressure along with a curve fit.
 * The equation relating voltage and pressure for the Jual pressure sensor
