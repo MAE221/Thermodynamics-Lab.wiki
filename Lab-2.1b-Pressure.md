@@ -4,7 +4,7 @@ The Honeywell pressure sensor (small black chip) contains a flexible membrane (d
 
 ## Materials:
 * Honeywell pressure sensor [model 001PDAA3]
-* Jual pressure sensor [model MPX5700AP (operating pressure 2.18 – 101.5 PSI)] [Do we use this at all during the lab?]
+* Jual pressure sensor [model MPX5700AP (operating pressure 2.18 – 101.5 PSI)]
 * PASCO Heat Engine (Fig. 3)
 * set of masses (~20g increments)
 * PASCO Ideal Gas Law Syringe (Fig. 4)
@@ -42,9 +42,9 @@ Your pressure will be in N/mm^2. 1 N/mm^2 is equivalent to 1 MPa. Convert your v
 In MATLAB or Python, make a plot of the calculated pressure vs. the recorded voltage, and fit a line to it to show you the relationship between the voltage and gauge pressure. The relationship should be linear. Record the equation of the trendline, as you will need it to convert from voltage to pressure in next week's lab.
 
 ## Procedure (PASCO Sensor):
-Set the PASCO Ideal Gas Law Syringe to a volume of 60ml and connect it to the PASCO [Why was this changed from the Jual pressure sensor?] pressure sensor. You can leave the temperature probe (mini stereo jack) unplugged. Use the DIN to DIN cable to connect the pressure sensor to the receptacle in the trainer board.
+Set the PASCO Ideal Gas Law Syringe to a volume of 60ml and connect it to the PASCO pressure sensor. You can leave the temperature probe (mini stereo jack) unplugged. Use the DIN to DIN cable to connect the pressure sensor to the receptacle in the trainer board.
 
-Select the appropriate channel to which the pressure sensor is wired in the VI. Make sure you select Differential from the input configuration dropdown menu. Start the VI.  [Hi. It looks like this procedure changed.  Why?]
+Select the appropriate channel to which the pressure sensor is wired in the VI. Make sure you select Differential from the input configuration dropdown menu. Start the VI.
 
 Hold the base of the syringe steady and push the plunger down until it bottoms out to 20ml. Hold it until you see the voltage flatten out, then let go and export your data (make note of the starting volume).
 
