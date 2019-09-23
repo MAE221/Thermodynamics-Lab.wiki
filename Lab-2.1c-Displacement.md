@@ -17,7 +17,7 @@ The Infrared distance sensor emits an IR beam and then detects the angle at whic
 
 The heat engine has been mounted onto the ring stand and secured at the base for you. The pressure port should be open to the air.  The IR sensor should also have been mounted onto the ring stand for you.  Make sure that it is 18cm above the platform at the top of the cylinder. 
 
-Make sure the VI has the correct channels selected and is reading RSE. Set the scale to "Displacement (mm)." [Where did the lowpass button go? Nan?] Start the VI.
+Make sure the VI has the correct channels selected and is reading RSE. Set the scale to "Displacement (mm)." Start the VI.
 
 Starting at 0mm, manually move the piston upwards and lock it in place using the screw at the top and then record the displacement (written on the side of the cylinder) and the voltage reading from the distance sensor. Collect 5 data points.
 
