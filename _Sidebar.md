@@ -18,6 +18,9 @@
 * [Lab 2.1c](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1c-Displacement)
 * [Appendix 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1-Appendix-1)
 
+### [Lab 2.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2)
+* [Lab 2.2a](https://github.com/MAE221/Thermodynamics-Lab/wiki/2.2b/_edit)
+
 ## Lab Report
 
 ### [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
