@@ -1,6 +1,6 @@
-# These are the instructions and rubric for Lab Report 2.
+# These are the instructions and rubric for Lab Report 2.1.
 
-Lab Report 2 is due the week of October 7th (it is due on your lab day).
+Lab Report 2.1 is due the week of October 7th (it is due on your lab day).
 
 Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 (single-sided) pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This individual report must be a maximum of 2 (single-sided) pages. The ideal lab report is concise and has 3 pages for the group report and 1 page for the individual report.  MATLAB/Python scripts do not count towards any page limits.  
 
