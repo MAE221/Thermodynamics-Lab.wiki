@@ -5,23 +5,15 @@ In this experiment, you will “build” a heat engine that can lift a mass betw
 As the temperature of the air trapped inside the canister, tubing, and cylinder is increased, the pressure inside the cylinder increases, which pushes up on the piston and results in an increase in volume until the pressure inside and outside the cylinder is equal. The volume in the cylinder will decrease as the air canister is moved into the cold reservoir and the trapped air cools.
 
 ## Materials:
--PASCO Heat Engine Gas Law Apparatus (Fig. 1)
-
--Air canister with rubber stopper and connecting tubing
-
--Honeywell diaphragm pressure sensor (connected to Heat Engine)
-
--volume (displacement) IR sensor
-
--pre-wired trainer board
-
--NI DAQ board
-
--LabView PV Diagram VI
-
--set of masses (100 and 200g suggested)
-
--bucket of hot (approx. 80°C) and cold (ice/water mix) water
+* PASCO Heat Engine Gas Law Apparatus (Fig. 1)
+* Air canister with rubber stopper and connecting tubing
+* Honeywell diaphragm pressure sensor (connected to Heat Engine)
+* volume (displacement) IR sensor
+* K&H trainer board
+* NI DAQ board
+* LabView PV Diagram VI
+* set of masses (100 and 200g suggested)
+* bucket of hot (approx. 80°C) and cold (ice/water mix) water
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Heat%20Engine%201.1b.jpg)
 
@@ -56,7 +48,7 @@ Stop the program and export your data.
 
 Repeat the process until you can generate a clean PV diagram with two isobaric and two isothermal curves. Your data should resemble the sample data in Fig. 2.
 
-Perform a few more runs so that you have 4 total saved run for analysis. 
+Perform two more runs so that you have three total saved run for analysis. 
 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/PV%201.2a.png)
