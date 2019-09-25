@@ -17,6 +17,7 @@ A short paragraph summarizing your work, including the task and the results.
 ## Introduction (5%)
 
 Discuss the scientific concept of the lab. Effectively present the objectives and purpose of the lab.
+* An explanation of how the heat engine is used to do work (the four processes)
 
 ## Experimental procedure (5%)
 
@@ -24,13 +25,20 @@ Generally describe the procedure. It is best to make a sketch.
 
 ## Results (50%)
 
-## Discussion (25%)
+### Pressure-Volume Diagram (Heat Engine)
+* Pressure-volume diagram showing the processes in the heat engine
 
-[Dear JLW, please add content here!]
+### Ideal gas law analysis  (Ideal Gas Law Syringe)
+* A run chart for the temperature and pressure (similar to figure 4)
+
+## Discussion (25%)
+### Pressure-Volume Diagram (Heat Engine)
+* A brief assessment/discussion of results
+
+### Ideal gas law analysis  (Ideal Gas Law Syringe)
+* Calculations for constant temperature and varying temperature ideal gas law analyses including discussion and answers to questions posed in the lab section
 
 Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
-
-[Dear JLW, please add content here!]
 
 ## Conclusion (5%)
 Summarize your findings.
