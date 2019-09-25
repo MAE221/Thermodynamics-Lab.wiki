@@ -2,16 +2,12 @@
 ## Background:
 In this experiment, you will use the Ideal Gas Law Syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. The temperature is measured by a thermistor built into the base of the syringe, whose response time is approximately half a second.
 ## Materials:
--PASCO Ideal Gas Law Syringe (Fig. 3)
-
--PASCO pressure sensor
-
--cable with DIN connector plug on one end and receptacle on the other
-
--pre-wired trainer board with receptors for pressure sensor (DIN connector) and temperature sensor (mini stereo jack)
--NI DAQ board
-
--LabView Ideal Gas Law VI
+* PASCO Ideal Gas Law Syringe (Fig. 3)
+* PASCO pressure sensor
+* cable with DIN connector plug on one end and receptacle on the other
+* K&H trainer board with receptors for pressure sensor (DIN connector) and temperature sensor (mini stereo jack)
+* NI DAQ board
+* LabView Ideal Gas Law VI
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Ideal%20Gas%20Apparatus%201.1b.jpg)
 
