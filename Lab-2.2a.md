@@ -30,7 +30,7 @@ Slide the displacement sensor onto the ring stand rod several inches above the G
 
 Connect the displacement sensor to the DAQ board, making note of the channel.
 
-Open the LabView VI and choose the correct input channels so that pressure is the y-axis and volume is the x-axis. Both channels should be RSE (Reference Single Ended).
+Open the LabView VI and choose the correct input channels so that pressure is the y-axis and volume is the x-axis. Both channels should be RSE (Reference Single Ended) by default.
 
 Place the air canister in the cold water. If the piston is at the bottom of the cylinder, disconnect one of the tubes and move the piston up until it rests around the 15-20mm mark, then reconnect the tube so that the piston remains around that position.
 
