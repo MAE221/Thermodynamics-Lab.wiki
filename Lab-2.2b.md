@@ -14,7 +14,7 @@ In this experiment, you will use the Ideal Gas Law Syringe to take simultaneous 
 **Fig. 3: The PASCO Ideal Gas Law Syringe.**
 
 ## Procedure:
-Plug the DIN cable into the pressure sensor and the receptacle on the circuit board, and the temperature sensor jack into its receptor. Select the correct channels for temperature and pressure in the VI. Temperature should be RSE, but pressure should be Differential.
+Plug the DIN cable into the pressure sensor and the receptacle on the circuit board, and the temperature sensor jack into its receptor. Temperature should be RSE, but pressure should be Differential. Select the correct channels for temperature and pressure in the VI. From the drop-down under 'custom scale name' pick Mikes Thermistor cal and Mikes Jual cal. 
 
 Set the syringe plunger to a volume of 40 cc and connect the pressure sensor to the tubing. Record this volume as V1.
 
