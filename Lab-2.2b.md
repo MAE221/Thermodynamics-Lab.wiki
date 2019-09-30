@@ -1,4 +1,4 @@
-# Lab 1.2b: Ideal Gas Law Apparatus Experiment
+# Lab 2.2b: Ideal Gas Law Apparatus Experiment
 ## Background:
 In this experiment, you will use the Ideal Gas Law Syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. The temperature is measured by a thermistor built into the base of the syringe, whose response time is approximately half a second.
 ## Materials:
