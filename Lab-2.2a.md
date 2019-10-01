@@ -42,7 +42,7 @@ Quickly move the air canister from the cold to the hot water, and watch as the p
 
 Once the movement stops and the graph appears to remain steady, carefully remove the mass from the piston (once again taking care not to jostle it) and observe it rise a few more millimeters.
 
-Quickly switch the air canister back into the hot water, and observe as the piston returns to a position at or near its starting point. Does the piston return to exactly the same position? Why might it not?
+Quickly switch the air canister back into the cold water, and observe as the piston returns to a position at or near its starting point. Does the piston return to exactly the same position? Why might it not?
 
 Stop the program and export your data.
 
