@@ -22,6 +22,55 @@ Discuss the scientific concept of the lab. Effectively present the objectives an
 
 Generally describe the procedure(s). It is best to make (a) sketch(es).
 
+## Results (50%)
+### 2.1a. Temperature sensor
+* A table showing the measured temperature (dial thermometer) and output voltage from the thermistor
+* Analysis used to find the coefficients of the Steinhart-Hart equation
+* A graph of the tabulated experimental data and the Steinhart-Hart equation
+
+### 2.1b. Pressure sensors   OOOOOO Need help! OOOOOOO
+* A table showing the measured voltage and calculated pressure for each mass
+* A graph showing the measured voltage and the calculated pressure along with the curve fit of the data
+* The equation relating voltage and pressure for the Honeywell pressure sensor
+* A table showing the starting volume, volume ratio, output voltage, and final pressure in the cylinder
+* A graph of voltage and pressure along with a curve fit.
+* The equation relating voltage and pressure for the Jual pressure sensor
+
+### 2.1c. Displacement sensor
+* A table showing measured voltage and distance reading (cylinder). A graph of the data along with a curve fit.
+* The equation relating voltage and distance for the displacement sensor
+
+### 2.2a. Pressure-Volume Diagram (Heat Engine) 
+* Pressure-volume diagram showing the processes in the heat engine
+
+### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe) 
+* A run chart for the temperature and pressure (similar to figure 4 in the manual for 2.2b)
+
+## Discussion (25%)
+
+### 2.1a. Thermistor
+* A brief (1-2 sentences) assessment/discussion of how well the experimental data fits the Steinhart-Hart equation.  OOOOOO Expand!
+
+### 2.1b. Honeywell pressure sensor and Jual pressure sensor
+* A brief (1-2 sentences) assessment/discussion of the results.
+
+### 2.1c. Displacement sensor
+* A brief (1-2 sentences) assessment/discussion of the results.
+
+### 2.2a. Pressure-Volume Diagram (Heat Engine)
+* A brief assessment/discussion of results
+
+### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe)
+* Calculations for constant temperature and varying temperature ideal gas law analyses including discussion and answers to questions posed in the lab section
+
+Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
+
+## Conclusion (5%)
+Summarize your findings.
+
+## Appendix: MATLAB or Python scripts (5%)
+You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
+
 
 
 
