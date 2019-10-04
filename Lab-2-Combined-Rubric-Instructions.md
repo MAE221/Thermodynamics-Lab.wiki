@@ -20,50 +20,33 @@ Discuss the scientific concept of the lab. Effectively present the objectives an
 
 ## Experimental procedure (5%)
 
-Generally describe the procedure(s). It is best to make (a) sketch(es).
+Generally describe the procedures. It is best to make sketches.
 
 ## Results (50%)
 ### 2.1a. Temperature sensor
-* A table showing the measured temperature (dial thermometer) and output voltage from the thermistor
-* Analysis used to find the coefficients of the Steinhart-Hart equation
-* A graph of the tabulated experimental data and the Steinhart-Hart equation
+* Plot the measured temperature (dial thermometer) and output voltage from the thermistor using MATLAB or Python.
+* Relate the 10kΩ thermistor’s voltage output (Vout) to resistance using the equation Rt = Vout*Rref/(Vin-Vout). Plot the (measured temperature and calculated resistance) data and fit a third order polynomial to it. 
+* Find the coefficients of the Steinhart-Hart equation from your data. The equation takes the form T(°C) = 1/(a + bln(R10) + cln(R10)^2 + d*ln(R10)^3) – 273.15.  It can be converted to a third order polynomial (see Appendix 2). The coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
+* Use the Steinhart-Hart equation (use your set of coefficients) to convert from resistance to temperature, and compare your calculated temperatures to the temperatures measured by the dial thermometer. What does this tell you (discuss this in the discussion section)? 
 
-### 2.1b. Pressure sensors   OOOOOO Need help! OOOOOOO
-* A table showing the measured voltage and calculated pressure for each mass
-* A graph showing the measured voltage and the calculated pressure along with the curve fit of the data
-* The equation relating voltage and pressure for the Honeywell pressure sensor
-* A table showing the starting volume, volume ratio, output voltage, and final pressure in the cylinder
-* A graph of voltage and pressure along with a curve fit.
-* The equation relating voltage and pressure for the Jual pressure sensor
+### 2.1b. Pressure sensors
+* Graph the measured voltage with the Honeywell Sensor and the calculated pressure along with a linear fit to the data
+* Show the equation relating voltage and pressure for the Jual (????) pressure sensor 
+* Plot the voltage of the final pressure measured using the PASCO sensor against the k of each run along with a linear fit using MATLAB.  
 
 ### 2.1c. Displacement sensor
-* A table showing measured voltage and distance reading (cylinder). A graph of the data along with a curve fit.
-* The equation relating voltage and distance for the displacement sensor
+* Plot measured voltage against the distance. Include a curve fit.
+* Display the curve fit equation.
 
 ### 2.2a. Pressure-Volume Diagram (Heat Engine) 
-* Pressure-volume diagram showing the processes in the heat engine
+* Present your best pressure-volume diagram showing the processes in the heat engine. The other two should go in the appendix.  Discuss your findings (0000000) in the discussion section.  
 
 ### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe) 
 * A run chart for the temperature and pressure (similar to figure 4 in the manual for 2.2b)
 
 ## Discussion (25%)
 
-### 2.1a. Thermistor
-* A brief (1-2 sentences) assessment/discussion of how well the experimental data fits the Steinhart-Hart equation.  OOOOOO Expand!
-
-### 2.1b. Honeywell pressure sensor and Jual pressure sensor
-* A brief (1-2 sentences) assessment/discussion of the results.
-
-### 2.1c. Displacement sensor
-* A brief (1-2 sentences) assessment/discussion of the results.
-
-### 2.2a. Pressure-Volume Diagram (Heat Engine)
-* A brief assessment/discussion of results
-
-### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe)
-* Calculations for constant temperature and varying temperature ideal gas law analyses including discussion and answers to questions posed in the lab section
-
-Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?
+Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?  Provide answers to any other questions posed in this document.
 
 ## Conclusion (5%)
 Summarize your findings.
