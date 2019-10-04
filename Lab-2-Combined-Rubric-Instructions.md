@@ -30,19 +30,19 @@ Generally describe the procedures. It is best to make sketches.
 * Use the Steinhart-Hart equation (use your set of coefficients) to convert from resistance to temperature, and compare your calculated temperatures to the temperatures measured by the dial thermometer. What does this tell you (discuss this in the discussion section)? 
 
 ### 2.1b. Pressure sensors
-* Graph the measured voltage with the Honeywell Sensor and the calculated pressure along with a linear fit to the data
-* Show the equation relating voltage and pressure for the Jual (????) pressure sensor 
-* Plot the voltage of the final pressure measured using the PASCO sensor against the k of each run along with a linear fit using MATLAB.  
+* Honeywell sensor -- Graph the measured voltage and the calculated pressure along with a linear fit to the data
+* Show the equation relating voltage and pressure for the Jual pressure sensor 
+* Plot the voltage of the final pressure measured using the Jual sensor against the k of each run along with a linear fit using MATLAB.  
 
 ### 2.1c. Displacement sensor
 * Plot measured voltage against the distance. Include a curve fit.
 * Display the curve fit equation.
 
 ### 2.2a. Pressure-Volume Diagram (Heat Engine) 
-* Present your best pressure-volume diagram showing the processes in the heat engine. The other two should go in the appendix.  Discuss your findings (0000000) in the discussion section.  
+* Present your best pressure-volume diagram showing the processes in the heat engine. The other two should go in the appendix.  Discuss your findings (in particular, discuss the thermodynamic processes at play on the PV diagram) in the discussion section.  
 
 ### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe) 
-* A run chart for the temperature and pressure (similar to figure 4 in the manual for 2.2b)
+* Include your best run chart for the temperature and pressure (similar to figure 4 in the manual for 2.2b). Use all three data sets for the error analysis.  Place the other two diagrams in the appendix. See that manual for additional questions, and answer them in the discussion session. 
 
 ## Discussion (25%)
 
@@ -51,7 +51,7 @@ Clearly discuss your experimental data. Discuss the trend(s) that your experimen
 ## Conclusion (5%)
 Summarize your findings.
 
-## Appendix: MATLAB or Python scripts (5%)
+## Appendix: MATLAB (or Python) scripts (5%)
 You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
 
 
