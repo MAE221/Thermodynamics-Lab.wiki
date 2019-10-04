@@ -5,7 +5,18 @@ For additional information please see [Lab 3 manual](https://github.com/MAE221/T
 
 Place the silver oval pot into the bomb calorimeter (white pot) such that the extrusions on the bottom are aligned.
 
-Place the lid of the silver canister onto the stand. Cut exactly 10 cm of fuse wire. This length contains 23 calories. Lift the metal sleeves on the frame, stick the ends of the wire through the holes, and wrap them around the frame a few times. Push the metal sleeves back down. This procedure ensures an electrical connection exists. Bend the wire so that it does not touch anything else. Place the crucible into the frame. 
+## Canister setup
+![Canister Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp.JPG).
+
+Place the lid of the silver canister onto the stand.  Using the wire cutters, cut exactly 10 cm of fuse wire. This length contains 23 calories.
+1. Lift up the sleeves on the crucible holder electrodes and thread a small length of the fuse wire through the hole. Wrap excess fuse wire around the electrodes as shown before pulling the tabs down to cover the hole.
+2. Repeat the same procedure on the other electrode leaving the fuse wire loose enough to hang down in the center.
+3. Shape the leftover fuse wire into a U shape pattern as shown making sure that it does not touch the edges of the crucible.
+4. Place the required amount of fuel into the crucible and place the crucible back in the crucible holder as shown.
+
+![Fuse Wire Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/FuseWiring.JPG)
+
+This procedure ensures an electrical connection exists. Bend the wire so that it does not touch anything else. Place the crucible into the frame. 
 
 Your first run-through will be a calibration run. For this, take one tablet of benzoic acid out of the jar and weigh it. Write down the exact weight, and place the the tablet into the crucible. Place the lid of the canister onto the canister and screw it shut.
 
