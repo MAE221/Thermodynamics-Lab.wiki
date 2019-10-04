@@ -3,7 +3,17 @@ For additional information please see [Lab 3 manual](https://github.com/MAE221/T
 
 ##Setup:
 
-Place the silver oval pot into the bomb calorimeter (white pot) such that the extrusions on the bottom are aligned.
+## Wiring up the thermistor. 
+
+Connect the thermistor to a power supply and the DAC board using the following circuit on your breadboard (same as the previous labs).
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermistor%20Circuit%20Diagram%201.1a.PNG)
+
+**Fig. 2: A voltage divider circuit for a thermistor.**
+
+Connect the output and ground to Channel 0 on the NI DAQ. Make sure your breadboard is plugged in and turned on. Open the Calorimeter VI on the computer. Select Channel 0 in the drop-down menu and make sure that V. Ref is 5 and R. ratio is 1.3. An example of the completed circuit is illustrated in the figure below:
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/WiringSetup.JPG)
 
 **Canister setup**
 ![Canister Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp.JPG).
@@ -27,20 +37,13 @@ Place the lid of the canister onto the canister (step 1) and screw it shut using
 ![Canister Assembly ](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp2.JPG)
 
 **Bomb Calorimeter setup**
-Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom as show in step 1 and 2 (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister (step 3). Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
+
+Place the silver oval pot into the bomb calorimeter (white pot) such that the extrusions on the bottom are aligned. Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom as show in step 1 and 2 (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister (step 3). Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
 Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk. 
 
 ![Bomb Calorimeter setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CaloSetup.JPG)
 
 Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.
-
-Make the following circuit on your breadboard and connect the thermistor to it (same as in the previous labs). 
-
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermistor%20Circuit%20Diagram%201.1a.PNG)
-
-**Fig. 2: A voltage divider circuit for a thermistor.**
-
-Connect the output and ground to Channel 0 on the NI DAQ. Make sure your breadboard is plugged in and turned on. Open the Calorimeter VI on the computer. Select Channel 0 in the drop down menu and make sure that V. Ref is 5 and R. ratio is 1.3
 
 **Execution:**
 
