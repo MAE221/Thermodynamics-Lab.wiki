@@ -51,7 +51,7 @@ Close the lid of the bomb calorimeter. Attach the timing belt around the two rot
 
 ![Completed Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CompleteBombCaloSetup.JPG)
 
-### Execution:
+## Execution:
 
 Turn the black knob on the top of the bomb calorimeter to start the mixer. Start the VI. The temperature recording should be room temperature (around 21°C). If there is a second measurement on your graph, ignore it. 
 
