@@ -27,8 +27,8 @@ Place the lid of the canister onto the canister (step 1) and screw it shut using
 ![Canister Assembly ](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp2.JPG)
 
 **Bomb Calorimeter setup**
-Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom as show in step 1 (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister (step 2). Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
-Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk step 3. 
+Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom as show in step 1 and 2 (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister (step 3). Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
+Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk. 
 
 ![Bomb Calorimeter setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CaloSetup.JPG)
 
