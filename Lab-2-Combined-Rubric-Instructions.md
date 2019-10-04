@@ -26,7 +26,7 @@ Generally describe the procedures. It is best to make sketches.
 ### 2.1a. Temperature sensor
 * Plot the measured temperature (dial thermometer) and output voltage from the thermistor using MATLAB or Python.
 * Relate the 10kΩ thermistor’s voltage output (Vout) to resistance using the equation Rt = Vout*Rref/(Vin-Vout). Plot the (measured temperature and calculated resistance) data and fit a third order polynomial to it. 
-* Find the coefficients of the Steinhart-Hart equation from your data. The equation takes the form T(°C) = 1/(a + bln(R10) + cln(R10)^2 + d*ln(R10)^3) – 273.15.  It can be converted to a third order polynomial (see Appendix 2). The coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
+* Find the coefficients of the Steinhart-Hart equation from your data. The equation takes the form T(°C) = 1/(a + bln(R10) + cln(R10)^2 + d*ln(R10)^3) – 273.15.  It can be converted to a third order polynomial (see Steinhart-Hart slides on Blackboard). The coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
 * Use the Steinhart-Hart equation (use your set of coefficients) to convert from resistance to temperature, and compare your calculated temperatures to the temperatures measured by the dial thermometer. What does this tell you (discuss this in the discussion section)? 
 
 ### 2.1b. Pressure sensors
