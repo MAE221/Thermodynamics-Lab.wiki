@@ -29,7 +29,7 @@ Place the lid of the silver canister onto the stand.  Using the wire cutters, cu
 
 Your first run-through will be a calibration run. For this, place the crucible on the scale and tare. Take one tablet of benzoic acid out of the jar and place it in the crucible. Write down the exact weight of the tablet.
 
-For the remaining runs you will add 1g of:
+For the remaining runs you will place the crucible on the scale, tare, and add 1g of:
 1. Carbon 
 2. Gasoline
 3. Dry food item. 
