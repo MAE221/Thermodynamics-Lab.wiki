@@ -21,8 +21,10 @@ Your first run-through will be a calibration run. For this, place the crucible o
 
 For the remaining runs,
 
-**Bomb Calorimeter Setup:**
-Place the lid of the canister onto the canister and screw it shut using the lid fastener. Ask Mike to fill your canister with oxygen. He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurise it to 20 atm. This will ensure fuel-lean combustion.
+**Canister Assembly:**
+Place the lid of the canister onto the canister (step 1) and screw it shut using the lid fastener (step 2) as shown below. Take your assembled canister to Mike who will fill your canister with oxygen (step 3). He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurize it to 20 atm. This will ensure fuel-lean combustion.
+
+![Canister Assembly ](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp2.JPG)
 
 Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister. Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
 Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk. Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.
