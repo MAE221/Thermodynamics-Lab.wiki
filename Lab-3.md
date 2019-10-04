@@ -30,7 +30,10 @@ Place the lid of the silver canister onto the stand.  Using the wire cutters, cu
 **Fuel:**
 Your first run-through will be a calibration run. For this, place the crucible on the scale and tare. Take one tablet of benzoic acid out of the jar and place it in the crucible. Write down the exact weight of the tablet.
 
-For the remaining runs,
+For the remaining runs you will add 1g of:
+1. Carbon 
+2. Gasoline
+3. Dry food item. 
 
 **Canister Assembly:**
 Place the lid of the canister onto the canister (step 1) and screw it shut using the lid fastener (step 2) as shown below. Take your assembled canister to Mike who will fill your canister with oxygen (step 3). He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurize it to 20 atm. This will ensure fuel-lean combustion.
