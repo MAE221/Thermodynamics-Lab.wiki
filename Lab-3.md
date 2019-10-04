@@ -1,26 +1,28 @@
 Please follow the instructions on this page. You will run the experiment 4 times. The first run will be a calibration run in which you know the energy content of your sample, and use your experimental result to calculate the specific heat capacity for your system. In the next three runs you will determine the energy content of three different substances: carbon, gasoline, and a dry food item of your choice.
 For additional information please see [Lab 3 manual](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Measurement%20of%20Heat%20of%20Combustion%20using%20a%20Bomb%20Calorimeter.pdf).
 
-**Setup:**
+##Setup:
 
 Place the silver oval pot into the bomb calorimeter (white pot) such that the extrusions on the bottom are aligned.
 
-## Canister setup
+**Canister setup**
 ![Canister Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp.JPG).
 
 Place the lid of the silver canister onto the stand.  Using the wire cutters, cut exactly 10 cm of fuse wire. This length contains 23 calories.
-1. Lift up the sleeves on the crucible holder electrodes and thread a small length of the fuse wire through the hole. Wrap excess fuse wire around the electrodes as shown before pulling the tabs down to cover the hole.
+1. Lift up the sleeves on the crucible holder electrodes and thread a small length of the fuse wire through the hole. Wrap excess fuse wire around the electrodes as shown before pulling the tabs down to cover the hole. This procedure ensures an electrical connection exists.
 2. Repeat the same procedure on the other electrode leaving the fuse wire loose enough to hang down in the center.
-3. Shape the leftover fuse wire into a U shape pattern as shown making sure that it does not touch the edges of the crucible.
-4. Place the required amount of fuel into the crucible and place the crucible back in the crucible holder as shown.
+3. Shape the leftover fuse wire into a U shape pattern as shown making sure that it does not touch the edges of the crucible, but is close enough to the sample to ensure ignition.
+4. Place the required amount of fuel (see paragraph below) into the crucible and place the crucible back in the crucible holder as shown.
 
 ![Fuse Wire Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/FuseWiring.JPG)
 
-This procedure ensures an electrical connection exists. Bend the wire so that it does not touch anything else. Place the crucible into the frame. 
+**Fuel:**
+Your first run-through will be a calibration run. For this, place the crucible on the scale and tare. Take one tablet of benzoic acid out of the jar and place it in the crucible. Write down the exact weight of the tablet.
 
-Your first run-through will be a calibration run. For this, take one tablet of benzoic acid out of the jar and weigh it. Write down the exact weight, and place the the tablet into the crucible. Place the lid of the canister onto the canister and screw it shut.
+For the remaining runs,
 
-Ask Mike to fill your canister with oxygen. He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurise it to 20 atm. This will ensure fuel-lean combustion.
+**Bomb Calorimeter Setup:**
+Place the lid of the canister onto the canister and screw it shut using the lid fastener. Ask Mike to fill your canister with oxygen. He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurise it to 20 atm. This will ensure fuel-lean combustion.
 
 Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister. Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
 Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk. Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.
