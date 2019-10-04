@@ -16,6 +16,7 @@ Connect the output and ground to Channel 0 on the NI DAQ. Make sure your breadbo
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/WiringSetup.JPG)
 
 **Canister setup**
+
 ![Canister Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp.JPG).
 
 Place the lid of the silver canister onto the stand.  Using the wire cutters, cut exactly 10 cm of fuse wire. This length contains 23 calories.
@@ -43,7 +44,9 @@ Fill exactly 2 litres of water into the bomb calorimeter using the large plastic
 
 ![Bomb Calorimeter setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CaloSetup.JPG)
 
-Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.
+Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.The completed bomb calorimeter setup is shown below.
+
+![Completed Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CompleteBombCaloSetup.JPG)
 
 **Execution:**
 
