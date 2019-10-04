@@ -27,5 +27,4 @@
 ## Lab 1
 * [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
 ## Lab 2
-* [Lab Report 2.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1-Report-Rubric)
-* [Lab Report 2.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2-Report-Rubric)
+* [Lab Report 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-Combined-Rubric-Instructions)
