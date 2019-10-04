@@ -1,1 +1,1 @@
-For the manual of Lab 3 please see.
+For the manual of Lab 3 please see [Lab 3 manual](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Measurement%20of%20Heat%20of%20Combustion%20using%20a%20Bomb%20Calorimeter.pdf).
