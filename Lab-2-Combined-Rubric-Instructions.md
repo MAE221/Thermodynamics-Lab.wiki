@@ -1,6 +1,6 @@
 # These are the instructions and rubric for Lab Report 2 (parts 1 and 2).
 
-Lab Report 2 is due the week of October 7th (it is due on your lab day).  (Exception for Monday lab: Due to a bug in the LabView program for 2.2b, you may turn in the lab report on Wednesday (the 9th of October).  Mike will send you the data you need.)
+Lab Report 2 is due the week of October 14th (it is due on your lab day).  (Monday lab: Mike and/or Claudia will send you the data you need.)
 
 Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 (single-sided) pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This individual report must be a maximum of 2 (single-sided) pages.  MATLAB/Python scripts do not count towards any page limits.  
 
@@ -46,7 +46,7 @@ Generally describe the procedures. It is best to make sketches.
 
 ## Discussion (25%)
 
-Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?  Provide answers to any other questions posed in this document.
+Clearly discuss your experimental data. Discuss the trend(s) that your experimental data show(s). Discuss the possible uncertainties in the experiments. Which parameters might lead to an error in your experiments? How can you improve the experiments?  Provide answers to ANY other questions posed in this document or the lab manuals.
 
 ## Conclusion (5%)
 Summarize your findings.
@@ -54,7 +54,6 @@ Summarize your findings.
 ## Appendix: MATLAB (or Python) scripts (5%)
 You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
 
-
-
+# Final Note: Nan Xue outlined areas that need improvement in his email (see Blackboard).  Please review the common mistakes listed there and make sure you do not make them again.  This is for your learning.
 
 
