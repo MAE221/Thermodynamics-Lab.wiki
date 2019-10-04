@@ -53,5 +53,11 @@ Now press the silver button on the ignition unit (white metal box next to bomb c
 Turn off the mixer motor and remove the timing belt. Open the bomb calorimeter and place the lid on its stand. Disconnect the two black cables and take the canister out of the bomb calorimeter. The canister is still pressurised! Twist the tall metal knob to open the valve and let the pressure equilibrate. Use a towel to absorb any water that might have collected in the other valve, otherwise it might get pushed into the canister when you re-pressurise, which might prevent your next sample from igniting. Then open the canister and place the lid on its stand. The main part of the fuse wire should have burned away, but the there should be small pieces left under the metal sleeves. Take these pieces out and measure them. Subtract their length from the 10 cm you initially added, and determine how many calories of wire were burned (10 cm = 23 calories). Remove all the water from the bomb calorimeter.
 
 
+**Analysis:**
+For this lab, you do not need to submit a full lab report. Instead, each group will submit a short results page by the end of the lab session. Use the following templet for your analysis: *link*
+1. Calculate the energy content of your samples using the temperature difference before and after ignition.
+Enter your calculated values into the table. Then look up the tabulated values for carbon and gasoline in the "Handbook of Chemistry and Physics" (large blue book next to the oxygen tank), and enter the values into the table. Calculate the error between your values and the calculated values as a percentage of the tabulated values.
 
+2. Ask the other groups in your session for their values for the energy content of carbon and gasoline. Calculate the mean and the standard deviation of all the data points.
 
+3. How do your measurements compare to the tabulated values? How do your measurements compare to those from the other groups in your session? Likely there will be some discrepancies. What do you think could be the reason for this?
