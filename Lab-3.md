@@ -1,16 +1,33 @@
-For the manual of Lab 3 please see [Lab 3 manual](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Measurement%20of%20Heat%20of%20Combustion%20using%20a%20Bomb%20Calorimeter.pdf).
+Please follow the instructions on this page. You will run the experiment 4 times. The first run will be a calibration run in which you know the energy content of your sample, and use your experimental result to calculate the specific heat capacity for your system. In the next three runs you will determine the energy content of three different substances: carbon, gasoline, and a dry food item of your choice.
+For additional information please see [Lab 3 manual](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Measurement%20of%20Heat%20of%20Combustion%20using%20a%20Bomb%20Calorimeter.pdf).
 
-Setup:
+**Setup:**
 
-Place the silver oval pot into the bomb calorimeter (white pot).
+Place the silver oval pot into the bomb calorimeter (white pot) such that the extrusions on the bottom are aligned.
 
-Place the lid of the silver canister onto the stand. Cut 10 cm of fuse wire. Lift the metal sleeves on the frame, stick the ends of the wire through the holes, and wrap them around the frame a few times. Push the metal sleeves back down. This procedure ensures an electrical connection exists. Bend the wire so that it does not touch anything else. Place the crucible into the frame. 
+Place the lid of the silver canister onto the stand. Cut exactly 10 cm of fuse wire. This length contains 23 calories. Lift the metal sleeves on the frame, stick the ends of the wire through the holes, and wrap them around the frame a few times. Push the metal sleeves back down. This procedure ensures an electrical connection exists. Bend the wire so that it does not touch anything else. Place the crucible into the frame. 
 
-Your first run-through will be a calibration run. For this, take one tablet of benzoic acid out of the jar and weigh it. Write down the exact weight, and place the the tablet into the crucible.
+Your first run-through will be a calibration run. For this, take one tablet of benzoic acid out of the jar and weigh it. Write down the exact weight, and place the the tablet into the crucible. Place the lid of the canister onto the canister and screw it shut.
 
-Make the following circuit on your breadboard and connect the thermistor to it (same as in the previous labs). Connect the output and ground to Channel 0 on the NI DAQ.
+Ask Mike to fill your canister with oxygen. He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurise it to 20 atm. This will ensure fuel-lean combustion.
+
+Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister. Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
+Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk. Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.
+
+Make the following circuit on your breadboard and connect the thermistor to it (same as in the previous labs). 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermistor%20Circuit%20Diagram%201.1a.PNG)
 
 **Fig. 2: A voltage divider circuit for a thermistor.**
 
+Connect the output and ground to Channel 0 on the NI DAQ. Make sure your breadboard is plugged in and turned on. Open the Calorimeter VI on the computer. Select Channel 0 in the drop down menu and make sure that V. Ref is 5 and R. ratio is 1.3
+
+**Execution:**
+
+Turn the black knob on the top of the bomb calorimeter to start the mixer. Start the VI. The temperature recording should be room temperature (around 21°C). If there is a second measurement on your graph, ignore it. 
+
+Now press the silver button on the ignition unit (white metal box next to bomb calorimeter) to ignite your sample. Watch the VI. The temperature should increase by several degrees. Wait for the temperature to equilibrate at its higher value. This might take 10 minutes or so. Once the temperature has equilibrated, stop the VI and save the data.
+
+**Re-setting the experiment:**
+
+Turn off the mixer motor and remove the timing belt. Open the bomb calorimeter and place the lid on its stand. Disconnect the two black cables and take the canister out of the bomb calorimeter. The canister is still pressurised! Twist the tall metal knob to open the valve and let the pressure equilibrate. Use a towel to absorb any water that might have collected in the other valve, otherwise it might get pushed into the canister when you re-pressurise, which might prevent your next sample from igniting. Then open the canister and place the lid on its stand. The main part of the fuse wire should have burned away, but there 
