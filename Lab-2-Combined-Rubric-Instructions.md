@@ -54,6 +54,7 @@ Summarize your findings.
 ## Appendix: MATLAB (or Python) scripts (5%)
 You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
 
-# Final Note: Nan Xue outlined areas that need improvement in his email (see Blackboard) for your learning.  Please review the common mistakes listed there and make sure you do not make them again.
+# Final Note 
+Nan Xue outlined areas that need improvement in his email (see Blackboard) for your learning.  Please review the common mistakes listed there and make sure you do not make them again.
 
 
