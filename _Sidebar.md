@@ -22,6 +22,8 @@
 * [Lab 2.2a](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2a)
 * [Lab 2.2b](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2b)
 
+### [Lab 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3)
+
 ## Lab Report
 
 ## Lab 1
