@@ -22,17 +22,17 @@ Discuss the scientific concept of the lab. Effectively present the objectives an
 
 Generally describe the procedures. It is best to make sketches.
 
-## Results (50%)
+## Results (55%)
 ### 2.1a. Temperature sensor
-* Plot the measured temperature (dial thermometer) and output voltage from the thermistor using MATLAB or Python.
-* Relate the 10kΩ thermistor’s voltage output (Vout) to resistance using the equation Rt = Vout*Rref/(Vin-Vout). Plot the (measured temperature and calculated resistance) data and fit a third order polynomial to it. 
-* Find the coefficients of the Steinhart-Hart equation from your data. The equation takes the form T(°C) = 1/(a + bln(R10) + cln(R10)^2 + d*ln(R10)^3) – 273.15.  It can be converted to a third order polynomial (see Steinhart-Hart slides on Blackboard). The coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
-* Use the Steinhart-Hart equation (use your set of coefficients) to convert from resistance to temperature, and compare your calculated temperatures to the temperatures measured by the dial thermometer. What does this tell you (discuss this in the discussion section)? 
+* Plot the measured temperature (dial thermometer) against the output voltage from the thermistor using MATLAB or Python.
+* Relate the 10kΩ thermistor’s voltage output (Vout) to resistance using the equation Rt = Vout*Rref/(Vin-Vout). Plot the measured temperature and calculated resistance data and fit a third order polynomial to it. 
+* Find the coefficients of the Steinhart-Hart equation from your data. The equation takes the form T(°C) = 1/(a + b*ln(R10) + c*ln(R10)^2 + d*ln(R10)^3) – 273.15.  It can be converted to a third order polynomial (see Steinhart-Hart slides on Blackboard). The coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
+* Use the Steinhart-Hart equation (use your set of coefficients) to convert from resistance to temperature, and compare your calculated temperatures to the temperatures measured by the dial thermometer. What does this tell you? 
 
 ### 2.1b. Pressure sensors
 * Honeywell sensor -- Graph the measured voltage and the calculated pressure along with a linear fit to the data
 * Show the equation relating voltage and pressure for the Jual pressure sensor 
-* Plot the voltage of the final pressure measured using the Jual sensor against the k of each run along with a linear fit using MATLAB.  
+* Plot the voltage of the final pressure measured using the Jual sensor against the _k_ of each run along with a linear fit using MATLAB (see 2.1b for details on _k_).  
 
 ### 2.1c. Displacement sensor
 * Plot measured voltage against the distance. Include a curve fit.
@@ -42,7 +42,7 @@ Generally describe the procedures. It is best to make sketches.
 * Present your best pressure-volume diagram showing the processes in the heat engine. The other two should go in the appendix.  Discuss your findings (in particular, discuss the thermodynamic processes at play on the PV diagram) in the discussion section.  
 
 ### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe) 
-* Include your best run chart for the temperature and pressure (similar to figure 4 in the manual for 2.2b). Use all three data sets for the error analysis.  Place the other two diagrams in the appendix. See that manual for additional questions, and answer them in the discussion session. 
+* Include your best run chart for the temperature and pressure (similar to figure 4 in the manual for [2.2b](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2b "Lab 2.2b")). Use all three data sets for the error analysis.  Place the other two diagrams in the appendix. There are additional questions throughout the lab write-up that need to be addressed in this section. 
 
 ## Discussion (25%)
 
@@ -51,8 +51,8 @@ Clearly discuss your experimental data. Discuss the trend(s) that your experimen
 ## Conclusion (5%)
 Summarize your findings.
 
-## Appendix: MATLAB (or Python) scripts (5%)
-You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.  Note that if you wait until the night before the report is due, get suck with a *horrible* bug, and use Excel to complete the remainder of the lab report, you will loose only 5% of your grade.
+## Appendix: MATLAB (or Python) Scripts
+You are expected to use MATLAB or Python for this lab (and for all following labs). Gone are the days where handling data in Excel was acceptable.  Now is your chance to learn MATLAB or Python. Your AIs are here to help you.
 
 # Final Note 
 Nan Xue outlined areas that need improvement in his email (see Blackboard) for your learning.  Please review the common mistakes listed there and make sure you do not make them again.
