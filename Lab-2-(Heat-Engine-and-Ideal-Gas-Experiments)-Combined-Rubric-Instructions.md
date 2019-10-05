@@ -28,8 +28,11 @@ Generally describe the procedures. It is best to make sketches.
 * Relate the 10kΩ thermistor’s voltage output (Vout) to resistance using the equation Rt = Vout*Rref/(Vin-Vout). Plot the measured temperature and calculated resistance data and fit a third order polynomial to it. 
 * Find the coefficients of the Steinhart-Hart equation from your data. The equation takes the form 
 
-<img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Steinhart-Hart.png" data-canonical-src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Steinhart-Hart.png" width="200" height="50" />
+<img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Steinhart-Hart.png" data-canonical-src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Steinhart-Hart.png" width="250" height="50" />
+
+
 ![Steinhart-Hart Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Steinhart-Hart.png)
+
 It can be converted to a third order polynomial (see Steinhart-Hart slides on Blackboard). The coefficients provided by PASCO for this particular sensor are a = 3.35x10^-3, b = 2.56x10^-4, c = 2.38x10^-6, and d = 8.37x10^-8.
 * Use the Steinhart-Hart equation (use your set of coefficients) to convert from resistance to temperature, and compare your calculated temperatures to the temperatures measured by the dial thermometer. What does this tell you? 
 
