@@ -32,7 +32,7 @@ Generally describe the procedures. It is best to make sketches.
 ### 2.1b. Pressure sensors
 * Honeywell sensor -- Graph the measured voltage and the calculated pressure along with a linear fit to the data
 * Show the equation relating voltage and pressure for the Jual pressure sensor 
-* Plot the voltage of the final pressure measured using the Jual sensor against the _k_ of each run along with a linear fit using MATLAB (see 2.1b for details on _k_).  
+* Plot the voltage of the final pressure measured using the Jual sensor against the _k_ of each run along with a linear fit using MATLAB (see [2.1b Analysis Section](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1b-Pressure#analysis-pasco-sensor "Lab 2.1b Analysis Section") for details on _k_).  
 
 ### 2.1c. Displacement sensor
 * Plot measured voltage against the distance. Include a curve fit.
