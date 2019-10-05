@@ -12,7 +12,6 @@
 * [Lab 1.2 LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView)
 
 ### [Lab 2.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1)
-* [Safety](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1-Safety-Information-and-an-Apology)
 * [Lab 2.1a](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1a-Temperature)
 * [Lab 2.1b](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1b-Pressure)
 * [Lab 2.1c](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1c-Displacement)
