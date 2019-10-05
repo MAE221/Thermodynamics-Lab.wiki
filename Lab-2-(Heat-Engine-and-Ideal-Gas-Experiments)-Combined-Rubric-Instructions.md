@@ -42,7 +42,7 @@ Generally describe the procedures. It is best to make sketches.
 * Present your best pressure-volume diagram showing the processes in the heat engine. The other two should go in the appendix.  Discuss your findings (in particular, discuss the thermodynamic processes at play on the PV diagram) in the discussion section.  
 
 ### 2.2b. Ideal gas law analysis  (Ideal Gas Law Syringe) 
-* Include your best run chart for the temperature and pressure (similar to figure 4 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Ideal%20Gas%201.2b.png) in the manual for [2.2b](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2b "Lab 2.2b")). Use all three data sets for the error analysis.  Place the other two diagrams in the appendix. There are additional questions throughout the lab write-up that need to be addressed in this section. 
+* Include your best run chart for the temperature and pressure (similar to figure 4 in the manual for [2.2b](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Ideal%20Gas%201.2b.png "Lab 2.2b")). Use all three data sets for the error analysis.  Place the other two diagrams in the appendix. There are additional questions throughout the lab write-up that need to be addressed in this section. 
 
 ## Discussion (25%)
 
