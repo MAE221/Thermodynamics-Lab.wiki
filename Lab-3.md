@@ -65,7 +65,7 @@ Turn off the mixer motor and remove the timing belt. Open the bomb calorimeter a
 For this lab, you do not need to submit a full lab report. Instead, each group will submit a short results page by the end of the lab session. Use the following template for your analysis: [Lab Report Template](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_Report_3_template.docx)
 1. Calculate the effective heat capacity c using the data from your calibration run, and the following equation:
  ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/bombCalorimeter_eqn1.png) Calculate the energy content q of each of your samples using the temperature difference before and after ignition and the following equation:
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/bombCalorimeter_eqn2.png)
+![eqn2|624x178,20%](https://github.com/MAE221/Thermodynamics-Lab/blob/master/bombCalorimeter_eqn2.png)
 Enter your calculated values into the table. Then look up the tabulated values for carbon and gasoline in the "Handbook of Chemistry and Physics" (large blue book next to the oxygen tank), and enter the values into the table. Calculate the error between your values and the calculated values as a percentage of the tabulated values.
 
 2. Ask several other groups in your session for their values for the energy content of carbon and gasoline. Calculate the mean and the standard deviation of all the data points.
