@@ -34,20 +34,22 @@ For the remaining runs you will place the crucible on the scale, tare, and add 1
 2. Gasoline
 3. Dry food item. 
 
+Write down the exact weight of your fuel.
+
 ### Canister Assembly:
 
-Place the lid of the canister onto the canister (step 1) and screw it shut using the lid fastener (step 2) as shown below. Take your assembled canister to Mike who will fill your canister with oxygen (step 3). He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurize it to 20 atm. This will ensure fuel-lean combustion.
+Place the lid of the canister onto the canister (step 1) and screw it shut using the lid fastener (step 2) as shown below. Do not tilt your canister, otherwise fuel might fall out of the crucible. Take your assembled canister to Mike. He will use the large oxygen tank to flush the nitrogen out of your canister and then pressurize it to 20 atm (step 3). This will ensure fuel-lean combustion (much more oxygen than fuel). This is necessary so that the product of the reaction does not get in the way of the reaction, and the fuel will combust entirely.
 
 ![Canister Assembly ](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CanisterSetUp2.JPG)
 
 ### Bomb Calorimeter setup:
 
 Place the silver oval pot into the bomb calorimeter (white pot) such that the extrusions on the bottom are aligned. Place the canister into the bomb calorimeter such that its three feet align with the circle on the bottom as show in step 1 and 2 (otherwise the mixer blade might hit the canister). Insert the two black cables into the lid of the canister (step 3). Either orientation is fine because the point is just to pass a high current through the fuse wire to heat it up.
-Fill exactly 2 litres of water into the bomb calorimeter using the large plastic measuring beacons on the ground next to your desk. 
+Fill exactly 2 litres of water into the silver oval pot using the large plastic measuring beacons on the ground next to your desk. If you spill water into the white bucket, you need to empty the silver pot and refill it again because you need exactly 2 litres in the pot for your calibration to be accurate.
 
 ![Bomb Calorimeter setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CaloSetup.JPG)
 
-Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor.The completed bomb calorimeter setup is shown below.
+Close the lid of the bomb calorimeter. Attach the timing belt around the two rotating parts on the top of the bomb calorimeter. This connects the mixer to its motor. The completed bomb calorimeter setup is shown below.
 
 ![Completed Setup](https://github.com/MAE221/Thermodynamics-Lab/blob/master/CompleteBombCaloSetup.JPG)
 
