@@ -9,3 +9,29 @@ Mixing is a common process found in many thermodynamic applications from your si
 
 ![Mixing chamber test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab4%20-%20WriteUp.JPG)
 
+### Materials:
+* Two buckets filled with water (one “cold”, one room temperature “hot”). One empty bucket for
+collecting discharge.
+* Two needle valves (one for cold stream, one for hot stream)
+* Graduated cylinder for collecting mixture
+* Three hoses and three hose pinch clamps. One hose from cold bucket to needle valve, one from
+“hot” bucket to needle valve, and one from graduated cylinder to empty discharge bucket.
+* Three thermistors (prewired): one upstream of the cold water needle valve, one upstream of the
+“hot” water needle valve and one downstream of mixing chamber.
+* LabView Hot Shower VI
+* NI DAQ board
+
+### Procedure
+Connect the cold and “hot” water hoses to the needle valve as shown in the Figure below. Measure flow rate: Pinch the hose clamp of the warm water. Open the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone. Get the stop watch ready. Pinch the discharge line hose clamp. Measure the change in volume and the time to find the flow rate. Unpinch the discharge line hose clamp and allow the water to discharge. Unpinch the hot water hose clamp and open the hot water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates. This is case 1 both needle valves at fully open position. Repeat the experiment twice more for two other flow rates: Close the hot water stream by pinching the hose clamp. Adjust the needle valve of the cold flow to partially open position. Measure the cold flow rate as done previously. Unclamp the hot water line and discharge line allow the flows to
+stabilize and record the temperatures and flow rate. Repeat for a third flow condition.
+
+
+### Analysis and Lab report
+For each of the three test conditions, apply conservation of mass to determine the exit mass flow rate and apply first law of thermodynamics to determine the exit temperature. Compare the measured exit temperature with the calculated temperature. Discuss results.
+
+* Calculations of mass flow rate
+* A graph showing measured Tcold, Thot, and Tmix for the three mass flow rate conditions
+* Application of the mass and energy balance to determine the exit flow rate and exit
+temperature for each condition.
+* Comparison of measured Tmix and calculated Tmix for the three conditions and discussion of
+any discrepancy between experimental and theoretical results.
