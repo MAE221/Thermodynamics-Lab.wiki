@@ -23,10 +23,12 @@ collecting discharge.
 ### Procedure
 Connect the cold and “hot” water hoses to the needle valve as shown in the Figure below. 
 [IMAGE OF SETUP]
-To Measure flow rate: First pinch the hose of the warm water using the clamp. Twist the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone. Get the stop watch ready. Pinch the discharge line hose clamp and measure the change in volume and the time to find the flow rate.
+To Measure flow rate: First pinch the hose of the warm water using the clamp. Twist the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone.
 
+[IMAGE OF FLOW RATE SETUP]
 
-[IMAGE OF FLOW RATE SETUP and EQUATION]
+ Get the stop watch ready. Pinch the discharge line hose clamp and measure the change in volume and the time to find the flow rate:
+![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRate.JPG)
 
 2) Unpinch the discharge line hose clamp and allow the water to discharge. Unpinch the hot water hose clamp and open the hot water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates. 
 
