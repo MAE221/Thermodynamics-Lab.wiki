@@ -20,11 +20,12 @@ Mixing is a common process found in many thermodynamic applications from your si
 * NI DAQ board
 
 ### Procedure
-Connect the cold and hot water hoses to the needle valves and ensure that the discharge hose exit is in the bucket on the ground as shown in the image below.
+Connect the cold and hot water hoses to the needle valves and ensure that the discharge hose exit is in the bucket on the ground as shown in the image below. The cold water bucket should be filled with a mixture of water and ice while the hot water bucket will be filled with warm tap water.
 
 ![Test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/LabSetup.JPG)
 
-To Measure flow rate: First pinch the hose of the warm water using the clamp. Twist the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone.
+Once there is water in the buckets we can measure the flow rate of the water. To do this turn on the cold tap water measuring the number of turns. 
+ pinch the hose of the warm water using the clamp. Twist the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone.
 
 [IMAGE OF FLOW RATE SETUP]
 
