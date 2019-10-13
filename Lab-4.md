@@ -28,6 +28,7 @@ Where the energy flow rate is given by:
 In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
 
 Question 1) Write down the mass balance expression for the water flowing into and out of the mixing chamber.
+
 Question 2) Write down the energy flow expression for the water flowing into and out of the mixing chamber. Are all these terms (enthalpy, kinetic energy, and potential energy) important in this case?
 
 
