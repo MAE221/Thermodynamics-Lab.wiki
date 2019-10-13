@@ -20,13 +20,13 @@ A short paragraph summarizing your work, including the task and the results.
 
 Discuss the scientific concept of the lab. Effectively present the objectives and purpose of the lab.
 
-[Introduction](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Introduction.JPG)
+![Introduction](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Introduction.JPG)
 
 ## Experimental procedure (10%)
 
 Generally describe the procedures. It is best to make sketches.
 
-[Method](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Method.JPG)
+![Method](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Method.JPG)
 
 ## Results (55%)
 ### 2.1a. Temperature sensor
