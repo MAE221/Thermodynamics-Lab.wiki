@@ -15,7 +15,7 @@ Mixing is a common process found in many thermodynamic applications from your si
 * Two needle valves (one for cold stream, one for hot stream)
 * Graduated cylinder for collecting mixture
 * Three hoses and one hose pinch clamp. One hose from cold bucket to needle valve, one from “hot” bucket to needle valve, and one from graduated cylinder to the discharge bucket.
-* Three thermistors (prewired): one upstream of the cold water needle valve, one upstream of the “hot” water needle valve and one downstream of mixing chamber.
+* Three thermistors (pre-wired): one upstream of the cold water needle valve, one upstream of the “hot” water needle valve and one downstream of mixing chamber.
 * LabView Hot Shower VI
 * NI DAQ board
 
@@ -24,13 +24,11 @@ Connect the cold and hot water hoses to the needle valves and ensure that the di
 
 ![Test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/LabSetup.JPG)
 
-Once there is water in the buckets we can measure the flow rate of the water. To do this turn on the cold tap water measuring the number of turns. 
- pinch the hose of the warm water using the clamp. Twist the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone.
+Once there is water in the buckets we can measure the flow rate of the water. To do this twist the cold flow needle valve to the fully open position measuring the number of turns. Let water flow till all air bubbles are gone. Pinch the discharge line hose clamp and wait for the water to backup in the hose into the cylinder. Start a timer when water reaches a readable start level (1) and measure the change in volume and over a certain time (2):
 
-[IMAGE OF FLOW RATE SETUP]
+![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateMeasurement.JPG)
 
- Get the stop watch ready. Pinch the discharge line hose clamp and measure the change in volume and the time to find the flow rate:
-
+Once the change in volume of water and time (t) are measured the mass flow rate can be calculated from: 
 ![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRate.JPG)
 
 Unpinch the discharge line hose clamp and allow the water to discharge. 
