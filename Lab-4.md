@@ -9,10 +9,23 @@ Mixing is a common process found in many thermodynamic applications from your si
 
 ![T Junction Pipe](https://github.com/MAE221/Thermodynamics-Lab/blob/master/ControlVolume.JPG)
 
-The conservation of mass principle states that the change in mass within the control volume is
-equal to the mass inflow minus the mass outflow. This can be expressed as a rate equation:
+The conservation of mass principle states that the change in mass within the control volume is equal to the mass inflow minus the mass outflow. This can be expressed as a rate equation:
 
+![Mass Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateEquation.JPG)
 
+When flow is steady, the mass in the control volume is fixed. Therefore, the change in mass flow rate is zero and the mass balance for a steady process is:
+
+![Steady State Mass Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateEquationSteadyState.JPG)
+
+Question 1) Write down the mass balance expression for the water flowing into and out of the mixing chamber.
+
+Similar to the mass flow rate system described above, the energy within the control volume of a steady flow system is also fixed:
+
+![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRateEquationSteadyState.JPG)
+
+Where the energy flow rate is given by:
+
+![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRate.JPG)
 
 In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
 
