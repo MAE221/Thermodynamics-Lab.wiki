@@ -22,15 +22,23 @@ collecting discharge.
 * NI DAQ board
 
 ### Procedure
-Connect the cold and “hot” water hoses to the needle valve as shown in the Figure below. Measure flow rate: Pinch the hose clamp of the warm water. Open the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone. Get the stop watch ready. Pinch the discharge line hose clamp. Measure the change in volume and the time to find the flow rate. Unpinch the discharge line hose clamp and allow the water to discharge. Unpinch the hot water hose clamp and open the hot water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates. This is case 1 both needle valves at fully open position. Repeat the experiment twice more for two other flow rates: Close the hot water stream by pinching the hose clamp. Adjust the needle valve of the cold flow to partially open position. Measure the cold flow rate as done previously. Unclamp the hot water line and discharge line allow the flows to
-stabilize and record the temperatures and flow rate. Repeat for a third flow condition.
+Connect the cold and “hot” water hoses to the needle valve as shown in the Figure below. 
 
+1) Measure flow rate: Pinch the hose clamp of the warm water. Open the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone. Get the stop watch ready. Pinch the discharge line hose clamp. Measure the change in volume and the time to find the flow rate. 
+
+2) Unpinch the discharge line hose clamp and allow the water to discharge. Unpinch the hot water hose clamp and open the hot water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates. 
+
+3) This is case 1 both needle valves at fully open position. Repeat the experiment twice more for two other flow rates: 
+
+* Close the hot water stream by pinching the hose clamp. Adjust the needle valve of the cold flow to partially open position. Measure the cold flow rate as done previously. Unclamp the hot water line and discharge line allow the flows to stabilize and record the temperatures and flow rate. 
+
+* Repeat for a third flow condition of your choice.
 
 ### Analysis and Lab report
 For each of the three test conditions, apply conservation of mass to determine the exit mass flow rate and apply first law of thermodynamics to determine the exit temperature. Compare the measured exit temperature with the calculated temperature. Discuss results.
 
 * Calculations of mass flow rate
-* A graph showing measured Tcold, Thot, and Tmix for the three mass flow rate conditions
+* A graph showing measured $T_{cold}$, Thot, and Tmix for the three mass flow rate conditions
 * Application of the mass and energy balance to determine the exit flow rate and exit
 temperature for each condition.
 * Comparison of measured Tmix and calculated Tmix for the three conditions and discussion of
