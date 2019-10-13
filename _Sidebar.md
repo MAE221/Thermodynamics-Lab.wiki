@@ -33,3 +33,5 @@
 * [Lab Report 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-(Heat-Engine-and-Ideal-Gas-Experiments)-Combined-Rubric-Instructions)
 ## Lab 3
 * [Lab Report 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-3)
+## Lab 4
+* [Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report--4)
