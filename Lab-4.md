@@ -24,7 +24,7 @@ Connect the cold and hot water hoses to the needle valves and ensure that the di
 
 ![Test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/LabSetup.JPG)
 
-Once there is water in the buckets we can measure the flow rate of the water. To do this twist the cold flow needle valve to the fully open position measuring the number of turns. Let water flow till all air bubbles are gone. Pinch the discharge line hose clamp and wait for the water to backup in the hose into the cylinder. Start a timer when water reaches a readable start level (1) and measure the change in volume and over a certain time (2):
+Once there is water in the buckets we can measure the flow rate of the hot water. To do this twist the hot flow needle valve to the fully open position measuring the number of turns. Let water flow till all air bubbles are gone. Pinch the discharge line hose clamp and wait for the water to backup in the hose into the cylinder. Start a timer when water reaches a readable start level (1) and measure the change in volume and over a certain time (2):
 
 ![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateMeasurement.JPG)
 
@@ -33,13 +33,11 @@ Once the change in volume of water and time (t) are measured the mass flow rate 
 
 Unpinch the discharge line hose clamp and allow the water to discharge. 
 
-Next, Unpinch the hot water hose clamp and open the hot water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates. 
+Next, open the cold water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates.
 
-3) This is case 1 both needle valves at fully open position. Repeat the experiment twice more for two other flow rates: 
+This is case 1 both needle valves at fully open position. Repeat the experiment twice more for two other flow rates. Adjust the needle valve of the cold flow to partially open position. Measure the cold flow rate as done previously. Open the hot water valve completely (mass flow rate is known from previous step) and allow the flows to stabilize before recording the temperatures. 
 
-* Close the hot water stream by pinching the hose clamp. Adjust the needle valve of the cold flow to partially open position. Measure the cold flow rate as done previously. Unclamp the hot water line and discharge line allow the flows to stabilize and record the temperatures and flow rate. 
-
-* Repeat for a third flow condition of your choice.
+Repeat for a third flow condition of your choice making sure you measure the flow rates (you might need to measure both if you do not pick a flow rate that is already known) and allow the flows to stabilize before measuring the temperature.
 
 ### Analysis and Lab report
 For each of the three test conditions, apply conservation of mass to determine the exit mass flow rate and apply first law of thermodynamics to determine the exit temperature. Compare the measured exit temperature with the calculated temperature. Discuss results.
