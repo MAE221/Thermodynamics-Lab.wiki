@@ -1,8 +1,8 @@
 Lab 4: Hot Shower Water Mixing
 
 ## Objectives:
-1. To measure mass flow rate
-2. To apply conservation of mass and first law of thermodynamic to analyze a system:
+1. Measure mass flow rate
+2. Apply conservation of mass and first law of thermodynamic to analyze a system.
 
 ### Background:
 Mixing is a common process found in many thermodynamic applications from your simple in-home faucet to industrial feedwater heaters used in power plants. In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
@@ -16,15 +16,17 @@ collecting discharge.
 * Graduated cylinder for collecting mixture
 * Three hoses and three hose pinch clamps. One hose from cold bucket to needle valve, one from
 “hot” bucket to needle valve, and one from graduated cylinder to empty discharge bucket.
-* Three thermistors (prewired): one upstream of the cold water needle valve, one upstream of the
-“hot” water needle valve and one downstream of mixing chamber.
+* Three thermistors (prewired): one upstream of the cold water needle valve, one upstream of the “hot” water needle valve and one downstream of mixing chamber.
 * LabView Hot Shower VI
 * NI DAQ board
 
 ### Procedure
 Connect the cold and “hot” water hoses to the needle valve as shown in the Figure below. 
+[IMAGE OF SETUP]
+To Measure flow rate: First pinch the hose of the warm water using the clamp. Twist the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone. Get the stop watch ready. Pinch the discharge line hose clamp and measure the change in volume and the time to find the flow rate.
 
-1) Measure flow rate: Pinch the hose clamp of the warm water. Open the cold flow needle valve to the fully open position. Let water flow till all air bubbles are gone. Get the stop watch ready. Pinch the discharge line hose clamp. Measure the change in volume and the time to find the flow rate. 
+
+[IMAGE OF FLOW RATE SETUP and EQUATION]
 
 2) Unpinch the discharge line hose clamp and allow the water to discharge. Unpinch the hot water hose clamp and open the hot water needle valve to the fully open position. Allow the water to flow until the air bubbles are gone. You should have two steady flows of hot and cold each at the maximum flow condition. Open the Lab View Hot Shower VI and click Run. Observe the three temperatures. Once the three are steady, click save and record the three temperatures and the flow rates. 
 
@@ -38,9 +40,7 @@ Connect the cold and “hot” water hoses to the needle valve as shown in the F
 For each of the three test conditions, apply conservation of mass to determine the exit mass flow rate and apply first law of thermodynamics to determine the exit temperature. Compare the measured exit temperature with the calculated temperature. Discuss results.
 
 * Calculations of mass flow rate
-* A graph showing measured $T_{cold}$, Thot, and Tmix for the three mass flow rate conditions
-![\Large \dot{m_1}=\dot{m_2}](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
-* Application of the mass and energy balance to determine the exit flow rate and exit
-temperature for each condition.
+* A graph showing measured temperature of the cold water (Tc), hot water (Th), and mixed water (Tm) for the three mass flow rate conditions
+* Application of the mass and energy balance to determine the exit flow rate and exit temperature for each condition.
 * Comparison of measured Tmix and calculated Tmix for the three conditions and discussion of
 any discrepancy between experimental and theoretical results.
