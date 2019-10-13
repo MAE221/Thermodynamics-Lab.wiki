@@ -27,6 +27,8 @@ Where the energy flow rate is given by:
 
 ![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRate.JPG)
 
+2)Write down the energy flow expression for the water flowing into and out of the mixing chamber. Are all these terms (enthalpy, kinetic energy, and potential energy) important in this case?
+
 In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
 
 ![Mixing chamber test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab4%20-%20WriteUp.JPG)
