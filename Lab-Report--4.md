@@ -1,4 +1,4 @@
-# These are the instructions and rubric for Lab Report 4
+# Instructions and rubric for Lab Report 4
 
 Lab Report 4 is due at the beginning of your lab the week of October 28th.
 
