@@ -36,12 +36,12 @@ Generally describe the procedures. It is best to make sketches.
 
 ![Results](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Results.JPG)
 
-## Discussion (25%)
+## Discussion (15%)
 Compare results to your analytical calculations and outline sources of error.
 
-![Discussion](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Results.JPG)
+![Discussion](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Discussion.JPG)
 
-## Conclusion (5%)
+## Conclusion (15%)
 Summarize your findings.
 
 ![Conclusion](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Conclusion.JPG)
