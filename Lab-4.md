@@ -64,10 +64,5 @@ Repeat the experiment twice more for two other flow rates. Adjust the needle val
 Repeat for a third flow condition of your choice making sure you measure the flow rates (you might need to measure both if you do not pick a flow rate that is already known) and allow the flows to stabilize before measuring the temperature.
 
 ### Analysis and Lab report
-For each of the three test conditions, apply conservation of mass to determine the exit mass flow rate and apply first law of thermodynamics to determine the exit temperature. Compare the measured exit temperature with the calculated temperature. Discuss results.
-
-* Calculations of mass flow rate
-* A graph showing measured temperature of the cold water (Tc), hot water (Th), and mixed water (Tm) for the three mass flow rate conditions
-* Application of the mass and energy balance to determine the exit flow rate and exit temperature for each condition.
-* Comparison of measured Tmix and calculated Tmix for the three conditions and discussion of
-any discrepancy between experimental and theoretical results.
+For each of the three test conditions, apply conservation of mass to determine the exit mass flow rate and apply first law of thermodynamics to determine the exit temperature. Compare the measured exit temperature with the calculated temperature. A full lab report is required for this lab. The grading instructions and rubric can be found here:
+[Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report--4)
