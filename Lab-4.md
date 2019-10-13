@@ -17,8 +17,6 @@ When flow is steady, the mass in the control volume is fixed. Therefore, the cha
 
 ![Steady State Mass Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateEquationSteadyState.JPG)
 
-Question 1) Write down the mass balance expression for the water flowing into and out of the mixing chamber.
-
 Similar to the mass flow rate system described above, the energy within the control volume of a steady flow system is also fixed:
 
 ![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRateEquationSteadyState.JPG)
@@ -27,11 +25,15 @@ Where the energy flow rate is given by:
 
 ![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRate.JPG)
 
-2)Write down the energy flow expression for the water flowing into and out of the mixing chamber. Are all these terms (enthalpy, kinetic energy, and potential energy) important in this case?
-
 In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
 
+Question 1) Write down the mass balance expression for the water flowing into and out of the mixing chamber.
+Question 2) Write down the energy flow expression for the water flowing into and out of the mixing chamber. Are all these terms (enthalpy, kinetic energy, and potential energy) important in this case?
+
+
 ![Mixing chamber test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab4%20-%20WriteUp.JPG)
+
+
 
 ### Materials:
 * Two buckets filled with water (one “cold”, one room temperature “hot”). 
