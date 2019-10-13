@@ -45,8 +45,3 @@ Compare results to your analytical calculations and outline sources of error.
 Summarize your findings.
 
 ![Conclusion](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Conclusion.JPG)
-
-# Final Note 
-Nan Xue outlined areas that need improvement in his email (see Blackboard) for your learning.  Please review the common mistakes listed there and make sure you do not make them again.
-
-
