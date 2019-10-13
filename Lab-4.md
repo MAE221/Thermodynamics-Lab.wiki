@@ -39,7 +39,7 @@ For each of the three test conditions, apply conservation of mass to determine t
 
 * Calculations of mass flow rate
 * A graph showing measured $T_{cold}$, Thot, and Tmix for the three mass flow rate conditions
-![\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
+![\Large \dot{m_1}=\dot{m_2}](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
 * Application of the mass and energy balance to determine the exit flow rate and exit
 temperature for each condition.
 * Comparison of measured Tmix and calculated Tmix for the three conditions and discussion of
