@@ -9,7 +9,7 @@ Mixing is a common process found in many thermodynamic applications from your si
 
 ![T Junction Pipe](https://github.com/MAE221/Thermodynamics-Lab/blob/master/ControlVolume.JPG)
 
-Figure 1.  T Junction Pipe Diagram. Incoming flows m1 and m2 are mixed in the faucet resulting in a mixed flow m3.
+Figure 1.  T Junction Pipe Diagram. Incoming flows (1) and (2) are mixed in the faucet resulting in a mixed flow (3).
 
 The conservation of mass principle states that the change in mass within the control volume is equal to the mass inflow minus the mass outflow. This can be expressed as a rate equation:
 
