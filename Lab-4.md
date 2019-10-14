@@ -20,6 +20,10 @@ When flow is steady, the mass in the control volume is fixed. Therefore, the cha
 ![Steady State Mass Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateEquationSteadyState.JPG)
 
 For a general control volume, the rate of energy entering the system can come from heat input <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub>,  the rate of work done on the control volume <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>in</sub> and, the energy transported into the control volume by the inlet mass flow <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Eout.JPG" width="12"><sub>in</sub> . Similarly, energy can leave the control volume as work output <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>out</sub>, heat output <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub> and, the energy transported out of the control volume by the outlet mass flow <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Eout.JPG" width="12"><sub>out</sub>.
+
+![Energy Balance](https://github.com/MAE221/Thermodynamics-Lab/blob/master/RealEnergyBalance.JPG)
+
+
 Similar to the mass flow rate system described above, the energy within the control volume of a steady flow system is also fixed:
 
 ![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRateEquationSteadyState.JPG)
