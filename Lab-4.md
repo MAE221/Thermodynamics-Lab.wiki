@@ -23,8 +23,7 @@ For a general control volume, the rate of energy entering the system can come fr
 
 ![Energy Balance](https://github.com/MAE221/Thermodynamics-Lab/blob/master/RealEnergyBalance.JPG)
 
-
-Similar to the mass flow rate system described above, the energy within the control volume of a steady flow system is also fixed:
+In the case of the system shown in Figure 1 there is no work done by or on the system and we can ignore external heat inputs and outputs (losses due to thermal conduction). Hence the Energy balance equation for the control volume of the steady flow system shown in Figure 1 is:
 
 ![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRateEquationSteadyState.JPG)
 
