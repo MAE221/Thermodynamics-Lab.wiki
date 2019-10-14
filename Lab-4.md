@@ -31,7 +31,7 @@ Where the energy flow rate is given by:
 
 ![Steady State Energy Flow Rate Equation](https://github.com/MAE221/Thermodynamics-Lab/blob/master/EnergyFlowRate.JPG)
 
-In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
+In this lab, you will be measuring the mass flow rate of two water streams: cold and hot and mixing the two streams in different proportions. The mixing chamber used in this experiment is shown in more detail in Figure 2. Using three thermistors, you will measure the cold stream, hot stream, and mixture temperature. You will apply the first law of thermodynamics in conjunction with continuity principles to calculate the predicted mixture temperature and compare that with measurements.
 
 Question 1) Write down the mass balance expression for the water flowing into and out of the mixing chamber.
 
@@ -39,7 +39,7 @@ Question 2) Write down the energy flow expression for the water flowing into and
 
 
 ![Mixing chamber test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab4%20-%20WriteUp.JPG)
-
+Figure 2. Details of the mixing chamber used in this experiment.
 
 
 ### Materials:
