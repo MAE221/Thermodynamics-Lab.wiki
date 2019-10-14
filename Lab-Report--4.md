@@ -1,6 +1,6 @@
 # Instructions and rubric for Lab Report 4
 
-Lab Report 4 is due at the beginning of your lab the week of October 28th.
+Lab Report 4 is due at the beginning of your lab the week of November 4.
 
 Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 (single-sided) pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This individual report must be a maximum of 2 (single-sided) pages.  
 
