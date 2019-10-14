@@ -5,7 +5,7 @@ Lab 4: Hot Shower Water Mixing
 2. Apply conservation of mass and first law of thermodynamic to analyze a system.
 
 ### Background:
-Mixing is a common process found in many thermodynamic applications from your simple in-home faucet to industrial feedwater heaters used in power plants. Let's look at a model system of an in-home faucet shown below:
+Mixing is a common process found in many thermodynamic applications from your simple in-home faucet to industrial feedwater heaters used in power plants. Let's look at a model system of an in-home faucet shown in Figure 1:
 
 ![T Junction Pipe](https://github.com/MAE221/Thermodynamics-Lab/blob/master/ControlVolume.JPG)
 
