@@ -53,13 +53,15 @@ Figure 2. Details of the mixing chamber used in this experiment.
 * NI DAQ board
 
 ### Procedure
-Connect the cold and hot water hoses to the needle valves and ensure that the discharge hose exit is in the bucket on the ground as shown in the image below. The cold water bucket should be filled with a mixture of water and ice while the hot water bucket will be filled with warm tap water.
+Connect the cold and hot water hoses to the needle valves and ensure that the discharge hose exit is in the bucket on the ground as shown in Figure 3. The cold water bucket should be filled with a mixture of water and ice while the hot water bucket will be filled with warm tap water.
 
 ![Test apparatus](https://github.com/MAE221/Thermodynamics-Lab/blob/master/LabSetup.JPG)
+Figure 3. Complete experimental setup. 
 
-Once there is water in the buckets we can measure the flow rate of the hot water. To do this twist the hot flow needle valve to the fully open position measuring the number of turns. Let water flow till all air bubbles are gone. Pinch the discharge line hose clamp and wait for the water to backup in the hose into the cylinder. Start a timer when water reaches a readable start level (1) and measure the change in volume and over a certain time (2):
+Once there is water in the buckets we can measure the flow rate of the hot water. To do this twist the hot flow needle valve to the fully open position measuring the number of turns. Let water flow till all air bubbles are gone. Pinch the discharge line hose clamp and wait for the water to backup in the hose into the cylinder. Start a timer when water reaches a readable start level (1 in Figure 4) and measure the change in volume and over a certain time (2 in Figure 4):
 
 ![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateMeasurement.JPG)
+Figure 4. Close up of cylinder used for flow rate measurements.
 
 Once the change in volume of water and time (t) are measured the mass flow rate can be calculated from: 
 ![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRate.JPG)
