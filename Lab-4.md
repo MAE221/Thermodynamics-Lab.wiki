@@ -61,6 +61,7 @@ Figure 3. Complete experimental setup.
 Once there is water in the buckets we can measure the flow rate of the hot water. To do this twist the hot flow needle valve to the fully open position measuring the number of turns. Let water flow till all air bubbles are gone. Pinch the discharge line hose clamp and wait for the water to backup in the hose into the cylinder. Start a timer when water reaches a readable start level (1 in Figure 4) and measure the change in volume and over a certain time (2 in Figure 4):
 
 ![Mass Flow Rate](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MassFlowRateMeasurement.JPG)
+
 Figure 4. Close up of cylinder used for flow rate measurements.
 
 Once the change in volume of water and time (t) are measured the mass flow rate can be calculated from: 
