@@ -26,3 +26,11 @@ Choose two more mass flow rates at which to repeat the above procedure. You shou
 
 ### Analysis:
 For each mass flow rate, plot the four states on a P-h diagram, calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? Perform an error analysis. Compare wattage measured in the motor to the power required by the compressor (based on measured states). How do they compare? Discuss results. 
+
+Refer to the graphs below for R-134a:
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_3.png)
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_4.png)
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_5.png)
