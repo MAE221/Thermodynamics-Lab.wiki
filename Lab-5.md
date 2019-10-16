@@ -7,13 +7,15 @@
 ### Background:
 Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in the figure below. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats.
 
-
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_1.png)
 
 ### Materials:
 
 -  A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. An electric meter measures the Watts consumed by the motor driving the compressor. 
 - LabView Refrigerator Heat Pump VI
 - NI DAQ board
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_1.png)
 
 ### Procedure:
 Connect T1, T2, T3, and T4 thermocouples to VI channel 0, 1, 2, and 3. 
