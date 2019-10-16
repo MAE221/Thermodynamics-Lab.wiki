@@ -6,7 +6,19 @@ All lab reports are to be emailed to mae221lab@gmail.com as a PDF. The group por
 
 The individual portion should include your last name, your first name, your lab section and your lab number. For example: Xue_Nan_Tuesday_Lab2.PDF
 
+## Abstract (10%)
 
+A short paragraph summarizing your work, including the task and the results.
+
+## Introduction (20%)
+
+Discuss the scientific concept of the lab. Effectively present the objectives and purpose of the lab.
+
+## Experimental procedure (10%)
+
+Generally describe the procedures. It is best to make sketches.
+
+## Results (30%)
 * Sketch the cycle and label state points 1 though 4. 
 * For each mass flow rate test condition:
   * Tabulated test measurements (Pressure, Temperature, Electricity Consumption)
@@ -15,3 +27,14 @@ The individual portion should include your last name, your first name, your lab 
   * Error analysis
   * Plot of effect of mass flow rate on COP.
   * Discussion of findings
+
+* Provide plots and pictures to illustrate your results.
+* Make sure to label all axes.
+* Use appropriate font sizes for the labels (it should match your report font size).
+* Make sure the data points are large enough to see clearly.
+
+## Discussion (15%)
+Compare results to your analytical calculations and outline sources of error.
+
+## Conclusion (15%)
+Summarize your findings.
