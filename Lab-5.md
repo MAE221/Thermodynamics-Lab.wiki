@@ -15,7 +15,7 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 - LabView Refrigerator Heat Pump VI
 - NI DAQ board
 
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_1.png)
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_2.png)
 
 ### Procedure:
 Connect T1, T2, T3, and T4 thermocouples to VI channel 0, 1, 2, and 3. 
