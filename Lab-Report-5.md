@@ -9,14 +9,23 @@ The individual portion should include your last name, your first name, your lab 
 ## Abstract (10%)
 
 A short paragraph summarizing your work, including the task and the results.
+* Aim of the lab
+* Statement of the main result
+* Brief overview of data collection methods
 
 ## Introduction (20%)
 
 Discuss the scientific concept of the lab. Effectively present the objectives and purpose of the lab.
+* Context: Statement of purpose and importance
+* Research questions
+* Scientific background
 
 ## Experimental procedure (10%)
 
 Generally describe the procedures. It is best to make sketches.
+* Explanation of general setup
+* Limitations of the setup
+* Measurement procedure
 
 ## Results (30%)
 * Sketch the cycle and label state points 1 though 4. 
@@ -24,9 +33,7 @@ Generally describe the procedures. It is best to make sketches.
   * Tabulated test measurements (Pressure, Temperature, Electricity Consumption)
   * Calculations and tabulated results
   * Plot of state points and cycle on Pressure-Enthalpy diagram
-  * Error analysis
   * Plot of effect of mass flow rate on COP.
-  * Discussion of findings
 
 * Provide plots and pictures to illustrate your results.
 * Make sure to label all axes.
@@ -35,6 +42,11 @@ Generally describe the procedures. It is best to make sketches.
 
 ## Discussion (15%)
 Compare results to your analytical calculations and outline sources of error.
+* Error analysis
+
 
 ## Conclusion (15%)
 Summarize your findings.
+* Summary of the experiment
+* Statement of the result
+* How could this experiment be improved?
