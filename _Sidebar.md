@@ -1,6 +1,6 @@
 # [Home Page](https://mae221.github.io/Thermodynamics-Lab/)
 
-## Lab
+## Labs
 
 ### [Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)
 * [Thermocouple](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple)
@@ -27,12 +27,12 @@
 
 ### [Lab 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5)
 
-## Lab Report
+## Lab Reports
 
-## [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
+### [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
 
-## [Lab Report 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-(Heat-Engine-and-Ideal-Gas-Experiments)-Combined-Rubric-Instructions)
+### [Lab Report 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-(Heat-Engine-and-Ideal-Gas-Experiments)-Combined-Rubric-Instructions)
 
-## [Lab Report 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-3)
+### [Lab Report 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-3)
 
-## [Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report--4)
+### [Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report--4)
