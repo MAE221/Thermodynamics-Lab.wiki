@@ -36,3 +36,5 @@
 ### [Lab Report 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-3)
 
 ### [Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report--4)
+
+### [Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
