@@ -1,16 +1,23 @@
-### Objectives:
+## Objective:
 1.	To measure the coefficient of performance of a refrigeration/heat pump cycle.
 2.	To plot the state points and the cycle on a Pressure-Enthalpy diagram.
 3.	To determine the effect of refrigerant mass flow rate on coefficient of performance.
 4.	To measure the electricity consumption of the compressor motor and compare it with the power consumed by the compressor.
 
-### Background:
+## Introduction:
 Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in the figure below. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. 
 A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats.
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_1.png)
 
-### Materials:
+## Background:
+
+### Definitions of heat engine and heat pump
+A heat engine uses a thermodynamic cycle (a sequence of thermodynamic processes of the working fluid, such as compression, expansion and phase change that starts and ends at the same state) to extract work by transferring heat from a high temperature source to a low temperature environment (Fig. 1a). In this cycle, the heat is transferred from the high temperature reservoir to the low temperature reservoir and the work is done by the working fluid (e.g. water or Freon) involving a cycle of compression, expansion, and phase changes. Similarly, a heat pump (Fig. 1b) is used to pump the heat from a low temperature environment to a high temperature environment by adding external work via the working fluid (think about the air conditioner in your car). The working fluid in a heat pump undergoes a similar thermodynamic cycle to heat engine. Heat pumps have various practical applications in refrigeration and power generation. You can find them everywhere around you. 
+
+When a system at a given initial state goes through a sequence of thermodynamic processes and finally returns to the initial state, the system has executed a thermodynamic cycle (what is the cycle of a gasoline engine?).  Figure 1 shows a simplified schematic of heat engine and heat pump systems connecting low and high temperature heat sources. The system undergoing the heat engine cycle (Fig. 1a) delivers a net work to the surroundings during each cycle, which is called a power cycle. On the other hand, the system which pumps heat from the low temperature object to the high temperature environment by consuming a net work during each cycle is a heat pump or refrigeration system. Therefore, this cycle is called a heat pump or refrigeration cycle (what is the difference between a heat pump and a refrigerator?).
+
+## Materials:
 
 -  A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. An electric meter measures the Watts consumed by the motor driving the compressor. 
 - LabView Refrigerator Heat Pump VI
