@@ -17,6 +17,18 @@ A heat engine uses a thermodynamic cycle (a sequence of thermodynamic processes 
 
 When a system at a given initial state goes through a sequence of thermodynamic processes and finally returns to the initial state, the system has executed a thermodynamic cycle (what is the cycle of a gasoline engine?).  Figure 1 shows a simplified schematic of heat engine and heat pump systems connecting low and high temperature heat sources. The system undergoing the heat engine cycle (Fig. 1a) delivers a net work to the surroundings during each cycle, which is called a power cycle. On the other hand, the system which pumps heat from the low temperature object to the high temperature environment by consuming a net work during each cycle is a heat pump or refrigeration system. Therefore, this cycle is called a heat pump or refrigeration cycle (what is the difference between a heat pump and a refrigerator?).
 
+### Performance of refrigeration and heat pump cycle 
+Let us now consider the energy balance of the heat pump cycle shown in Fig.1. In the heat pump cycle,   is the total heat transferred into the system from the cold environment and  is the heat discharged by the system to the hot body at each cycle.   is the work required to accomplish the heat transfer of   from the low temperature source to the high temperature source. The quantities, ,  , and   are related by the following energy balance equation (the first law of thermodynamics),
+ .                                                                      (1)
+Since   is the work input   must be greater than . 
+The coefficient of performance (COP) of a refrigeration cycle is defined as the ratio of the amount of heat removed from the cold object to the hot reservoir at each cycle, , to the amount of net work required to accomplish this heat transfer. Thus, the coefficient of performance), , is
+  (Refrigeration cycle).                                            (2)
+
+The performance of heat pump is to evaluate how much heat is pumped to the high temperature reservoir by unit work input. Therefore, similarly to the COP definition of the refrigerator, the coefficient of performance of a heat pump can be defined as
+                                      (Heat pump cycle).                                                (3)
+What is the relation between the two COPs?
+
+
 ## Materials:
 
 -  A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. An electric meter measures the Watts consumed by the motor driving the compressor. 
