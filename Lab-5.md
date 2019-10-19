@@ -50,28 +50,29 @@ By comparing the cycle shown in Figure 1 with that in Figure 2b, you see that th
 This idealised cycle is plotted in the p-h and T-s diagrams in Figure 3. The yellow region represents the phase equilibrium of gas and liquid. The thermodynamic cycle can be summarised as
 
 1 -> 2: Isentropic compression (superheated vapour)
+
 2 -> 3: Constant pressure condensation (vapor -> unsaturated liquid)
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn4.png)
 
 3 -> 4: Constant enthalpy expansion (unsaturated liquid phase -> vapour-gas equilibrium)
+
 4 -> 1: Constant pressure vaporisation (vapour-gas equilibrium -> superheated vapour)
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn5.png)
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_8.png)
+
 *Figure 3: Idealized refrigerator and heat pump cycle on the p-h and T-s diagrams.*
 
-### Estimation of the COPs
-There are many ways to estimate the COPs depending on how you measure the Q<sub>in</sub>, Q<sub>out</sub>, and W<sub>cycle</sub> in Equation 2.  
-       	One way is to measure the Q<sub>in</sub> and/or Q<sub>out</sub> using the water flow rates and temperature increases of in the two water reservoirs, and the W<sub>cycle</sub> for the compressor using an electrical power meter. Thus, the COPs can be calculated from the measured heat fluxes
+### Estimation of the Coefficients of Performance
+There are many ways to estimate the COPs depending on how you measure the Q<sub>in</sub>, Q<sub>out</sub>, and W<sub>cycle</sub> in Equation 2. One way is to measure the Q<sub>in</sub> and/or Q<sub>out</sub> using the water flow rates and temperature increases of the two water reservoirs, and the W<sub>cycle</sub> for the compressor using an electrical power meter. Thus, the COPs can be calculated from the measured heat fluxes
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn6.png)
 
-and the electrical power for the compressor using Eq.2. Here m is the mass flow rate, C the specific heat, and T the temperature of the cooling water.
+and the electrical power for the compressor using Equation 2. Here m is the mass flow rate, C the specific heat, and T the temperature of the cooling water.
 
-Another way is to calculate the Q<sub>in</sub> and/or Q<sub>out</sub> for the COPs from the measured cycle on the p-h and T-s diagrams using the enthalpy changes on p-h diagram or Equations 4 and 5. 
-	In the heat of phase transformation lab you learned that the amount of heat associated with the phase transformation of unit mass of the material is the heat of transformation, l<sub>12</sub>=Q/m. From the First Law, the change in the specific internal energy per unit mass of Freon is given by 
+Another way is to calculate the Q<sub>in</sub> and Q<sub>out</sub> using either the enthalpy changes on the p-h diagram or Equations 4 and 5. The amount of heat associated with the phase transformation of a unit mass of the material is the heat of transformation, l<sub>12</sub>=Q/m. From the First Law, the change in the specific internal energy per unit mass of R-134a is given by 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn7.png)
 
@@ -83,22 +84,40 @@ Using the p-h and T-s diagrams, you should be able to figure out how to calculat
 
 ## Materials:
 
--  A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. An electric meter measures the Watts consumed by the motor driving the compressor. 
+-  A refrigeration/heat pump apparatus with four temperatures sensors and two pressure sensors. A throttle allows adjustment of the mass flow rate of refrigerant. An electric meter measures the Watts consumed by the motor driving the compressor. 
 - LabView Refrigerator Heat Pump VI
 - NI DAQ board
 
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_2.png)
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_12.jpeg)
 
-## Experimental Apparatus
+*Figure 4: Top view of the experimental setup.*
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_13.jpeg)
+
+*Figure 5: Front view of the experimental setup.*
 
 ## Procedure:
-Connect thermocouples T1, T2, T3, and T4 to channels 0, 1, 2, and 3 on the NI DAQ. 
-Adjust the throttle valve to the desired mass flow rate. Wait 15 minutes to reach thermal equilibrium. Run the VI to capture the temperatures. Record the pressures from the pressure gages. Record the mass flow rate and the wattage on the motor. Repeat this three times.
+Make sure that the four thermocouples are connected to channels 0, 1, 2, and 3 on the NI DAQ. Turn on the power supply powering the two fans. Then plug in the power for the compressor. Do not run the compressor without running the fans, as this will cause the compressor to overheat. Make sure not to touch the fans or get clothing/hair caught in it, as this will damage the fans and might hurt you.
 
-Choose two more mass flow rates at which to repeat the above procedure. You should have three data sets at three distinct refrigerant mass flow rates.
+Use the two images above to locate the evaporator, compressor, condenser, and expansion valve in your setup, and trace the full path of the refrigerant through your apparatus. Hold your hand behind each of the heat exchangers. One should feel cold and the other slightly warm. Which must be the condenser and which the evaporator? Make sure you understand how the above description of the thermodynamic cycle of a heat pump applies to this setup. In which direction does the refrigerant flow through the apparatus? In which parts of the path is the fluid a gas, and in which parts is it a liquid? The blue dial shows the pressure in the evaporator, P1. Since the evaporation process happens at constant pressure, P1 is the pressure at stages 4 and 1. The red dial shows the pressure in the condenser, P2. Since the condensation process also happens at constant pressure, P2 is the pressure at stages 2 and 3.
+
+The mass flow rate is shown on the dial on the front of the apparatus in units of kg/hr. Using the silver knob on the front of the apparatus, adjust the expansion valve to the desired mass flow rate. Wait 15 minutes for the cycle to reach thermal equilibrium.  Record the pressures from the pressure gages. Record the mass flow rate and the wattage on the motor. Run the Heat Pump Refrigerator VI. Enter the pressures from the dials on your apparatus in the Labview fields labeled P1 and P2. If your pressures are changing over time, your system has not yet reached equilibrium. You should see four lines on the Labview graph. Each one shows the temperature at a stage of the cycle. Record data for at least 10 seconds, then stop the VI, export the data, and compute the average value of each temperature. Repeat this three times.
+
+Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis:
-For each mass flow rate, plot the four states on a P-h diagram, calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? Perform an error analysis. Compare wattage measured in the motor to the power required by the compressor (based on measured states). How do they compare? Discuss results. A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
+You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here:
+
+Begin with the pressure-enthalpy diagram. Draw two horizontal lines representing P1 and P2. The dials on the apparatus measure pressure in psig, so you will need to convert your measurements to Pa and add atmospheric pressure before using the diagrams. For each of the four temperatures you measured, find the corresponding constant temperature line on the diagram, and the appropriate intersection with the pressure lines you drew. Each intersection should represent one of the four stages of the cycle. Label all stages. Draw the paths connecting the stages, keeping in mind which quantity (temperature, enthalpy, ...) is constant during the transition.
+
+Now look at the temperature-entropy diagram.
+
+Repeat this process for each of your three mass flow rates.
+
+For each mass flow rate, calculate Q<sub>in</sub>, Q<sub>out</sub>, W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using the equations provided in the background section above. Compare the wattage used by the compressor motor to the work done by the compressor W<sub>cycle</sub>.
+
+## Discussion
+How do the coefficients of performance vary with mass flow rate? Perform an error analysis.  How do they compare? Discuss results. A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
 
 Refer to this pressure-enthalpy chart for R-134a:
 
