@@ -35,15 +35,29 @@ The COP of the heat pump cycle is defined as the ratio of the heat pumped into t
 What is the relation between the two COPs?
 
 ### Thermodynamic Cycle of Refrigerator and Heat Pump 
-Figure 1 shows a schematic of the heat pump cycle used in this lab experiment. There are four thermodynamic processes in this closed cycle. At **state 1**, the fluid is in gas phase. An electric compressor compresses the gas to a higher pressure and temperature at **state 2**. The gas then passes through a heat exchanger cooled by a water reservoir. It condenses into liquid by transferring heat (Q<sub>out</sub>) to the surrounding water at a constant pressure. Thus, at **state 3**, the fluid is in a high pressure liquid state. It then passes through an adiabatic expansion valve and both its temperature and pressure drop significantly. Therefore, at **state 4**, the fluid is in a state of partially liquid and partially gas. Finally, the fluid enters into another heat exchanger where it absorbs heat (Q<sub>in</sub>) from the low temperature water reservoir and vaporizes into gas phase. At this point the fluid has returned to state 1.
+Figure 1 shows a schematic of the heat pump cycle used in this lab experiment. There are four thermodynamic processes in this closed cycle. At **state 1**, the fluid is in gas phase. An electric compressor compresses the gas to a higher pressure and temperature at **state 2**. The gas then passes through a heat exchanger cooled by a water reservoir. It condenses into liquid by transferring heat Q<sub>out</sub> to the surrounding water at a constant pressure. Thus, at **state 3**, the fluid is in a high pressure liquid state. It then passes through an adiabatic expansion valve and both its temperature and pressure drop significantly. Therefore, at **state 4**, the fluid is in a state of partially liquid and partially gas. Finally, the fluid enters into another heat exchanger where it absorbs heat Q<sub>in</sub> from the low temperature water reservoir and vaporizes into gas phase. At this point the fluid has returned to state 1.
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_1.png)
 
 *Figure 1: Thermodynamic cycle of a refrigerator / heat pump (repeated for your convenience).*
 
-By comparing the cycle shown in Fig.2 with that in Fig.1b, it is easy to understand that the left and right water reservoirs in Fig.2 are, respectively, the high temperature and the low temperature reservoirs in Fig.1b. The compressor in Fig.2 is the external net work provider in Fig.1b. In order to clearly understand the cycle, the thermodynamic processes experienced by the refrigerant need to be simplified and plotted on the pressure-enthalpy (p-h) and temperature-entropy (T-s) diagrams. The assumptions will be: a. the compression is isentropic, b. the condensation and vaporization processes in the two heat exchangers are in constant pressure, and c. the expansion process in the expansion valve is constant enthalpy (Δh=0). This idealized cycle is plotted in the p-h and T-s diagrams in Fig.3. Note that the yellow region represents the phase equilibrium of gas and liquid. The thermodynamic cycle can be summarized as
+By comparing the cycle shown in Figure 1 with that in Figure 2b, you see that the bottom and top water reservoirs in Figure 1 are, respectively, the high temperature and the low temperature reservoirs in Figure 2b. The compressor in Figure 1 is the external net work provider in Figure 2b. To clearly understand the cycle, the thermodynamic processes experienced by the refrigerant can be plotted on the pressure-enthalpy (p-h) and temperature-entropy (T-s) diagrams. We will assume:
 
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn4:5.png)
+* the compression is isentropic
+* the condensation and vaporisation processes in the two heat exchangers are in constant pressure
+* the expansion process in the expansion valve is constant enthalpy (Δh=0)
+
+This idealised cycle is plotted in the p-h and T-s diagrams in Figure 3. The yellow region represents the phase equilibrium of gas and liquid. The thermodynamic cycle can be summarised as
+
+1 -> 2: Isentropic compression (superheated vapour)
+2 -> 3: Constant pressure condensation (vapor -> unsaturated liquid)
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn4.png)
+
+3 -> 4: Constant enthalpy expansion (unsaturated liquid phase -> vapour-gas equilibrium)
+4 -> 1: Constant pressure vaporisation (vapour-gas equilibrium -> superheated vapour)
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn5.png)
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_8.png)
 *Figure 3: Idealized refrigerator and heat pump cycle on the p-h and T-s diagrams.*
