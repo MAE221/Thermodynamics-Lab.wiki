@@ -106,7 +106,7 @@ The mass flow rate is shown on the dial on the front of the apparatus in units o
 Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis:
-You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here: Your cycles should look approximately like the cycles shown in Figure 3. Use a pencil for this exercise so that you can erase it if you make a mistake.
+You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. For your lab reports, feel free to use these pdf versions of the [ph-diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/ph_diagram.pdf) and the [Ts-diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Ts_diagram.pdf). Your cycles should look approximately like the cycles shown in Figure 3. Use a pencil for this exercise so that you can erase it if you make a mistake.
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_8.png)
 
