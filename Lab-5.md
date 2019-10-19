@@ -4,7 +4,7 @@
 3.	To measure the electricity consumption of the compressor motor and compare it with the power consumed by the compressor.
 
 ## Introduction:
-Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in the figure below. The cycle consists of a compressor, condenser, throttle, and evaporator. The working fluid in this experiment is R-134a, a refrigerant used for domestic refrigeration and automobile air conditioners.
+Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in the figure below. The cycle consists of a compressor, condenser, throttle, and evaporator. The working fluid in this experiment is R-134a (also known as HFC-134a), a refrigerant used for domestic refrigeration and automobile air conditioners.
 
 A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses. The amount of heat rejected in the condenser is a measure of the performance of a heat pump. The liquid leaving the condenser is throttled to the lower pressure by the expansion valve and then passes through the evaporator where it is heated to form a vapor. The amount of heat absorbed in the evaporator is a measure of the performance of a refrigerator. The vapor at the exit of the evaporator enters the compressor and the cycle repeats.
 
@@ -106,13 +106,17 @@ The mass flow rate is shown on the dial on the front of the apparatus in units o
 Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis:
+You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here: Your cycles should look approximately like the cycles shown in Figure 3. Use a pencil for this exercise so that you can erase it if you make a mistake.
+
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_8.png)
 
 *Figure 3: Idealized refrigerator and heat pump cycle on the p-h and T-s diagrams (repeated here for your convenience).*
 
-You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here: Your cycles should look approximately like the cycles shown in Figure 3. Use a pencil for this exercise so that you can erase it if you make a mistake.
-
 Begin with the pressure-enthalpy diagram. Draw two horizontal lines representing P1 and P2. The dials on the apparatus measure pressure in psig, so you will need to convert your measurements to Pa and add atmospheric pressure before using the diagrams. For each of the four temperatures you measured, find the corresponding constant temperature line on the diagram, and the appropriate intersection with the pressure lines you drew. Each intersection should represent one of the four stages of the cycle. Remember, the P1 is the pressure at stages 1 and 4, P2 is the pressure at stages 2 and 3. Label all stages. Draw the paths connecting the stages, keeping in mind which quantity (temperature, enthalpy, ...) is constant during the transition.
+
+Refer to this pressure-enthalpy chart for R-134a:
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_3.png)
 
 Now look at the temperature-entropy diagram. Find the constant pressure lines corresponding to P1 and P2. Find the points on these lines corresponding to the temperatures you recorded at each stage. Again, label all stages, and draw the paths connecting the stages, keeping in mind which quantity is constant during the transition. If you are unsure about the shape of your cycle, refer to Figure 3.
 
@@ -123,6 +127,3 @@ Repeat this process for each of your three mass flow rates.
 ## Discussion
 How do the coefficients of performance vary with mass flow rate? Perform an error analysis.  How do they compare? Discuss results. A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
 
-Refer to this pressure-enthalpy chart for R-134a:
-
-![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_3.png)
