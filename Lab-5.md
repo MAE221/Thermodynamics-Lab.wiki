@@ -106,7 +106,7 @@ The mass flow rate is shown on the dial on the front of the apparatus in units o
 Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis:
-You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here:
+You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here: Your cycles should look approximately like the cycles shown in Figure 3.
 
 Begin with the pressure-enthalpy diagram. Draw two horizontal lines representing P1 and P2. The dials on the apparatus measure pressure in psig, so you will need to convert your measurements to Pa and add atmospheric pressure before using the diagrams. For each of the four temperatures you measured, find the corresponding constant temperature line on the diagram, and the appropriate intersection with the pressure lines you drew. Each intersection should represent one of the four stages of the cycle. Label all stages. Draw the paths connecting the stages, keeping in mind which quantity (temperature, enthalpy, ...) is constant during the transition.
 
