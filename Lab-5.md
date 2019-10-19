@@ -114,11 +114,11 @@ You will now use your pressure and temperature measurements to draw the thermody
 
 Begin with the pressure-enthalpy diagram. Draw two horizontal lines representing P1 and P2. The dials on the apparatus measure pressure in psig, so you will need to convert your measurements to Pa and add atmospheric pressure before using the diagrams. For each of the four temperatures you measured, find the corresponding constant temperature line on the diagram, and the appropriate intersection with the pressure lines you drew. Each intersection should represent one of the four stages of the cycle. Remember, the P1 is the pressure at stages 1 and 4, P2 is the pressure at stages 2 and 3. Label all stages. Draw the paths connecting the stages, keeping in mind which quantity (temperature, enthalpy, ...) is constant during the transition.
 
-Refer to this pressure-enthalpy chart for R-134a:
-
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_3.png)
 
 Now look at the temperature-entropy diagram. Find the constant pressure lines corresponding to P1 and P2. Find the points on these lines corresponding to the temperatures you recorded at each stage. Again, label all stages, and draw the paths connecting the stages, keeping in mind which quantity is constant during the transition. If you are unsure about the shape of your cycle, refer to Figure 3.
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab5_14.png)
 
 Using your enthalpy diagram and Equation 8, find the heat of transformation for the evaporator, l<sub>41</sub>, and the heat of transformation for the condenser, l<sub>23</sub>. Using these values and the mass flow rate, calculate Q<sub>in</sub> and Q<sub>out</sub>. Then find W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using Equations 1, 2, and 3. Compare the wattage used by the compressor motor to the work done by the compressor W<sub>cycle</sub>.
 
