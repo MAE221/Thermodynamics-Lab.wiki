@@ -106,15 +106,19 @@ The mass flow rate is shown on the dial on the front of the apparatus in units o
 Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis:
-You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here: Your cycles should look approximately like the cycles shown in Figure 3.
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_8.png)
 
-Begin with the pressure-enthalpy diagram. Draw two horizontal lines representing P1 and P2. The dials on the apparatus measure pressure in psig, so you will need to convert your measurements to Pa and add atmospheric pressure before using the diagrams. For each of the four temperatures you measured, find the corresponding constant temperature line on the diagram, and the appropriate intersection with the pressure lines you drew. Each intersection should represent one of the four stages of the cycle. Label all stages. Draw the paths connecting the stages, keeping in mind which quantity (temperature, enthalpy, ...) is constant during the transition.
+*Figure 3: Idealized refrigerator and heat pump cycle on the p-h and T-s diagrams (repeated here for your convenience).*
 
-Now look at the temperature-entropy diagram.
+You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. Pdf versions are available here: Your cycles should look approximately like the cycles shown in Figure 3. Use a pencil for this exercise so that you can erase it if you make a mistake.
+
+Begin with the pressure-enthalpy diagram. Draw two horizontal lines representing P1 and P2. The dials on the apparatus measure pressure in psig, so you will need to convert your measurements to Pa and add atmospheric pressure before using the diagrams. For each of the four temperatures you measured, find the corresponding constant temperature line on the diagram, and the appropriate intersection with the pressure lines you drew. Each intersection should represent one of the four stages of the cycle. Remember, the P1 is the pressure at stages 1 and 4, P2 is the pressure at stages 2 and 3. Label all stages. Draw the paths connecting the stages, keeping in mind which quantity (temperature, enthalpy, ...) is constant during the transition.
+
+Now look at the temperature-entropy diagram. Find the constant pressure lines corresponding to P1 and P2. Find the points on these lines corresponding to the temperatures you recorded at each stage. Again, label all stages, and draw the paths connecting the stages, keeping in mind which quantity is constant during the transition. If you are unsure about the shape of your cycle, refer to Figure 3.
+
+Using your enthalpy diagram and Equation 8, find the heat of transformation for the evaporator, l<sub>41</sub>, and the heat of transformation for the condenser, l<sub>23</sub>. Using these values and the mass flow rate, calculate Q<sub>in</sub> and Q<sub>out</sub>. Then find W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using Equations 1, 2, and 3. Compare the wattage used by the compressor motor to the work done by the compressor W<sub>cycle</sub>.
 
 Repeat this process for each of your three mass flow rates.
-
-For each mass flow rate, calculate Q<sub>in</sub>, Q<sub>out</sub>, W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using the equations provided in the background section above. Compare the wattage used by the compressor motor to the work done by the compressor W<sub>cycle</sub>.
 
 ## Discussion
 How do the coefficients of performance vary with mass flow rate? Perform an error analysis.  How do they compare? Discuss results. A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
