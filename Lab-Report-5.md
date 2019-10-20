@@ -17,17 +17,21 @@ A short paragraph summarizing your work, including the task and the results.
 
 ## Introduction (20%)
 
-Discuss the scientific concept of the lab. Effectively present the objectives and purpose of the lab.
-* Context: Statement of purpose and importance
-* Research questions
-* Scientific background
+State the scientific concepts explored in the lab. Why do we care about these concepts? What are their real-world applications? 
+
+Using the information provided in the background section and concepts learned in class, explain in your own words what the refrigerator / heat pump cycle is. What processes does the fluid undergo as it moves around the cycle? 
+
+What information did you gain from conducting this experiment?
+
+Cite your sources appropriately.
 
 ## Experimental procedure (10%)
 
-Generally describe the procedures. It is best to make sketches.
-* Explanation of general setup
-* Limitations of the setup
-* Measurement procedure
+Describe the experimental setup building upon the scientific background provided in the introduction. Be as specific as possible. Make sketches or cite images if necessary. 
+
+State the limitations of the setup. What could it measure? What could it not measure? What were potential sources of error?
+
+Describe the measurement procedure. Someone with the same apparatus should be able to read your report and exactly replicate your experiment.
 
 ## Results (30%)
 * Sketch the cycle and label state points 1 though 4. 
