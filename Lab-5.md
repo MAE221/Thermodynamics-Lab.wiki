@@ -124,10 +124,20 @@ Now look at the temperature-entropy diagram. Find the constant pressure lines co
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_14.png)
 
-Using your enthalpy diagram and Equation 8, find the heat of transformation for the evaporator, l<sub>41</sub>, and the heat of transformation for the condenser, l<sub>23</sub>. Using these values and the mass flow rate, calculate Q<sub>in</sub> and Q<sub>out</sub>. Then find W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using Equations 1, 2, and 3. Compare the wattage used by the compressor motor to the work done by the compressor W<sub>cycle</sub>.
+Using your enthalpy diagram and Equation 8, find the heat of transformation for the evaporator, l<sub>41</sub>, and the heat of transformation for the condenser, l<sub>23</sub>. Using these values and the mass flow rate, calculate Q<sub>in</sub> and Q<sub>out</sub>. You will need to convert the mass flow rate from kg/hr to kg/s. Then find W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using Equations 1, 2, and 3. Compare the wattage used by the compressor motor to the work done by the compressor, W<sub>cycle</sub>, and calculate the efficiency of the compressor.
 
 Repeat this process for each of your three mass flow rates.
 
 ## Discussion
-How do the coefficients of performance vary with mass flow rate? Perform an error analysis.  How do they compare? Discuss results. A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
+Do your cycles perfectly follow the iso-lines you expected them to follow? If not, what might have caused the deviations? 
+
+Why is the pressure constant during the evaporation and condensation processes?
+
+What effect does the mass flow rate have on the shape and position of the cycles? Explain the trends you observe.
+
+How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other? Why can the COP never reach 1?
+
+What is the efficiency of the compressor at each mass flow rate? What could account for the losses you observed?
+
+A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
 
