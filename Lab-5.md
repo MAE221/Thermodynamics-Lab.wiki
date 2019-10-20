@@ -88,6 +88,7 @@ Using the p-h and T-s diagrams, you should be able to figure out how to calculat
 - LabView Refrigerator Heat Pump VI
 - NI DAQ board
 
+## Procedure:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_12.jpeg)
 
 *Figure 4: Top view of the experimental setup.*
@@ -96,14 +97,17 @@ Using the p-h and T-s diagrams, you should be able to figure out how to calculat
 
 *Figure 5: Front view of the experimental setup.*
 
-## Procedure:
 Make sure that the four thermocouples are connected to channels 0, 1, 2, and 3 on the NI DAQ. Turn on the power supply powering the two fans. Then plug the power chord for the compressor into the watt meter. Do not run the compressor without running the fans, as this will cause the compressor to overheat. Make sure not to touch the fans or get clothing/hair caught in it, as this will damage the fans and might hurt you.
 
 Hold your hand behind each of the heat exchangers. One should feel cold and the other slightly warm. Which must be the condenser and which the evaporator? Use the two images above to locate the evaporator, compressor, condenser, and expansion valve in your setup, and trace the full path of the refrigerant through your apparatus.  Make sure you understand how the above description of the thermodynamic cycle of a heat pump applies to this setup. In which direction does the refrigerant flow through the apparatus? In which parts of the path is the fluid a gas, and in which parts is it a liquid? The blue dial shows the pressure in the evaporator, P1. Since the evaporation process happens at constant pressure, P1 is the pressure at stages 4 and 1. The red dial shows the pressure in the condenser, P2. Since the condensation process also happens at constant pressure, P2 is the pressure at stages 2 and 3.
 
 The mass flow rate is shown on the dial on the front of the apparatus in units of kg/hr. You will conduct this experiment at three different mass flow rates. Choose three mass flow rates between 2 and 10 kg/hr. Using the silver knob on the front of the apparatus, adjust the expansion valve to the desired mass flow rate. Wait 15 minutes for the cycle to reach thermal equilibrium.  Record the pressures from the pressure gages, using the outermost scale on the dials. Record the mass flow rate and the wattage on the motor. Run the Heat Pump Refrigerator VI. Enter the pressures from the dials on your apparatus in the Labview fields labeled P1 and P2. If your pressures are changing over time, your system has not yet reached equilibrium. You should see four lines on the Labview graph. Each one shows the temperature at a stage of the cycle. Record data for at least 10 seconds, then stop the VI, export the data, and compute the average value of each temperature. Repeat this for the other two mass flow rates you chose.
 
-Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.
+Choose two more mass flow rates at which to repeat the above procedure. You should have a total of nine data sets at three distinct refrigerant mass flow rates.+
+
+![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_10.png)
+
+*Figure 6: Schematic of the experimental setup.*
 
 ## Analysis:
 You will now use your pressure and temperature measurements to draw the thermodynamic cycles of your apparatus onto the pressure-enthalpy and temperature-entropy diagrams shown below. You will be provided with hardcopy versions of the diagrams. For your lab reports, feel free to use these pdf versions of the [ph-diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/ph_diagram.pdf) and the [Ts-diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Ts_diagram.pdf). Your cycles should look approximately like the cycles shown in Figure 3. Use a pencil for this exercise so that you can erase it if you make a mistake.
