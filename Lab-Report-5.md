@@ -25,34 +25,25 @@ What information did you gain from conducting this experiment?
 
 Cite your sources appropriately.
 
-## Experimental procedure (10%)
+## Experimental procedure (15%)
 
 Describe the experimental setup building upon the scientific background provided in the introduction. Be as specific as possible. Make sketches or cite images if necessary. 
 
-State the limitations of the setup. What could it measure? What could it not measure? What were potential sources of error?
+State the limitations of the setup. What can it measure? What can it not measure that would have been useful or interesting? What were potential sources of error?
 
 Describe the measurement procedure. Someone with the same apparatus should be able to read your report and exactly replicate your experiment.
 
-## Results (30%)
-* Sketch the cycle and label state points 1 though 4. 
-* For each mass flow rate test condition:
-  * Tabulated test measurements (Pressure, Temperature, Electricity Consumption)
-  * Calculations and tabulated results
-  * Plot of state points and cycle on Pressure-Enthalpy diagram
-  * Plot of effect of mass flow rate on COP.
+## Results (25%)
+In a table, show pressures, temperatures, and electricity consumption for each mass flow rate. This table can be made using excel or any other program.
 
-* Provide plots and pictures to illustrate your results.
-* Make sure to label all axes.
-* Use appropriate font sizes for the labels (it should match your report font size).
-* Make sure the data points are large enough to see clearly.
+For each mass flow rate, you should be able to draw the thermodynamic cycle on the p-h diagram and the T-s diagram. Present the cycles of all three mass flow rates on the same graph, i.e. you should have one p-h diagram with three cycles on it, and one T-s diagram with three cycles on it. Label all states.
+
+Present the calculations done in the 'Analysis' section of the lab instructions. Make one plot in Matlab showing the relationship between the mass flow rate and the coefficients of performance for the refrigeration stage and the heat pump stage. You do not need to fit a line to your data.
 
 ## Discussion (15%)
-Compare results to your analytical calculations and outline sources of error.
-* Error analysis
-
+Answer the questions listed in the 'Discussion' section of the lab instructions. Feel free to include anything else you think is worth discussing.
 
 ## Conclusion (15%)
-Summarize your findings.
-* Summary of the experiment
-* Statement of the result
-* How could this experiment be improved?
+Summarize the main concepts explored in the lab, the experimental setup used to explore these concepts, and the main results. This should be very concise and 'big picture'. Don't repeat yourself, just state the main points in a few sentences.
+
+Was the experiment successful, i.e. do you trust your results? Were they what you expected based on the theory? How could this experiment be improved?
