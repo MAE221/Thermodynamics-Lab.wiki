@@ -137,9 +137,9 @@ When the apparatus is initially turned on (not in equilibrium), the cylinder tha
 
 What effect does the mass flow rate have on the shape and position of the cycles? Explain the trends you observe.
 
-Where in the cycle can you see W<sub>cycle</sub>?
+What is the visual representation of W<sub>cycle</sub> in your diagrams?
 
-How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other? Why can the COP never reach 1?
+How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other?
 
 What is the efficiency of the compressor at each mass flow rate? What could account for the losses you observed?
 
