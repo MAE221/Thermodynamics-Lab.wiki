@@ -133,9 +133,9 @@ Do your cycles perfectly follow the iso-lines you expected them to follow? If no
 
 Why is the pressure constant during the evaporation and condensation processes?
 
-The fluid flowing through the cylinder that indicates the mass flow rate is the working fluid. When the apparatus is initially turned on (not in equilibrium), you can see bubbles in the cylinder (at state 4). After a few minutes, the bubbles disappear. Explain this phenomenon.
+The fluid flowing through the mass flow rate cylinder is the working fluid  (at state 4). When the apparatus is initially turned on (not in equilibrium), you can see bubbles in the cylinder. After a few minutes, the bubbles disappear. Explain this phenomenon.
 
-What effect does the mass flow rate have on the shape and position of the cycles? Explain the trends you observe.
+What effect does the mass flow rate have on the shape and position of the thermodynamic cycles? Explain the trends you observe.
 
 What is the visual representation of W<sub>cycle</sub> in your diagrams?
 
