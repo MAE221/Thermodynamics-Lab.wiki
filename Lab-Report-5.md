@@ -1,4 +1,4 @@
-Lab report 5 will be due the week of November 11th, on the day of your lab session.
+Lab report 5 will be due the week of November 18th, on the day of your lab session.
 
 ## General Reminders
 
