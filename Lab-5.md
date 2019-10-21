@@ -133,6 +133,8 @@ Do your cycles perfectly follow the iso-lines you expected them to follow? If no
 
 Why is the pressure constant during the evaporation and condensation processes?
 
+When the apparatus is initially turned on (not in equilibrium), the cylinder that indicates the mass flow rate is full of bubbles. After a few minutes, the bubbles disappear. Explain this phenomenon.
+
 What effect does the mass flow rate have on the shape and position of the cycles? Explain the trends you observe.
 
 How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other? Why can the COP never reach 1?
