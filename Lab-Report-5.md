@@ -36,7 +36,7 @@ Describe the measurement procedure. Someone with the same apparatus should be ab
 ## Results (25%)
 In a table, show pressures, temperatures, and electricity consumption for each mass flow rate. This table can be made using excel or any other program.
 
-For each mass flow rate, you should be able to draw the thermodynamic cycle on the p-h diagram and the T-s diagram. Present the cycles of all three mass flow rates on the same graph, i.e. you should have one p-h diagram with three cycles on it, and one T-s diagram with three cycles on it. Label all states.
+For each mass flow rate, you should be able to draw the thermodynamic cycle on the p-h diagram and the T-s diagram. Present the cycles of all three mass flow rates on the same graph, i.e. you should have one p-h diagram with three cycles on it, and one T-s diagram with three cycles on it. Label all states. You can either draw this by hand on a hardcopy and scan it, or you can do it directly on the pdf, but whichever you do, make sure it is clean.
 
 Present the calculations done in the 'Analysis' section of the lab instructions. Make one plot in Matlab showing the relationship between the mass flow rate and the coefficients of performance for the refrigeration stage and the heat pump stage. You do not need to fit a line to your data.
 
