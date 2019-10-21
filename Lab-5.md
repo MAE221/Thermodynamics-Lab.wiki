@@ -22,20 +22,20 @@ When a system at a given state goes through a sequence of thermodynamic processe
 *Figure 2: Two thermodynamic cycles: (a) Heat engine (b) Refrigerator / heat pump.*
 
 ### Performance of refrigeration and heat pump cycle 
-Let us now consider the energy balance of the heat pump cycle shown in Figure 1. In the heat pump cycle, Q<sub>in</sub> is the total heat transferred into the system from the cold environment and Q<sub>out</sub> is the heat discharged by the system to the hot environment during each cycle. W<sub>cycle</sub> is the work required to accomplish this heat transfer. The quantities, Q<sub>in</sub>, Q<sub>out</sub>, and W<sub>cycle</sub> are related by the first law of thermodynamics:
+Let us now consider the energy balance of the heat pump cycle shown in Figure 1. In the heat pump cycle,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub> is the total heat transferred into the system from the cold environment and  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub> is the heat discharged by the system to the hot environment during each cycle.  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> is the work required to accomplish this heat transfer. The quantities,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub>,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub>, and  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> are related by the first law of thermodynamics:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn1.png)
 
-Since W<sub>cycle</sub> is the work input, Q<sub>out</sub> must be greater than Q<sub>in</sub>. 
-We can define two coefficients of performance (COP) for this cycle, one measuring its refrigeration efficiency and the other measuring its heat pump efficiency. The COP of the refrigeration cycle is defined as the ratio of the heat removed from the cold environment, Q<sub>in</sub>, to the net work required to accomplish this heat transfer:
+Since  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> is the work input,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub> must be greater than  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub>. 
+We can define two coefficients of performance (COP) for this cycle, one measuring its refrigeration efficiency and the other measuring its heat pump efficiency. The COP of the refrigeration cycle is defined as the ratio of the heat removed from the cold environment,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub>, to the net work required to accomplish this heat transfer:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn2.png)
 
-The COP of the heat pump cycle is defined as the ratio of the heat pumped into the hot environment, Q<sub>out</sub>, to the net work required to accomplish this heat transfer:
+The COP of the heat pump cycle is defined as the ratio of the heat pumped into the hot environment,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub>, to the net work required to accomplish this heat transfer:
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn3.png)
 
 What is the relation between the two COPs?
 
 ### Thermodynamic Cycle of Refrigerator and Heat Pump 
-Figure 1 shows a schematic of the heat pump cycle used in this lab experiment. There are four thermodynamic processes in this closed cycle. At **state 1**, the fluid is in gas phase. An electric compressor compresses the gas to a higher pressure and temperature at **state 2**. The gas then passes through a heat exchanger cooled by a water reservoir. It condenses into liquid by transferring heat Q<sub>out</sub> to the surrounding water at a constant pressure. Thus, at **state 3**, the fluid is in a high pressure liquid state. It then passes through an adiabatic expansion valve and both its temperature and pressure drop significantly. Therefore, at **state 4**, the fluid is in a state of partially liquid and partially gas. Finally, the fluid enters into another heat exchanger where it absorbs heat Q<sub>in</sub> from the low temperature water reservoir and vaporizes into gas phase. At this point the fluid has returned to state 1.
+Figure 1 shows a schematic of the heat pump cycle used in this lab experiment. There are four thermodynamic processes in this closed cycle. At **state 1**, the fluid is in gas phase. An electric compressor compresses the gas to a higher pressure and temperature at **state 2**. The gas then passes through a heat exchanger cooled by a water reservoir. It condenses into liquid by transferring heat  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub> to the surrounding water at a constant pressure. Thus, at **state 3**, the fluid is in a high pressure liquid state. It then passes through an adiabatic expansion valve and both its temperature and pressure drop significantly. Therefore, at **state 4**, the fluid is in a state of partially liquid and partially gas. Finally, the fluid enters into another heat exchanger where it absorbs heat  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub> from the low temperature water reservoir and vaporizes into gas phase. At this point the fluid has returned to state 1.
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_1.png)
 
@@ -66,13 +66,13 @@ This idealised cycle is plotted in the p-h and T-s diagrams in Figure 3. The yel
 *Figure 3: Idealized refrigerator and heat pump cycle on the p-h and T-s diagrams.*
 
 ### Estimation of the Coefficients of Performance
-There are many ways to estimate the COPs depending on how you measure the Q<sub>in</sub>, Q<sub>out</sub>, and W<sub>cycle</sub> in Equation 2. One way is to measure the Q<sub>in</sub> and/or Q<sub>out</sub> using the water flow rates and temperature increases of the two water reservoirs, and the W<sub>cycle</sub> for the compressor using an electrical power meter. Thus, the COPs can be calculated from the measured heat fluxes
+There are many ways to estimate the COPs depending on how you measure the  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub>,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub>, and  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> in Equation 2. One way is to measure the  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub> and/or  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub> using the water flow rates and temperature increases of the two water reservoirs, and the  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> for the compressor using an electrical power meter. Thus, the COPs can be calculated from the measured heat fluxes
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn6.png)
 
 and the electrical power for the compressor using Equation 2. Here m is the mass flow rate, C the specific heat, and T the temperature of the cooling water.
 
-Another way is to calculate the Q<sub>in</sub> and Q<sub>out</sub> using either the enthalpy changes on the p-h diagram or Equations 4 and 5. The amount of heat associated with the phase transformation of a unit mass of the material is the heat of transformation, l<sub>12</sub>=Q/m. From the First Law, the change in the specific internal energy per unit mass of R-134a is given by 
+Another way is to calculate the  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub> and  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub> using either the enthalpy changes on the p-h diagram or Equations 4 and 5. The amount of heat associated with the phase transformation of a unit mass of the material is the heat of transformation, l<sub>12</sub>= <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12">/m_dot. From the First Law, the change in the specific internal energy per unit mass of R-134a is given by 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn7.png)
 
@@ -80,7 +80,7 @@ Recall that the phase transition process occurs under constant pressure (Figure 
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_eqn8.png)
 
-Using the p-h and T-s diagrams, you should be able to figure out how to calculate Q<sub>in</sub> and Q<sub>out</sub>, and then the COPs. 
+Using the p-h and T-s diagrams, you should be able to figure out how to calculate  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub> and  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub>, and then the COPs. 
 
 ## Materials:
 
@@ -124,7 +124,7 @@ Now look at the temperature-entropy diagram. Find the constant pressure lines co
 
 ![](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab%205/Lab5_14.png)
 
-Using your enthalpy diagram and Equation 8, find the heat of transformation for the evaporator, l<sub>41</sub>, and the heat of transformation for the condenser, l<sub>23</sub>. Using these values and the mass flow rate, calculate Q<sub>in</sub> and Q<sub>out</sub>. You will need to convert the mass flow rate from kg/hr to kg/s. Then find W<sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using Equations 1, 2, and 3. Compare the wattage used by the compressor motor to the work done by the compressor, W<sub>cycle</sub>, and calculate the efficiency of the compressor.
+Using your enthalpy diagram and Equation 8, find the heat of transformation for the evaporator, l<sub>41</sub>, and the heat of transformation for the condenser, l<sub>23</sub>. Using these values and the mass flow rate, calculate  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>in</sub> and  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Qdot.JPG" width="12"><sub>out</sub>. You will need to convert the mass flow rate from kg/hr to kg/s. Then find  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub>, the refrigerator coefficient of performance, and the heat pump coefficient of performance, using Equations 1, 2, and 3. Compare the wattage used by the compressor motor to the work done by the compressor,  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub>, and calculate the efficiency of the compressor.
 
 Repeat this process for each of your three mass flow rates.
 
@@ -137,7 +137,7 @@ The fluid flowing through the mass flow rate cylinder is the working fluid  (at 
 
 What effect does the mass flow rate have on the shape and position of the thermodynamic cycles? Explain the trends you observe.
 
-What is the visual representation of W<sub>cycle</sub> in your diagrams?
+What is the visual representation of  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> in your diagrams?
 
 How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other?
 
