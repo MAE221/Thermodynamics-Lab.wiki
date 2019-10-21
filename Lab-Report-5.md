@@ -15,7 +15,7 @@ A short paragraph summarizing your work, including the task and the results.
 * Statement of the main result
 * Brief overview of data collection methods
 
-## Introduction (20%)
+## Introduction (15%)
 
 State the scientific concepts explored in the lab. Why do we care about these concepts? What are their real-world applications? 
 
@@ -33,7 +33,7 @@ State the limitations of the setup. What can it measure? What can it not measure
 
 Describe the measurement procedure. Someone with the same apparatus should be able to read your report and exactly replicate your experiment.
 
-## Results (25%)
+## Results (30%)
 In a table, show pressures, temperatures, and electricity consumption for each mass flow rate. This table can be made using excel or any other program.
 
 For each mass flow rate, you should be able to draw the thermodynamic cycle on the p-h diagram and the T-s diagram. Present the cycles of all three mass flow rates on the same graph, i.e. **you should have one p-h diagram with three cycles on it, and one T-s diagram with three cycles on it**. You can either draw this by hand on a hardcopy and scan it, or you can do it digitally on the pdf, but whichever you do, make sure it is clean and precise, and use three different colours. For one of the three cycles, label the states 1 to 4, and indicate which line represents which process (evaporator, compressor, condenser, expansion valve).
