@@ -20,6 +20,6 @@ Keep a record book with notes, to do lists, sketches, and your work on the proje
 
 ### Part 3 – Deliverables
 
-*	Proposal (due November 4)
+*	Proposal (due November 4) [(Proposal Template (Click Download to access and editable copy))](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermodynamics%20Lab%20Project%20Proposal.docx)
 *	Poster presentation evaluated by panel of judges (Monday December 9 @ 12 
 *	Group Report (Dean’s Date: Jan 14)
