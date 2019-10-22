@@ -1,4 +1,4 @@
-In this project you will get together in groups of no more than 6 people from your lab group day and design, build, test and present an experiment which aligns with the broad themes of this thermodynamics course:
+In this project you will (in groups of no more than 6 people from your lab group section) design, build, test and present an experiment which aligns with the broad themes of this thermodynamics course:
 1. Sustainable Energy	
 2. Propulsion
   
