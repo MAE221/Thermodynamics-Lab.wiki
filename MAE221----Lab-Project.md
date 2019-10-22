@@ -1,5 +1,6 @@
-Theme 1: Sustainable Energy	
-Theme 2: Propulsion
+### Project Themes:
+1. Sustainable Energy	
+2. Propulsion
 
 ## Project learning objectives:
 -	To formulate a project idea and proposal on one of the themes
