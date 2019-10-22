@@ -2,7 +2,7 @@ In this project you will (in groups of no more than 6 people from your lab group
 1. Sustainable Energy	
 2. Propulsion
   
-## Project learning objectives:
+### Project learning objectives:
 -	To formulate a project idea and proposal on one of the themes
 -	To demonstrate understanding of a thermodynamic principle
 -	To design and implement an experiment in the lab to test the project idea
