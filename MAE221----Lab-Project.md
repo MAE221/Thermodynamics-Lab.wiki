@@ -1,7 +1,7 @@
-### Project Themes:
+In this project you will get together in groups of no more than 6 people from your lab group day and design, build, test and present an experiment which aligns with the broad themes of this thermodynamics course:
 1. Sustainable Energy	
 2. Propulsion
-
+  
 ## Project learning objectives:
 -	To formulate a project idea and proposal on one of the themes
 -	To demonstrate understanding of a thermodynamic principle
@@ -10,7 +10,7 @@
 
 ### Part 1 – Proposal (Monday November 4) – Use Template
 
-Choose one of the two themes above. Brainstorm ideas and select one idea that your team will propose. The proposal includes: background and motivation for the idea, a description of the project including a sketch, list of materials, and cost estimate. Include what measurements you will be making and what instrumentation you will need. Include a brief and convincing statement as to why we should support (and fund) this project and what you’re going to learn from it. Max funding: $25 per person; Group size: 6 students in your lab section.
+Choose one of the two themes above. Brainstorm ideas and select one idea that your team will propose. The proposal includes: background and motivation for the idea, a description of the project including a sketch, list of materials, and cost estimate. Include what measurements you will be making and what instrumentation you will need. Include a brief and convincing statement as to why we should support (and fund) this project and what you’re going to learn from it. Max funding: $50 per person; Group size: 6 students in your lab section.
 
 ### Part 2 – Project execution
 
