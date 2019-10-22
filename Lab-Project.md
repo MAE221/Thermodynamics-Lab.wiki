@@ -1,1 +1,24 @@
-Project Webpage
+Theme 1: Sustainable Energy	
+Theme 2: Propulsion
+
+Project learning objectives:
+-	To formulate a project idea and proposal on one of the themes
+-	To demonstrate understanding of a thermodynamic principle
+-	To design and implement an experiment in the lab to test the project idea
+-	To report on your project and findings (technical report, poster presentation)
+
+Part 1 – Proposal (Monday November 4) – Use Template
+
+Choose one of the two themes above. Brainstorm ideas and select one idea that your team will propose. The proposal includes: background and motivation for the idea, a description of the project including a sketch, list of materials, and cost estimate. Include what measurements you will be making and what instrumentation you will need. Include a brief and convincing statement as to why we should support (and fund) this project and what you’re going to learn from it. Max funding: $25 per person; Group size: 6 students in your lab section.
+
+Part 2 – Project execution
+
+Work in teams of six students from your lab section. Proposals will be reviewed and you will receive feedback. Once the proposal is approved, you will work on this project during lab hours or afterhours for the rest of the semester. There will be no additional labs required for the duration of the project. 
+
+Keep a record book with notes, to do lists, sketches, and your work on the project. Date each entry. Have the lab AI initial the record book each time you discuss the project with him/her. 
+
+Part 3 – Deliverables
+
+•	Proposal (due November 4)
+•	Poster presentation evaluated by panel of judges (Monday December 9 @ 12 noon)
+•	Group Report (Dean’s Date: Jan 14)
