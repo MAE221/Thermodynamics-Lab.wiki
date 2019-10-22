@@ -27,6 +27,8 @@
 
 ### [Lab 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5)
 
+### [Lab Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/MAE221----Lab-Project)
+
 ## Lab Reports
 
 ### [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
