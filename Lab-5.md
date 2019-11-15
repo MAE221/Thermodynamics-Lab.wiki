@@ -127,7 +127,7 @@ Using your enthalpy diagram and Equation 8, find the heat of transformation for 
 Repeat this process for each of your three mass flow rates.
 
 ## Discussion
-Do your cycles perfectly follow the iso-lines you expected them to follow? If not, what might have caused the deviations? 
+Do your cycles perfectly follow the iso-lines you expected them to follow? If not, what might have caused the deviations? This question does not apply to the cases when you had to use the iso-lines to locate a point.
 
 Why is the pressure constant during the evaporation and condensation processes?
 
