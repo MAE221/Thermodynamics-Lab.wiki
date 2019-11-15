@@ -29,9 +29,9 @@ Cite your sources appropriately.
 
 Describe the experimental setup building upon the scientific background provided in the introduction. Be as specific as possible. Make sketches or cite images if necessary. 
 
-State the limitations of the setup. What can it measure? What can it not measure that would have been useful or interesting? What were potential sources of error?
+State the limitations of the setup. What can it measure? What can it not measure that would have been useful or interesting? What were potential sources of error? You do not need to conduct an error analysis for this lab, since you were not asked to repeat any of the experiments.
 
-Describe the measurement procedure. Someone with the same apparatus should be able to read your report and exactly replicate your experiment.
+Describe the measurement procedure. Somebody with the same apparatus should be able to read your report and exactly replicate your experiment. However, don't think of this as a 'recipe' with step-by-step instructions. Instead, focus on the settings and conditions that defined your experiment.
 
 ## Results (30%)
 In a table, show pressures, temperatures, and electricity consumption for each mass flow rate. This table can be made using excel or any other program.
