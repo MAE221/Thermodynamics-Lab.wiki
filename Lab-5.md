@@ -141,7 +141,5 @@ How do the coefficients of performance vary with mass flow rate? How are the COP
 
 What is the efficiency of the compressor at each mass flow rate? What could account for the losses you observed?
 
-You do not need to conduct an error analysis for this lab, since you were not asked to repeat any of the experiments.
-
 A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
 
