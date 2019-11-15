@@ -135,7 +135,7 @@ The fluid flowing through the mass flow rate cylinder is the working fluid  (at 
 
 What effect does the mass flow rate have on the shape and position of the thermodynamic cycles? Explain the trends you observe.
 
-What is the visual representation of  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Wdot.JPG" width="12"><sub>cycle</sub> in your diagrams?
+What is the visual representation of specific work in your T-s diagram?
 
 How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other?
 
