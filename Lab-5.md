@@ -137,7 +137,7 @@ What effect does the mass flow rate have on the shape and position of the thermo
 
 What is the visual representation of specific work in your T-s diagram?
 
-How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other?
+How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages mathematically related to each other?
 
 What is the efficiency of the compressor at each mass flow rate? What could account for the losses you observed?
 
