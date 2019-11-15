@@ -133,13 +133,15 @@ Why is the pressure constant during the evaporation and condensation processes?
 
 The fluid flowing through the mass flow rate cylinder is the working fluid  (at state 4). When the apparatus is initially turned on (not in equilibrium), you can see bubbles in the cylinder. After a few minutes, the bubbles disappear. Explain this phenomenon.
 
-What effect does the mass flow rate have on the shape and position of the thermodynamic cycles? Explain the trends you observe.
+What effect does the mass flow rate have on the shape and position of the thermodynamic cycles? Describe the trends you observe in the different properties you recorded, and try to explain these trends.
 
 What is the visual representation of specific work in your T-s diagram?
 
 How do the coefficients of performance vary with mass flow rate? How are the COPs of the refrigeration and heat pump stages related to each other?
 
 What is the efficiency of the compressor at each mass flow rate? What could account for the losses you observed?
+
+You do not need to conduct an error analysis for this lab, since you were not asked to repeat any of the experiments.
 
 A full lab report is required for this lab. The grading instructions and rubric can be found here: [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
 
