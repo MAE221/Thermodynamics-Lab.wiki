@@ -44,4 +44,4 @@
 ## Lab Project
 ### [Poster Presentation](https://github.com/MAE221/Thermodynamics-Lab/wiki/Poster-presentation) 
 ### [Project Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Final-Report-Guidelines)
-### [Individual lab notebook](https://github.com/MAE221/Thermodynamics-Lab/wiki/Individual-Lab-Notebook)
+### [Individual Lab Notebook](https://github.com/MAE221/Thermodynamics-Lab/wiki/Individual-lab-notebook)
