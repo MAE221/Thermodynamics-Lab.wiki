@@ -43,4 +43,5 @@
 
 ## Lab Project
 
-### [Lab Poster](https://github.com/MAE221/Thermodynamics-Lab/wiki/Poster-presentation) 
+### [Poster Presentation](https://github.com/MAE221/Thermodynamics-Lab/wiki/Poster-presentation) 
+### [Final Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Final-Report-Guidelines)
