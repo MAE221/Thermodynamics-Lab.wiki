@@ -22,5 +22,5 @@ Keep a record book with notes, to do lists, sketches, and your work on the proje
 
 *	Proposal (due November 4 at noon) [(Proposal Template - Click 'Download' or 'View Raw' to download an editable word version)](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermodynamics%20Lab%20Project%20Proposal.docx)
 *	[Poster presentation evaluated by panel of judges](https://github.com/MAE221/Thermodynamics-Lab/wiki/Poster-presentation) (Monday December 9 @ 12)
-*	[Group Report](https://github.com/MAE221/Thermodynamics-Lab/wiki/Final-Report-Guidelines) (Dean’s Date: Jan 14)
-*	[Individual Lab notebook]() (Dean’s Date: Jan 14)
+*	[Group report](https://github.com/MAE221/Thermodynamics-Lab/wiki/Final-Report-Guidelines) (Dean’s Date: Jan 14)
+*	[Individual lab notebook](https://github.com/MAE221/Thermodynamics-Lab/wiki/Individual-lab-notebook) (Dean’s Date: Jan 14)
