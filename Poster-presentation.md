@@ -1,4 +1,4 @@
-## Deadline
+## Date
 
 The Poster Session will be held 12:00 – 1:30 pm on Monday December 9, 2019
 
