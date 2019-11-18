@@ -1,5 +1,5 @@
 ## Deadline
-Final Report due by 5pm on Dean's Date (Jan 14th, 2020). Please name your file according to the naming convention attached: XX_LN1.ppx where XX is a two-digit group number, LN1 is the last names of group member 1 (see attached for your group number)
+Final Report due by 5pm on Dean's Date (Jan 14th, 2020). Please name your file according to the naming convention attached: XX_LN1.ppx where XX is a two-digit group number, LN1 is the last names of group member 1 (File containing group numbers will be uploaded later this week)
 
 ## Group Report
 You and your lab partners will collaborate on the 10-page group report and hand in one single .pdf document (via email to the lab email address). Maximum length is 10 pages. It should include the following:
