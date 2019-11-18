@@ -3,9 +3,7 @@
 The Poster Session will be held 12:00 – 1:30 pm on Monday December 9, 2019
 
 ## Logistics
-Setup by noon and judging will begin at 12:30 pm. Your AI will print your poster but you will need to mount it on poster board (provided) and have it hanging up on your easel by noon on Monday. 
-
-<!-- Attached is a template that is sized correctly for the plotter.-->
+Setup by noon and judging will begin at 12:30 pm. Your AI will print your poster but you will need to mount it on poster board (provided) and have it hanging up on your easel by noon on Monday. A correctly sized example which can be used as a template is available [here](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Tim_Example_Poster.pptx) (Click 'Download' or 'View Raw' to download an editable word version).
 
 ## Grading Details
 
