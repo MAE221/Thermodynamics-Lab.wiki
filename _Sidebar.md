@@ -41,6 +41,6 @@
 
 ### [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
 
-## [Lab Project]
+## Lab Project
 
 ### [Lab Poster](https://github.com/MAE221/Thermodynamics-Lab/wiki/Poster-presentation) 
