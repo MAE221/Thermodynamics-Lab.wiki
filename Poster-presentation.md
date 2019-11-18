@@ -1,7 +1,8 @@
-## Poster presentation
+## Date
 
 The Poster Session will be held 12:00 – 1:30 pm on Monday December 9, 2019
 
+## Details
 Setup by noon and judging will begin at 12:30 pm. Your AI will print your poster but you will need to mount it on poster board (provided) and have it hanging up on your easel by noon on Monday. Attached is a template that is sized correctly for the plotter.
 *	The poster is graded by 3-4 judges whose scores are averaged. The grading rubric used by the judges can be found here. 
 *	The Final report is graded by the same judges and scores are averaged
