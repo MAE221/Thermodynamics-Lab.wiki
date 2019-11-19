@@ -131,7 +131,7 @@ Do your cycles perfectly follow the iso-lines you expected them to follow? If no
 
 Why is the pressure constant during the evaporation and condensation processes?
 
-The fluid flowing through the mass flow rate cylinder is the working fluid  (at state 4). When the apparatus is initially turned on (not in equilibrium), you can see bubbles in the cylinder. After a few minutes, the bubbles disappear. Explain this phenomenon.
+The fluid flowing through the mass flow rate cylinder is the working fluid  (at state 3). When the apparatus is initially turned on (not in equilibrium), you can see bubbles in the cylinder. After a few minutes, the bubbles disappear. Explain this phenomenon.
 
 What is the visual representation of specific work in your T-s diagram? What is the visual representation of specific heat in and specific heat out? This might help you answer the next question.
 
