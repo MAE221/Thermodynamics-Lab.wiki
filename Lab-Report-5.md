@@ -12,8 +12,8 @@ The individual portion should include your last name, your first name, your lab 
 
 A short paragraph summarizing your work, including the task and the results.
 * Aim of the lab
+* Brief overview of data collection (and visualisation) methods
 * Statement of the main result
-* Brief overview of data collection methods
 
 ## Introduction (15%)
 
