@@ -1,7 +1,7 @@
 ## Objective:
-1.	To plot the state points and cycles on a pressure-enthalpy diagram and a temperature-entropy diagram.
+1.	To study the heat pump / refrigeration cycle by visualising the state points and cycles on a pressure-enthalpy diagram and a temperature-entropy diagram.
 2.	To determine the effect of refrigerant mass flow rate on coefficient of performance.
-3.	To measure the electricity consumption of the compressor motor and compare it with the power consumed by the compressor.
+3.	To assess the efficiency of the compressor motor.
 
 ## Introduction:
 Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in Figure 1. The cycle consists of a compressor, condenser, throttle, and evaporator. The working fluid in this experiment is R-134a (also known as HFC-134a), a refrigerant used for domestic refrigeration and automobile air conditioners.
