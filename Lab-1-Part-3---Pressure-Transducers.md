@@ -10,31 +10,6 @@
 
 The last sensor we are going to explore is a pressure transducer. The P-V-T diagram of phase change forms the basis for thermodynamics. How materials exist as solids, liquids, and vapors and co-exist are a locus of all equilibrium states of materials. This exercise will familiarize you with pressure measurements. The three parts of this kit will culminate in to a P-V-T diagram of an ideal gas.
 
-## A Vertical U-Tube Manometer
-
-The vertical u-tube manometer is an inexpensive and common differential pressure measurement device. A clear tube is bent into a u-shape and half-filled with a liquid of known density. One end of the tube is connected to an area of unknown pressure and the other end left open to the atmosphere or connected an area where the pressure is known. 
-
-
-<p align="center">
-   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/manometer.PNG"> 
-</p>
-<p align="center">
-   <b>Figure 1</b> 
-</p>
-
-The pressure difference measured can be calculated as using equation 1.
-
-<p align="center">
-  <img width="20%" height="20%" src="
-https://render.githubusercontent.com/render/math?math=P_{d} = \rho g h">
-</p>
-<p align="center">
-  <b>Equation 1</b>
-</p>
-<p align="center">
-  <i>P<sub>d</sub></i> = pressure difference; <i>ρ</i> = density of the liquid in the u-tube ( <i>ρ</i><sub>water</sub> = 997 <i><b><sup>kg</sup>&frasl;<sub>m<sup>3</sup></sub></b></i>); <br><i>g</i> = gravity (9.81 <i><b><sup>m</sup>&frasl;<sub>s<sup>2</sup></sub></b></i>); <i>h</i> = height difference of liquid (m)
-</p>
-
 ## Setting up a Pressure Sensor
 
 For the purposes of this lab, we are using a Honeywell SSCSNBN005PDAC5 pressure sensor. The name tells us a lot about the type of pressure sensor we are using. SSC means that the pressure sensor is standard accuracy, compensated/amplified. The S tells us that it is a single inline pin sensor. The NB tells us that it is a specific type of sensor with two ports. The N tells us that it only operates using dry gases (meaning you should probably not get any water into the sensor). The 005PD tells us that the differential pressure range for the sensor is ±5 psi (±34473.8 Pa). The AC tells us that it outputs an analog signal using a specific transfer function. The 5 tells us that it works with 5V. For the purposes of this experiment, it's also good to know that the accuracy of this sensor is ±2%.
