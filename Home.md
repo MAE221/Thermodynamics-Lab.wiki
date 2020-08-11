@@ -6,11 +6,11 @@ This lab is designed for those with little to no programming experience. The pri
 
 ***
 # Tutorials and Documentation
-[Setting up a Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
+# [Setting up a Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
 
 Quickly perform the setup of your new Photon on your personal computers
 
-[Particle Photon Pinout Diagram](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Pin-Diagram)
+# [Particle Photon Pinout Diagram](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Pin-Diagram)
 
 Quick reference diagram of the pin locations on the Particle Photon
 
