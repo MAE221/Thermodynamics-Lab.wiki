@@ -34,7 +34,7 @@ Lab-specific instructions will be posted with each lab. There will be 2 to 3 lab
 # Labs
 ## Lab 1 Fundamentals
 
-These group of labs cover fundamentals. These include electronics background that will enable you to make measurements of pressure and temperature using your Photon and will culminate in a lab activity to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
+This multi-week lab covers fundamentals. These include electronics that will enable you to make measurements of pressure and temperature using your Photon and will culminate in a lab experiment to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
 
 [Lab 1 Part 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
 
@@ -43,3 +43,11 @@ In this lab, you will become familiar with various electronics equipment, unders
 [Lab 1 Part 2 Temperature Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
 
 In this lab, you will become familiar with a temperature measurement sensor (Type T Thermocouple). You will record thermocouple measurements using your Photon and compare with measurements made using a dial thermometer. 
+
+[Lab 1 Part 3 Pressure Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
+
+In this lab, you will use a pressure sensor to measure the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with you lungs and record pressures using your Photon
+
+[Lab 1 Part 4 Pressure-Volume-Temperature (PVT) Relationship ](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
+
+In this lab, you will measure pressure, volume, and temperature to study the PVT characteristics of an ideal gas.
