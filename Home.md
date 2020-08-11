@@ -31,8 +31,8 @@ Video presentation on how to write a lab report including critique of sample stu
 Lab-specific instructions will be posted with each lab. There will be 2 to 3 lab reports as described in the video. In addition, there are short completion based assignments that ensure you're on the right track towards completing the lab report. 
 
 ***
-# Labs
-## Lab 1 Fundamentals
+# Lab Kits
+## Lab Kit 1 Fundamentals
 
 This multi-week lab covers fundamentals. These include electronics that will enable you to make measurements of pressure and temperature using your Photon and will culminate in a lab experiment to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
 
@@ -51,3 +51,13 @@ In this lab, you will use a pressure sensor to measure the Maximum Inspiratory P
 [Lab 1 Part 4 Pressure-Volume-Temperature (PVT) Relationship ](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
 
 In this lab, you will measure pressure, volume, and temperature to study the PVT characteristics of an ideal gas.
+
+## Lab Kit 2 Application: Energy Conversion Device
+
+[Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
+
+This is a fun lab where you see how the concepts of energy conversion and efficiency apply to a solar-powered hydrogen fuel cell car. You'll assemble the car and test the performance of some of the subsystems including the solar PV panel, the fuel cell, and more. 
+
+## [Lab  Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+
+This will be an opportunity to use your creativity and select from one of two projects to pursue as your final lab project.
