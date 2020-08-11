@@ -18,7 +18,7 @@ Quick reference diagram of the pin locations on the Particle Photon
 
 Video presentation on how to write a lab report including critique of sample student generated lab reports
 
-Lab-specific instructions will be posted with each lab. There will be 2 to 3 full-length lab reports as described in the video. In addition, there are short completion based assignments that ensure you're on the right track towards completing the full-length lab report. 
+Lab-specific instructions will be posted with each lab. There will be 2 to 3 lab reports as described in the video. In addition, there are short completion based assignments that ensure you're on the right track towards completing the lab report. 
 
 ***
 # Example Codes
