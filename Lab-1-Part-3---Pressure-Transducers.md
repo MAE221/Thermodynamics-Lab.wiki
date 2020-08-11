@@ -17,7 +17,7 @@ The vertical u-tube manometer is an inexpensive and common differential pressure
 
 
 <p align="center">
-   <img width="30%" height="30%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/manometer.PNG"> 
+   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/manometer.PNG"> 
 </p>
 <p align="center">
    <b>Figure 1</b> 
@@ -46,8 +46,8 @@ Connect the tubing provided to the top port.
 **NOTE**: This is a differential (± 5psi) sensor meaning it compares one port to the other. If both ports are at the same pressure the output voltage should be nominally half the supply voltage (in this case 5 volts). + 5psi = 5 volts and – 5psi = 0 volts.
 
 <p align="center">
-    <img width="100%" height="100%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/new%20pressure%20sensor.PNG"> 
-   <img width="100%" height="100%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/pin%20layout%20table.PNG"> 
+    <img width="100%" height="100%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/new%20pressure%20sensor.PNG"> 
+   <img width="100%" height="100%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/pin%20layout%20table.PNG"> 
 </p>
 <p align="center">
    <b>Figure 2</b> 

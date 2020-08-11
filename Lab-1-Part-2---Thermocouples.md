@@ -21,7 +21,7 @@ Since any junction between dissimilar materials will create a voltage, care must
 This situation can be remedied in one of two ways. One way is to use an electronic compensator which is designed to output a compensating voltage to cancel out the spurious terminal voltages. These circuits are used in commercial temperature transmitters. A simpler, though less convenient method, however, is to introduce yet another junction at a known temperature as is shown in Figure 1. Both leads to the terminals are now of the same material, so that the thermoelectric voltages created at the voltmeter terminals cancel. The voltmeter now reads the difference between the voltages of the two remaining junctions which we will call the active and reference junctions. If the reference junction is then held at a constant, known temperature, the temperature of the active junction can be determined. The most convenient temperature is 0°C, which is easily achieved using an ice bath. This technique is known as Cold Junction Compensation (CJC).
 
 <p align="center">
-   <img width="65%" height="65%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part2/thermoelectric2.PNG">                                   
+   <img width="65%" height="65%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/thermoelectric2.PNG">                                   
 </p>
 <p align="center">
    <b>Figure 1</b>   
@@ -30,7 +30,7 @@ This situation can be remedied in one of two ways. One way is to use an electron
 ## Instrumentation Amplifier
 
 <p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part2/instrument%20amplifier.PNG">                                   
+   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/instrument%20amplifier.PNG">                                   
 </p>
 <p align="center">
    <b>Figure 2</b>   
@@ -49,14 +49,14 @@ Immerse one of the twisted junctions in a cup of ice water. This will be your CJ
 Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and their function. Use your clip to clip patch cables to connect one blue wire to pin 2 and the other blue wire to pin 3.
 
 <p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part2/circuit.PNG">                                   
+   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/circuit.PNG">                                   
 </p>
 <p align="center">
    <b>Figure 3</b>   
 </p>
 
 <p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part2/pin%20config.png">                                   
+   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/pin%20config.png">                                   
 </p>
 <p align="center">
    <b>Figure 4</b>   
