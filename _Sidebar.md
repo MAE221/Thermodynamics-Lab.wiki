@@ -1,47 +1,20 @@
-# [Home Page](https://mae221.github.io/Thermodynamics-Lab/)
+# [MAE 221 Home](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki)
+## Tutorials
+* [Photon Pin Diagram](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Photon-Pin-Diagram)
+* [Setting Up Your Photon](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
+* [Setting Up Your Photon to Work With MATLAB](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB)
+* [Photon-MATLAB Programming Tutorial](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
 
 ## Labs
+* [Lab 1 Part 1 - Electronics](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
+* [Lab 1 Part 2 - Thermocouples](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
+* [Lab 1 Part 3 - Pressure Transducers](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
+* [Lab 1 Part 4 - PVT Diagrams](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
+* [Lab 2 - The Hydrocar](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
+* [Lab 3 - Project Kit: Thermal Challenge](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 
-### [Lab 1.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1)
-* [Thermocouple](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple)
-* [Lab 1.1 walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-walkthrough)
-* [Lab 1.1 LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.1-LabView)
-
-### [Lab 1.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2)
-* [Lab 1.2 walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-walkthrough)
-* [Lab 1.2 LabView](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1.2-LabView)
-
-### [Lab 2.1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1)
-* [Lab 2.1a](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1a-Temperature)
-* [Lab 2.1b](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1b-Pressure)
-* [Lab 2.1c](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1c-Displacement)
-* [Appendix 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.1-Appendix-1)
-
-### [Lab 2.2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2)
-* [Lab 2.2a](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2a)
-* [Lab 2.2b](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2.2b)
-
-### [Lab 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3)
-
-### [Lab 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-4)
-
-### [Lab 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5)
-
-### [Lab Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/MAE221----Lab-Project)
-
-## Lab Reports
-
-### [Lab Report 1](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-1)
-
-### [Lab Report 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-(Heat-Engine-and-Ideal-Gas-Experiments)-Combined-Rubric-Instructions)
-
-### [Lab Report 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-3)
-
-### [Lab Report 4](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report--4)
-
-### [Lab Report 5](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Report-5)
-
-## Lab Project
-### [Poster Presentation](https://github.com/MAE221/Thermodynamics-Lab/wiki/Poster-presentation) 
-### [Project Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Project-Report-Guidelines)
-### [Individual Lab Notebook](https://github.com/MAE221/Thermodynamics-Lab/wiki/Individual-lab-notebook)
+## Programs
+* [setup_photon.cpp](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/setup_photon.cpp)
+* [Photon.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Photon.m)
+* [IP_Photon.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/IP_Photon.m)
+* [tinker.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/tinker.m)

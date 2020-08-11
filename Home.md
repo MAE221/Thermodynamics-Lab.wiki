@@ -1,4 +1,17 @@
-# Introduction
-Welcome to the Fall 2019 MAE Thermodynamics course! Click the following link to access the course page:
+# MAE 221 Lab Introduction
+MAE 221 Thermodynamics Lab is an introductory lab course for all MAE sophomore students. Here you will explore basic thermodynamic concepts and analyze and interpret thermodynamic systems. 
 
-[Thermodynamics Home Page](https://mae221.github.io/Thermodynamics-Lab/)
+## Prerequisites
+dlfkasjf
+
+***
+# Tutorials and Documentation
+dfkhas
+
+***
+# Example Codes
+dflajs
+
+***
+# Labs
+dfsaljfdkas
