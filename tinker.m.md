@@ -3,10 +3,15 @@
     This is a matlab version of the tinker file provided by
     the particle company
 %}
+
 %Enter your photon name%
+
 name = 'PHOTON_NAME';
 %Enter the unique access token for your photon%
+
 atoken = 'ACCESS_TOKEN';
+
+% Enter the serial port your Photon is connected to. Leave blank if you have issue finding your port connecting to serial.
 port = 'SERIAL_PORT';
 
 %%
