@@ -56,7 +56,7 @@ In this lab, you will measure pressure, volume, and temperature to study the PVT
 
 [Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
 
-This is a fun lab where you see how the concepts of energy conversion and efficiency apply to a solar-powered hydrogen fuel cell car. You'll assemble the car and test the performance of some of the subsystems including the solar PV panel, the fuel cell, and more. 
+In this lab, you will study the concepts of energy conversion and efficiency as  they apply to a solar-powered hydrogen fuel cell car. 
 
 ## Lab Kit 3 Lab Project
 
