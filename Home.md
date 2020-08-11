@@ -2,7 +2,12 @@
 MAE 224 is the Integrated Engineering Science Laboratory. This Wiki and associated github cover the Thermodynamics portion of the 224 Lab. All lab manuals and documentation can be found here.
 
 ## Prerequisites
+
 This lab is designed for those with little to no programming experience. The primary language we will use is Matlab and by the end of this course you should have gained the basic skills of acquiring, processing, and plotting/saving data using Matlab functions.
+
+You will receive electronic equipment that can be damaged if used incorrectly. **Please watch each of these two videos** before using your kits.
+[How  to use a breadboard](https://youtu.be/6WReFkfrUIk)
+[How to use a multimeter](https://youtu.be/6WReFkfrUIk)
 
 ***
 # Tutorials and Documentation
