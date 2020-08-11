@@ -44,6 +44,8 @@ k=1;
 arrayLength = ceil((endVoltage-startVoltage)/incrementVoltage);
 voltagesOut = zeros(arrayLength, 1);
 voltagesIn = zeros(arrayLength, 5);
+
+% Loops through, increments the voltage out and reads in the voltage in
 for i=startVoltage:incrementVoltage:endVoltage
     g.analogWrite(outputPin, i);
     voltagesOut(k) = i;
@@ -53,6 +55,7 @@ for i=startVoltage:incrementVoltage:endVoltage
     k=k+1;
 end
 
+% Ensures that you have an endVoltage datapoint (3.3)
 if voltagesOut(end) <= endVoltage
     g.analogWrite(outputPin, endVoltage);
     voltagesOut(k) = endVoltage;
