@@ -34,7 +34,7 @@ Lab-specific instructions will be posted with each lab. There will be 2 to 3 lab
 # Lab Kits
 ## Lab Kit 1 Fundamentals
 
-This multi-week lab covers fundamentals. These include electronics that will enable you to make measurements of pressure and temperature using your Photon and will culminate in a lab experiment to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
+This multi-week lab covers fundamentals and will culminate in an experiment to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
 
 [Lab 1 Part 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
 
