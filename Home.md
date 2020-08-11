@@ -15,7 +15,7 @@ Quickly perform the setup of your new Photon on your personal computers
 Quick reference diagram of the pin locations on the Particle Photon
 
 [Setting Up your Photon to work with MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB)
-## 
+
 This tutorial will teach you how to set up your Photon so that it is capable of running off of MATLAB.
 
 [MATLAB Photon Coding](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
