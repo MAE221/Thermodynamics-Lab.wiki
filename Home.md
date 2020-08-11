@@ -14,6 +14,14 @@ Quickly perform the setup of your new Photon on your personal computers
 
 Quick reference diagram of the pin locations on the Particle Photon
 
+[Setting Up your Photon to work with MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB)
+
+This tutorial will teach you how to set up your Photon so that it is capable of running off of MATLAB.
+
+[MATLAB Photon Coding](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
+Description of the functions and variables in the Photon class and how to access them from MATLAB
+
+
 [How to Write a Lab Report](https://www.kaltura.com/index.php/extwidget/preview/partner_id/1449362/uiconf_id/14292362/entry_id/1_gflv40l3/embed/dynamic?)
 
 Video presentation on how to write a lab report including critique of sample student generated lab reports
