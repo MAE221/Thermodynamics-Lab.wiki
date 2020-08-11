@@ -1,7 +1,5 @@
 ```
 %{
-fb86a1f5c9c579fc79a779dcc1017aad9ba8e06b
-MAE221
 See this site for info on how to connect to 
 serial pots in matlab:
 https://www.mathworks.com/help/matlab/ref/serialport.html
