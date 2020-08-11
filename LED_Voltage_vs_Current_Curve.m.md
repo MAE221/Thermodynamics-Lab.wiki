@@ -1,13 +1,19 @@
 ```
-%Enter your photon name%
+%Enter your Photon name%
+
 name = 'PHOTON_NAME';
-%Enter the unique access token for your photon%
+
+%Enter the unique access token for your Photon%
 atoken = 'ACCESS_TOKEN';
+
+%Enter the serial port for your Photon. If you have trouble finding the port or connecting to the serial, leave this blank.
 port = 'PORT';
 
+% Enter the input and output ports for your device. NOTE: A3-A5 are the only analog ports which can output a signal.
 outputPin = 'ANALOG_OUTPUT';
 inputPin = 'ANALOG_INPUT';
 
+% Some initial conditions. Feel free the change them around
 startVoltage = 0;
 endVoltage = 3.3;
 incrementVoltage = 0.2;
