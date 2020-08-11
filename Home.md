@@ -6,7 +6,7 @@ This lab is designed for those with little to no programming experience. The pri
 
 ***
 # Tutorials and Documentation
-[Setting up a Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
+## [Setting up a Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
 
 Quickly perform the setup of your new Photon on your personal computers
 
