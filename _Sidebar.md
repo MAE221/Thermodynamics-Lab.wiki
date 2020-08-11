@@ -18,4 +18,5 @@
 * [Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon.m)
 * [IP_Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/IP_Photon.m)
 * [tinker.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/tinker.m)
-* [Voltage_vs_Current_Curve](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)
+* [Voltage_vs_Current_Curve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)
+* [Thermocouple.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple.m)
