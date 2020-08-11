@@ -32,3 +32,14 @@ Lab-specific instructions will be posted with each lab. There will be 2 to 3 lab
 
 ***
 # Labs
+## Lab 1 Fundamentals
+
+These group of labs cover fundamentals. These include electronics background that will enable you to make measurements of pressure and temperature using your Photon and will culminate in a lab activity to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
+
+[Lab 1 Part 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
+
+In this lab, you will become familiar with various electronics equipment, understand series and parallel circuits, resistors, measuring voltage and current. You will use both a multimeter as well as your Photon. 
+
+[Lab 1 Part 2 Temperature Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
+
+In this lab, you will become familiar with a temperature measurement sensor (Type T Thermocouple). You will record thermocouple measurements using your Photon and compare with measurements made using a dial thermometer. 
