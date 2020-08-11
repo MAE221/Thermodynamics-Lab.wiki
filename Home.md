@@ -21,6 +21,7 @@ This tutorial will teach you how to set up your Photon so that it is capable of 
 [MATLAB Photon Coding](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
 Description of the functions and variables in the Photon class and how to access them from MATLAB
 
+## Technical Report Guidelines
 
 [How to Write a Lab Report](https://www.kaltura.com/index.php/extwidget/preview/partner_id/1449362/uiconf_id/14292362/entry_id/1_gflv40l3/embed/dynamic?)
 
