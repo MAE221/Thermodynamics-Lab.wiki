@@ -67,6 +67,6 @@ In this lab, you will study the concepts of energy conversion and efficiency as 
 
 ## Lab Kit 3 Lab Project
 
-[Lab  Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+[Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 
 This will be an opportunity to use your creativity and select from one of two projects to pursue as your final lab project.
