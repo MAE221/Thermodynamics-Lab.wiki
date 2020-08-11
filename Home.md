@@ -19,6 +19,7 @@ Quick reference diagram of the pin locations on the Particle Photon
 This tutorial will teach you how to set up your Photon so that it is capable of running off of MATLAB.
 
 [MATLAB Photon Coding](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
+
 Description of the functions and variables in the Photon class and how to access them from MATLAB
 
 ## Technical Report Guidelines
