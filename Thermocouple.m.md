@@ -26,15 +26,18 @@ g = Photon(name, atoken, port);
 % For this function, give it an input voltage ranging from 0-9.288mV and it
 % will output the temperature corresponding to that voltage in degrees
 % Celsius.
+
 function temperature = volt2temp(voltage)
 % Error is between -0.02C and 0.015C for this equation.
 % Equation and coefficients from:
 % http://www.mosaic-industries.com/embedded-systems/microcontroller-projects/temperature-measurement/thermocouple/type-t-calibration-table
+
 if voltage < -0.5
     disp("Voltage should not be negative")
     return;
 end
 
+% coefficients for thermocouple equation
 v = voltage;
 T0 = 135;
 v0 = 5.95886;
