@@ -14,6 +14,8 @@ Quickly perform the setup of your new Photon on your personal computers
 
 Quick reference diagram of the pin locations on the Particle Photon
 
+
+
 ***
 # Example Codes
 dflajs
