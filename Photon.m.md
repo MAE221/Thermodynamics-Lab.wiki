@@ -1,28 +1,18 @@
 ```
 %{
+fb86a1f5c9c579fc79a779dcc1017aad9ba8e06b
+MAE221
 See this site for info on how to connect to 
 serial pots in matlab:
 https://www.mathworks.com/help/matlab/ref/serialport.html
 
 NOTE: This should be called after flashing "setup.c"
-
-TODO:
-- Consider not reading to see if its connected all the time.
-- Change the filter string for port filterring to os dependant strings
-- Make it so it does not run the unimplemented methods if the 
-  photon is not connected to the cloud
 %}
 
 
 % Creates the Photon class with all usual Photon commands inside. Added on
 % code to help connect via Serial.
 classdef Photon < IP_Photon
-    %{
-    properties 
-        %port = "COM3";
-        %baudrate = 9600;
-    end
-    %}
     
     % Gets properties of Photon (name, access token, and port)
     properties (SetAccess = protected, GetAccess = private)
@@ -50,54 +40,25 @@ classdef Photon < IP_Photon
     end
 
     methods
-        %{
-        NOTE(?): each function should send a command & args to the 
-        photon, then wait for a response. All responses will (usually)
-        be 8 bits long. An example of an exception is analog read,
-        since analog pins have 12-bit resolution.
-
-        NOTE: All pins should be given as strings of their names.
-        %}
         
         % Creates Photon object
         function obj = Photon(name, accesstoken, port)
             obj = obj@IP_Photon(name, accesstoken);
-            numarg = nargin;
 
-            % If port isn't given, look for one. Finds COM port for Photon.
-            % Doesn't work all the time.
-            if numarg == 2
-                % If Photon not connected or can't find serial port,
-                % assumes you want to connect over internet.
-                port = 'NOPORT';
-                ports = seriallist;
-                
-                % Filter to 1 value
-                if length([ports]) ~= 1
-                    for c = length(ports):-1:1
-                        if ~contains(ports(c), "COM")
-                            ports(c) = [];
-                        end
-                    end
-                end
-
-                if length([ports]) == 1
-                    % If ports has 1 option, assume that's the port you want
-                    warning(strcat('No port given for particle device, using port "', ports,'"'))
-                    if strcmp(input(strcat('Type:\n y if "',ports,'" is the device,\n n if not.'), 's'), 'y')
-                        port = char(ports);
-                        numarg = numarg + 1;
-                    else
-                        % Assume you just want internet if no port found.
-                    end
-                else
-                    % Assume you just want internet if no port found.
-                end
+            % If port isn't given, turn off usb functionality
+            if nargin == 2
+                port = '';
             end
+            if strcmp(strtrim(port), '')
+                % tell the student usb functionality is off
+                warning(strcat('No port was given when creating this photon object; ',...
+                'MATLAB will not be able to communicate with your photon through usb.'));
 
-            % Check if port is given
-            if numarg == 3
+                % set the port to 'NOPORT' so MATLAB knows not to use usb
+                obj.port = 'NOPORT';
+            elseif nargin == 3
                 obj.port = port;
+                
                 % Check if the serial port is already open
                 ports = instrfind('Port', port);
                 if length(ports)
@@ -109,37 +70,42 @@ classdef Photon < IP_Photon
                     end
                 end
 
-                % Do this instead of just checking if need to reconnect
-                % to stop error where its valid after this function.
+                % make sure the photon is connected to a valid prot
                 obj.serial_reconnect()
                 
-                if nargin == 2
-                    % Assume you want to connect
-                    obj.connect();
-                end
+                % Assume you want to connect to the internet, since its not experimental
+                obj.connect();
             end
-            
-            % Make sure that it deletes on cleanup
-            % obj.p_cleaner = onCleanup(@()obj.delete());
         end
         
         % Gets rid of object and closes the port.
         function delete(obj)
             try
                 p = obj.p_serial;
+                % stop all communication
+                w = warning('off', 'instrument:stopasync:invalid'); % suppresses a warning that keeps coming up
                 stopasync(p);
+                warning(w); % turns the warning back on
+
+                % fully close the port
                 fclose(p);
                 delete(p);
             catch ME
-                if ~strcmp(ME.identifier, 'MATLAB:serial:get:invalidOBJ')
-                    if ~strcmp(ME.identifier, 'MATLAB:serial:stopasync:opfailed')
-                        rethrow(ME);
-                    end
+                % ignore errors if obj.p_serial either was not initialized or was unable to connect
+                if strcmp(ME.identifier, 'MATLAB:serial:get:invalidOBJ')
+                    % ignore
+                elseif strcmp(ME.identifier, 'MATLAB:serial:stopasync:opfailed')
+                    % ignore
+                elseif strcmp(ME.identifier, 'MATLAB:UndefinedFunction')
+                    % ignore
+                else
+                    % don't ignore other errors
+                    rethrow(ME);
                 end
             end
         end
         
-        % Try connect to the cloud
+        % Try connect to the cloud, Returns true if able, false otherwise
         function resp = connect(obj)
             if ~obj.isConnected()
                 fwrite(obj.p_serial, obj.f_CONNECT, "uint8");
@@ -147,27 +113,32 @@ classdef Photon < IP_Photon
                     pause(1);
                 end
             end
-            resp = obj.isConnected()*1;
+            resp = obj.isConnected();
+            resp = obj.isConnected();
         end
 
-        % Disconnect from wifi
+        % Disconnect from wifi, Returns true if able, false otherwise
         function resp = disconnect(obj)
-            if obj.isConnected()
+            if obj.isConnected() & ~strcmp(obj.port, 'NOPORT')
                 fwrite(obj.p_serial, obj.f_DISCONNECT, "uint8");
                 while ~obj.p_serial.BytesAvailable
                     pause(1);
                 end
             end
-            resp = obj.isConnected()*1;
+            resp = ~obj.isConnected();
         end
 
         %{ 
-            check if photon is connected to cloud. This is a version
-            of "getConnection@IP_Photon" that uses the serial connection
-            and only returns a boolean rather than using ip and return
-            connection info.
+            Returns true if the photon is connected to the cloud,
+            false otherwise.
+
+            NOTE: if MATLAB can't use usb, this returns true.
         %}
         function resp = isConnected(obj)
+            % set resp to true by default, that way, if the photon is not connected by
+            % usb, isConnected tells the other methods to use the cloud
+            resp = true;
+
             % Check if connected
             if ~strcmp(obj.port, 'NOPORT')
                 % Make sure it is valid
@@ -180,19 +151,32 @@ classdef Photon < IP_Photon
                     fread(obj.p_serial, obj.p_serial.BytesAvailable, "uint8");
                 end
 
+                % ask the photon if it is connected to wifi
                 fwrite(obj.p_serial, obj.f_ISCONNECTED, "uint8");
-                if fread(obj.p_serial, 1, "uint8")
-                    resp = true;
-                else
+                if ~fread(obj.p_serial, 1, "uint8")
+                    % photon is not connected to cloud, return false
                     resp = false;
                 end
-            else
-                % Assume you want the use the internet
-                resp = true;
             end
         end
 
-        %setInput pin
+        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+        %{
+            The following functions are implmented for both usb and the cloud. 
+            Each one follows the following general process:
+            - checks if the object is connected to the internet w/ 
+              obj.isConnected(). If so, it calls the internet version
+            - else:
+                - sends a byte from the list of constants on lines 32 to 42
+                  that tells the photon what command to run
+                - reads a byte response from the photon, stores the byte in
+                  the feedback variable so it can be returned
+            Any extra operations are the same as the ones in the original photon
+            (now IP_Photon).
+        %}
+        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+        % Returns the pin mode (input or output) of pin and prints its mode
         function feedback = getPinMode(obj,pin)
             if obj.isConnected()
                 feedback = getPinMode@IP_Photon(obj, pin);
@@ -314,7 +298,7 @@ classdef Photon < IP_Photon
             end
         end
 
-        % Return whether a pin is an input or an output 
+        %Returns the number that corresponds to pin. (ex: D7=7, A7=17)
         function feedback = getPin(obj,pin)
             if obj.isConnected()
                 feedback = getPin@IP_Photon(obj, pin);
@@ -327,32 +311,38 @@ classdef Photon < IP_Photon
             end
         end
 
-        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
         %{
-            Check IP_Photon for unimplemented methods. 
-            Each of those may be used with the cloud but 
-            not without.
+            Check IP_Photon for unimplemented methods. Each of those may be used 
+            with the cloud but not without.
         %}
-        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     end
     
-    % If serial connection get's lost.
+    
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    %{
+        These are usb specific methods.
+    %}
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
     methods (Access = private)
-        % Try to reconnect to serial.
+        % Reconnects this photon object to the photon's serial port
         function serial_reconnect(obj, varargin)
-            % Checks the port
+            % Check if can use usb
             if ~strcmp(obj.port, 'NOPORT')
+                % look for an existent, valid port connected to the photon
                 ports = instrfind('Port', obj.port);
-
                 val = false;
-                if ismember(ports, obj.p_serial)
+                if ismember(obj.p_serial, ports)
                     val = Photon.valid(obj.p_serial);
                 end
-                if ~val
-                    % Delete the connection to the port
-                    instrreset
 
-                    % Tries to reconnect to the port.
+                % if no valid port exists, create a new one
+                if ~val
+                    % Delete any invalid connections to the port
+                    instrreset;
+
+                    % Reopen the port
                     obj.p_serial = serial(obj.port);
                     obj.p_serial.BaudRate = 9600;
                     fopen(obj.p_serial);
@@ -362,13 +352,22 @@ classdef Photon < IP_Photon
     end
 
     methods (Static)
+        % Returns true if p is a valid serial port, false otherwise
+        % NOTE: this is used rather than isvalid(p) because in testing
+        %       isvalid() would return true when p was not valid
         function b = valid(p)
             b = false;
             try
                 p.BytesAvailable;
                 b = true;
             catch ME
+                % ignore errors that tell you p is invalid
                 if ~strcmp(ME.identifier, 'MATLAB:serial:get:invalidOBJ')
+                    % ignore
+                elseif strcmp(ME.identifier, 'MATLAB:structRefFromNonStruct')
+                    % ignore
+                else
+                    % throw anything else
                     rethrow(ME);
                 end
             end
