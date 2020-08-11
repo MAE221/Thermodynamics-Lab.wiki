@@ -1,0 +1,83 @@
+```
+%Enter your photon name%
+name = 'PHOTON_NAME';
+%Enter the unique access token for your photon%
+atoken = 'ACCESS_TOKEN';
+port = 'PORT';
+
+outputPin = 'ANALOG_OUTPUT';
+inputPin = 'ANALOG_INPUT';
+
+startVoltage = 0;
+endVoltage = 3.3;
+incrementVoltage = 0.2;
+resistance = 470;
+
+
+%Note: If you have difficulty accessing your serial port, do not include it
+% (ie do not put anything inside the variable port string))
+
+g = Photon(name, atoken, port);
+
+%%
+% helpful var set
+for i = 0:7
+    msg = sprintf("D%0.0f = 'D%0.0f';", i,i);
+    eval(msg);
+end
+for i = 0:7
+    msg = sprintf("A%0.0f = 'A%0.0f';", i,i);
+    eval(msg);
+end
+
+%%
+disp("Beginning data acquisition. This will take several minutes...");
+
+% Sets up for loop to collect all the data
+k=1;
+arrayLength = ceil((endVoltage-startVoltage)/incrementVoltage);
+voltagesOut = zeros(arrayLength, 1);
+voltagesIn = zeros(arrayLength, 5);
+for i=startVoltage:incrementVoltage:endVoltage
+    g.analogWrite(outputPin, i);
+    voltagesOut(k) = i;
+    for j=1:5
+        voltagesIn(k,j) = g.analogRead(inputPin);
+    end
+    k=k+1;
+end
+
+if voltagesOut(end) <= endVoltage
+    g.analogWrite(outputPin, endVoltage);
+    voltagesOut(k) = endVoltage;
+    for j=1:5
+        voltagesIn(k,j) = g.analogRead(inputPin);
+    end
+end
+
+g.connect;
+
+%%
+
+disp("Data acquisition complete. Creating figures...");
+% Creates figures
+averageVoltagesIn = mean(voltagesIn, 2);
+
+current = averageVoltagesIn / resistance * 1000;
+
+figure;
+plot(voltagesOut, current)
+xlabel("Voltage Out (V)");
+ylabel("Current at LED (mA)");
+title("Voltage Out vs Current at LED");
+figure;
+plot(voltagesOut, averageVoltagesIn)
+xlabel("Voltage Out (V)");
+ylabel("Voltage at LED (V)");
+title("Voltage Out vs Voltage at LED")
+
+%%
+
+clear g
+instrreset
+```
