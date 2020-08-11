@@ -1,16 +1,24 @@
 ```
 % Enter your photon name
+
 name = 'PHOTON_NAME';
 % Enter the unique access token for your Photon
+
 atoken = 'ACCESS_TOKEN';
 % Enter the port your Photon is connected to. If you have trouble with
 % this, leave it blank and the Photon will connect via the Cloud (though
 % much slower than the port)
+
 port = 'PORT';
 
 g = Photon(name, atoken, port);
 
 %% YOUR CODE HERE
+% Write some code to collect data from the amplifier using the analogRead(Port) command.
+% You probably want to loop the command at least 5 times and average those values to be more accurate.
+% Then convert the voltage from the amplifier to the voltage outputted by the thermocouple
+% using the equation for gain. Then use the function volt2temp(voltage) to find the 
+% temperature in Celsius.
 
 
 %% OUR CODE
