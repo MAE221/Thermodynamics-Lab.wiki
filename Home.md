@@ -7,9 +7,9 @@ This lab is designed for those with little to no programming experience. The pri
 
 You will receive electronic equipment that can be damaged if used incorrectly. **Please watch each of these two videos** before using your kits:
 
-       [How  to use a breadboard](https://youtu.be/6WReFkfrUIk)
+[How  to use a breadboard](https://youtu.be/6WReFkfrUIk)
 
-       [How to use a multimeter](https://youtu.be/6WReFkfrUIk)
+[How to use a multimeter](https://youtu.be/6WReFkfrUIk)
 
 ***
 # Tutorials and Documentation
