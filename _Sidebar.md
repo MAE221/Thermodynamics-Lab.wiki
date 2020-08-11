@@ -20,3 +20,4 @@
 * [tinker.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/tinker.m)
 * [Voltage_vs_Current_Curve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)
 * [Thermocouple.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple.m)
+* [pressureSensor.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/presssureSensor.m)
