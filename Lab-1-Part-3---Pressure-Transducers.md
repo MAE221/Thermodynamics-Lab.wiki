@@ -3,7 +3,6 @@
 ## Objectives
 
 * Explore the uses of a pressure sensor
-* Calibrate a U Tube Manometer
 * Explore the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with you lungs
 * Record max MIP and MEP using your Photon
 
