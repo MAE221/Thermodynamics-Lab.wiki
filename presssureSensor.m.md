@@ -15,10 +15,15 @@ pMin = -34473.8;
 g = Photon(name, atoken, port);
 
 %% YOUR CODE HERE
-
+% Write a code that will use analogRead to measure the voltage outputted by the 
+% voltage divider. You probably want to take multiple data points. Afterward, convert
+% the voltages from the voltage divider to the voltage outputted by the pressure sensor
+% using the voltage divider equation. Then plug those voltages into the transferFunction
+% function built into this code.
 
 % Note: create variable vOut. vOut should be the voltages outputted by the
 % pressure sensor.
+
 pressureApp = transferFunction(vIn, vOut, pMin, pMax);
 
 %% OUR CODE
