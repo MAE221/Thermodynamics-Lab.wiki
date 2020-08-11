@@ -14,7 +14,11 @@ Quickly perform the setup of your new Photon on your personal computers
 
 Quick reference diagram of the pin locations on the Particle Photon
 
+[How to Write a Lab Report](https://www.kaltura.com/index.php/extwidget/preview/partner_id/1449362/uiconf_id/14292362/entry_id/1_gflv40l3/embed/dynamic?)
 
+Video presentation on how to write a lab report including critique of sample student generated lab reports
+
+Lab-specific instructions will be posted with each lab. There will be 2 to 3 full-length lab reports as described in the video. In addition, there are short completion based assignments that ensure you're on the right track towards completing the full-length lab report. 
 
 ***
 # Example Codes
