@@ -58,6 +58,8 @@ In this lab, you will measure pressure, volume, and temperature to study the PVT
 
 This is a fun lab where you see how the concepts of energy conversion and efficiency apply to a solar-powered hydrogen fuel cell car. You'll assemble the car and test the performance of some of the subsystems including the solar PV panel, the fuel cell, and more. 
 
+## Lab Kit 3 Lab Project
+
 ## [Lab  Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 
 This will be an opportunity to use your creativity and select from one of two projects to pursue as your final lab project.
