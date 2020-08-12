@@ -2,7 +2,7 @@ Do you remember the scientific method? A technical report is simply a written lo
 
 **Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This report must be a maximum of 2 pages.**
 
-All lab manuals are to be emailed to mae224lab@gmail.com as a PDF. The group portion of the lab should have group member last names, group number, and lab number in the filename. For example: Novoselov_Meehan_Huang_Group51_Lab1.PDF
+All lab reports are to be emailed to mae224lab@gmail.com as a PDF. The group portion of the lab should have group member last names, group number, and lab number in the filename. For example: Novoselov_Meehan_Huang_Group51_Lab1.PDF
 
 The individual portion should include your name, your group number, and your lab number. For example: Meehan_Group51_Lab1.PDF
 
@@ -16,7 +16,7 @@ The introduction is the first foray into the scientific subject. This section se
 - Explain the purpose of the lab
 - Explain the scientific concepts in the lab  
 
-Fortunately for you, we include much of the information you need for this section in the lab manuals. This is where you get to demonstrate to the TAs what you know and understand what you have read. We do not want to see you parrot back the concepts in the lab manual. The best lab reports are the ones which explain the concepts in the lab in their own words. It is best to consult 2-3 external resources for different explanations and perspectives on the topics at hand. Here is where you will want to include explanations for each of the topics and perhaps a reason why it is important to understand and explore these topics in the fluids lab. This is also where you will want to include any equations and illustrative figures to demonstrate further your understanding of the concepts. This section is very important, as any topics introduced here should be tied to the results as well as corroborate and explain them.  
+The best lab reports are the ones which explain the concepts in the lab in their own words. It is best to consult 2-3 external resources for different explanations and perspectives on the topics at hand. Here is where you will want to include explanations for each of the topics and perhaps a reason why it is important to understand and explore these topics in the fluids lab. This is also where you will want to include any equations and illustrative figures to demonstrate further your understanding of the concepts. This section is very important, as any topics introduced here should be tied to the results as well as corroborate and explain them.  
 
 ## Objective and Purpose of the Lab
 **How do we explain this phenomenon based on what we already know? Do you have a hypothesis of what is occurring?**
@@ -30,7 +30,7 @@ This section should be informative but brief. It is important for you to briefly
 
 # Results (15%)
 **What did we find with the experiment?** 
-Hopefully this section is self explanatory. This should be populated with plots, charts, graphs with appropriate axes, labels, legends and explanations. Tables can be appropriate as well, but note that the data should be presented in the most succinct way as possible. In fluids, it is common to present the data in nondimensional form (think lab 2).  If possible nondimensionalize the raw data based on your representative physical and flow parameters. This will help other readers better understand the physics involved in your experiment in a more general way that is less specific to your individual setup. We also would like to see error bars where applicable, your reader should be aware of the uncertainty in any measurement you take. Additionally, if you can include a plot of what the expected answer is or what a theoretical/ numerical comparison would be, it would be highly advisable to include that as well. An ideal plot would have the results which you have collected with the appropriate error bars attached plotted around the expected analytic, theoretical, or numerical results.  
+Hopefully this section is self explanatory. This should be populated with plots, charts, graphs with appropriate axes, labels, legends and explanations. Tables can be appropriate as well, but note that the data should be presented in the most succinct way as possible. We would like to see error bars where applicable, your reader should be aware of the uncertainty in any measurement you take. Additionally, if you can include a plot of what the expected answer is or what a theoretical/ numerical comparison would be, it would be highly advisable to include that as well. An ideal plot would have the results which you have collected with the appropriate error bars attached plotted around the expected analytic, theoretical, or numerical results.  
 
 # Discussion (35%)
 **How does what we found compare with what we expected/hypothesized?**  
