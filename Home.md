@@ -37,9 +37,7 @@ Video presentation on how to write a lab report including critique of sample stu
 
 [Lab report guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines)
 
-Guidelines for writing a lab report. 
-
-Lab-specific instructions will be posted with each lab. There will be 2 to 3 lab reports as described in the video. In addition, there are short completion based assignments that ensure you're on the right track towards completing the lab report. 
+Guidelines for writing a lab report. You will be writing 2 -3 such reports this semester. Lab-specific instructions will be posted with each lab. In addition, there are short completion based assignments that ensure you're on the right track towards completing the lab report. 
 
 ***
 # Lab Kits
