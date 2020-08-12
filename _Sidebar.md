@@ -5,6 +5,8 @@
 * [Setting Up Your Photon to Work With MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB)
 * [Photon-MATLAB Programming Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
 
+### [Technical Report Guidelines](https://github.com/mkfu/MAE224/wiki/Technical-Report-Guidelines)    
+
 ## Labs
 * [Lab 1 Part 1 - Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
 * [Lab 1 Part 2 - Thermocouples](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
