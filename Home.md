@@ -88,7 +88,7 @@ In this lab, you will study the concepts of energy conversion and efficiency as 
 
 [Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/Project.png" alt="Solarcooker, Calorimeter">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/Project.png" alt="Project">
 </p>
 
 This will be an opportunity to use your creativity and select from one of two projects to pursue as your final lab project.
