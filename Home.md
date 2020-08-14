@@ -53,18 +53,29 @@ In this lab, you will become familiar with various electronics equipment, unders
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Lab1.png" alt="Breadboard">
 </p>
 
-
 [Lab 1 Part 2 Temperature Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
 
 In this lab, you will become familiar with a temperature measurement sensor (Type T Thermocouple). You will record thermocouple measurements using your Photon and compare with measurements made using a dial thermometer. 
+
+<p align="center">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/Lab2.png" alt="Thermocouple">
+</p>
 
 [Lab 1 Part 3 Pressure Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
 
 In this lab, you will use a pressure sensor to measure the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with you lungs and record pressures using your Photon
 
+<p align="center">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/Lab3.png" alt="Pressure lungs">
+</p>
+
 [Lab 1 Part 4 Pressure-Volume-Temperature (PVT) Relationship ](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
 
 In this lab, you will measure pressure, volume, and temperature to study the PVT characteristics of an ideal gas.
+
+<p align="center">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/Lab4.png" alt="Syringe">
+</p>
 
 ## Lab Kit 2 Application: Energy Conversion Device
 
