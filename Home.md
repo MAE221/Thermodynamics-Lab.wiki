@@ -49,6 +49,11 @@ This multi-week lab covers fundamentals and will culminate in an experiment to s
 
 In this lab, you will become familiar with various electronics equipment, understand series and parallel circuits, resistors, measuring voltage and current. You will use both a multimeter as well as your Photon. 
 
+<p align="center">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Lab1.png" alt="Breadboard">
+</p>
+
+
 [Lab 1 Part 2 Temperature Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
 
 In this lab, you will become familiar with a temperature measurement sensor (Type T Thermocouple). You will record thermocouple measurements using your Photon and compare with measurements made using a dial thermometer. 
