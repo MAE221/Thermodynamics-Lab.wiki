@@ -77,6 +77,9 @@ In this lab, you will measure pressure, volume, and temperature to study the PVT
 ## Lab Kit 2 Application: Energy Conversion Device
 
 [Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
+<p align="left">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab2/hydrocar.png" alt="Hydrocar">
+</p>
 
 In this lab, you will study the concepts of energy conversion and efficiency as  they apply to a solar-powered hydrogen fuel cell car. 
 
