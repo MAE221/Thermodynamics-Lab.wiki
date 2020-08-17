@@ -234,7 +234,7 @@ Figure 9 contains a voltage divider circuit. The transfer function for this circ
 
 <p align="center">
   <img width="50%" height="50%" src="
-https://render.githubusercontent.com/render/math?math=V_{out} = \frac{R_2}{R_1 %2B R_3} \times V_{in} ">
+https://render.githubusercontent.com/render/math?math=V_{out} = \frac{R_2}{R_1 %2B R_2} \times V_{in} ">
 </p>
 <p align="center">
   <b>Equation 3</b>
