@@ -13,6 +13,9 @@ port = 'PORT';
 outputPin = 'ANALOG_OUTPUT';
 inputPin = 'ANALOG_INPUT';
 
+% Enter true if you are using a serial connection and false if you are using a cloud connection. If you having issues, just put false.
+isUsingSerial = true;
+
 % Some initial conditions. Feel free the change them around
 startVoltage = 0;
 endVoltage = 3.3;
@@ -24,6 +27,10 @@ resistance = 470;
 % (ie do not put anything inside the variable port string))
 
 g = Photon(name, atoken, port);
+
+if isUsingSerial
+    g.disconnect;
+end
 
 %%
 % helpful var set
