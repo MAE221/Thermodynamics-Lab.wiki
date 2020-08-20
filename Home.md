@@ -9,7 +9,7 @@ You will receive electronic equipment that can be damaged if used incorrectly. *
 
 [How  to use a breadboard](https://youtu.be/6WReFkfrUIk)
 
-[How to use a multimeter](https://youtu.be/6WReFkfrUIk)
+[How to use a multimeter](https://youtu.be/ts0EVc9vXcs)
 
 ***
 # Tutorials and Documentation
