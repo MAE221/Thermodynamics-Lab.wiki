@@ -61,7 +61,7 @@ An incandescent lamp is a source of electric light that works by incandescence, 
 </p>
 
 ### Multimeter
-A Digital Multimeter is an instrument that can measure voltage, current, and resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to the potential, we are measuring. Current and resistance are measured in series. We will give more detail regarding this as we go through the experiments. 
+A Digital Multimeter is an instrument that can measure voltage, current, and resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to the potential we are measuring. Current and resistance are measured in series. We will give more detail regarding this as we go through the experiments. 
 
 <p align="center">
   <img width="30%" height="30%" src="
