@@ -24,3 +24,8 @@ Picture
 4. Start the process of boiling the water, such as using a stove. You will not need the boiled water yet
 Picture
 ## Thermocouple Type T Wire Setup
+## Photon Circuit Setup
+1. Insert the Photon on your breadboard
+2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
+3. Use the following pin-out diagram and the circuit drawing to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623.
+
