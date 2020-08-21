@@ -27,10 +27,18 @@ Picture
 ## Photon Circuit Setup
 1. Insert the Photon on your breadboard
 2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
-3. Use the following pin-out diagram and the circuit drawing to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623.
+3. Use the following circuit drawing (Figure 1) and pin-out diagram (Figure 2) to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/circuit.PNG">                                   
 </p>
 <p align="center">
    <b>Figure 1</b>   
 </p>
+
+<p align="center">
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/pin%20config.png">                                   
+</p>
+<p align="center">
+   <b>Figure 2</b>   
+</p>
+
