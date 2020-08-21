@@ -49,9 +49,10 @@ Picture
    <b>Figure 3: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
 </p>
 4. For the output pin of the AD623, pin 6, you can simply use a stripped wire. This will make it easier to connect to your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 4.
+
 <p align="center">
-   <img width="65%" height="65%" src="hhttps://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/photoncirc_prethermo.jpg">                                   
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/photoncirc_prethermo.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
+   <b>Figure 4: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
