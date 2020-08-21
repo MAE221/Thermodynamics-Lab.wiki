@@ -41,4 +41,3 @@ Picture
 <p align="center">
    <b>Figure 2</b>   
 </p>
-
