@@ -4,7 +4,7 @@ People around the world are using solar ovens to reduce reliance on firewood and
 
 ## Design
 There are numerous designs of a solar oven. You could check some designs [here](http://solarcooking.org/plans/). You could also design your own solar oven.
-
+![An example of the solar oven](https://www.sunnysports.com/blog/wp-content/uploads/2017/09/solar-oven.jpg)
 ## Procedure
 The procedure of making a solar oven depends on the design you choose. Here, we provide an [example](https://www.wikihow.com/Make-and-Use-a-Solar-Oven).
  
