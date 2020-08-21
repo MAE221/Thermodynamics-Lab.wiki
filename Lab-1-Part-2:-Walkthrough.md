@@ -41,3 +41,10 @@ Picture
 <p align="center">
    <b>Figure 2</b>   
 </p>
+
+<p align="center">
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/AD623closeup.jpg">                                   
+</p>
+<p align="center">
+   <b>Figure 3</b>   
+</p>
