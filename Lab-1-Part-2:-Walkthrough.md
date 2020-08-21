@@ -17,7 +17,7 @@
 ## Preliminary Setup
 1. Select a container (such as a drinking glass) and fill it with ice
 Picture
-2. Fill the ice container with water. This will serve as the ice bath for the experiment
+2. Fill the ice container with water. This will serve as the ice bath for the experiment. You can leave the ice bath container in your fridge to keep it cold
 Picture
 3. Select a container that can be used for boiling water, such as a cooking pot, and fill it with water
 Picture
@@ -25,7 +25,7 @@ Picture
 Picture
 ## Thermocouple Type T Wire Setup
 ## Photon Circuit Setup
-1. Insert the Photon on your breadboard
+1. Insert the Photon on your breadboard. Make sure your Photon is not being powered: you should never change/build your circuit when it is powered.
 2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
 3. Use the following circuit drawing (Figure 1) and pin-out diagram (Figure 2) to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623. Be aware that pin 1 corresponds to the corner of the chip that has the small circular indent (Figure 3). Take note that pins 3,4,5 are all connected to ground. Remember, you can always double check your resistor's value using the resistance measurement settings on your multimeter. You want to ensure that you have the correct value as that will effect the gain of your circuit. Record that value. Do not worry about making any connections to your thermocouple wire. Those will be handled in a future step.
 <p align="center">
@@ -56,3 +56,12 @@ Picture
 <p align="center">
    <b>Figure 4: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
+
+5. Connect the blue wires from the active junction and cold junction to the appropriate pins on the AD623. The blue wires are from the section of wire that was cut from the middle of your thermocouple wire. The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
+6. Connect the free wires that were connected to ground and the output pin of the AD623 to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete.
+# Taking Temperature Measurements
+1. At this point you will want to have your ice bath and boiled water ready. Place the cold junction inside the ice bath and have the active junction free.
+2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V
+3. Try submerging your active junction in the ice bath with the cold junction. The multimeter should be reading 0V
+4. Once you have your boiling water ready, submerge the active junction in the boiling water. The voltmeter should be reading around 0.6V, but may be less if your water wasn't completed boiling.
+5. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed. 
