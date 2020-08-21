@@ -13,3 +13,14 @@
 12. Container for boiling water
 13. Container for ice water
 14. Ice
+# Procedure
+## Preliminary Setup
+1. Select a container (such as a drinking glass) and fill it with ice
+Picture
+2. Fill the ice container with water. This will serve as the ice bath for the experiment
+Picture
+3. Select a container that can be used for boiling water, such as a cooking pot, and fill it with water
+Picture
+4. Start the process of boiling the water, such as using a stove. You will not need the boiled water yet
+Picture
+## Thermocouple Type T Wire Setup
