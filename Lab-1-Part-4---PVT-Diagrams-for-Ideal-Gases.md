@@ -1,11 +1,9 @@
-### Pressure-Volume-Temperature Relationship for Ideal Gas
-
-## Objectives
+# Objectives
 
 * Understand the relationship between Pressure, Volume and Temperature for at least 5 different changes in Volume
 * Record and plot PVT data using your Photon
 
-## Introduction
+# Introduction
 
 In this experiment, you will use a syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. The temperature is measured by a thermistor built into the base of the syringe whose response time is approximately half a second. The pressure is measured using a pressure transducer. 
 
@@ -99,7 +97,7 @@ https://render.githubusercontent.com/render/math?math=\frac{P_1 V_1}{T_1}=\frac{
 
 It is a good approximation for most gases under moderate pressure and temperature conditions. 
 
-5## Setting up the Electronics for the PVT Apparatus
+# Setting up the Electronics for the PVT Apparatus
 
 Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). The pipe fitting connects to a pressure sensor. You will be using a +/- 15 psi sensor shown in Figure 1.
 
@@ -108,7 +106,7 @@ Your kit contains a 150 mL syringe and a cap. The combined volume is approximate
 </p>
 
 
-## Measuring Pressure
+# Measuring Pressure
 
 Construct a circuit using the pressure sensor. Remember the 5 volts from your Photon connects to pin 2 of the sensor. Pin 4 of the sensor connects to the GND Pin on the Photon and  Pin 3 of the sensor is the output. The output pin of the sensor connects to AI0 of the Photon. 
 
@@ -116,9 +114,50 @@ Move the plunger of the syringe to the 150mL position.
 
 Using the 1/16 id tube connect the top port (port 1) of the sensor to the cap on the syringe. 
 
-## Measuring Temperature
+# Measuring Temperature
 
 Construct the circuit in Figure 2. This circuit has 3 parts. Part 1 is changing the single voltage supply from the Photon to a duel supply using the ICL7660. Part 2 is wiring the amplifier using the AD623. Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
 
-# Singe octothorpe
 
+## Notes on constructing the circuit
+
+You may want to use one breadboard for the Photon and pressure sensor and the other for the circuit in Figure 2. The breadboards should snap together. 
+
+### Part 1
+
+C1 and C2  are electrolytic capacitors so polarization is important. Notice that C1 positive leg connects to pin 2 and the other leg connects to pin 4. C2 positive leg connects to GND and the other leg connects to pin 5. The GND leg of the capacitor has the light color strip. 
+
+The +/- 5 volt output are pins 8 and 5 respectively. 
+
+### Part 2
+
+Connect the + and - output of the ICL7660 pins 8 and 5 to the + and – input pins 7 and 4 on the AD623. This is the power for the amplifier. 
+
+Rg is the gain resistor 4.7k Ω connect it from pin 1 to 8.
+
+Ground (GND) pin 5. 
+
+Pin 6 is the amplified output that connects to the analog input (AI1) of the Photon. 
+
+Pins 2 and 3 are the signals to be compared and the difference amplified. 
+
+### Part 3
+
+Construct 2 voltage dividers. The first divider will be the thermistor as R1 and a 10k Ω resistor as R2. The junction of these two components connects to pin 2 of the AD623. The second divider acts as a reference. Connect the junction of these two resistors to pin 3 of the AD623. 
+
+Remember to connect the +5 and GND of both dividers as shown in Figure 2. 
+
+# The PVT Apparatus
+
+
+
+# The Experiment
+
+At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor.
+Make sure the cap is pressed firmly on the syringe. 
+
+Holding the cap in one hand, compress the plunger to the 60mL position. If the cap pops off just reinstall it firmly on the syringe. 
+
+To readjust the plunger disconnect the tube from the pressure sensor first then reconnect it for your next data point. 
+
+Your Photon should record the increase in pressure and temperature. Do this for at least 3 positions between 150mL and 60mL. 
