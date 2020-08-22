@@ -13,7 +13,7 @@ The Ideal Gas Law describes the equation of state for ideal gases; it relates th
 
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=PV = n\overbar{R}T ">
+https://render.githubusercontent.com/render/math?math=PV = n\overline{R}T ">
 </p>
 <p align="center">
   <b>Equation 1</b>
@@ -23,7 +23,7 @@ where <br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=\overbar{R}=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=\overline{R}=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
 
 It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass: 
@@ -39,7 +39,7 @@ https://render.githubusercontent.com/render/math?math=PV = mRT ">
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas} [kg]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas} R=\frac{\overbar{R}}{M}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas} R=\frac{\overline{R}}{M}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
 
 where 
