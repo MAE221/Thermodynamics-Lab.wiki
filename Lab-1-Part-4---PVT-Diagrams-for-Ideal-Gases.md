@@ -20,15 +20,11 @@ https://render.githubusercontent.com/render/math?math=PV = nRT ">
 </p>
 
 where 
-<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]">
-
-<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]">
-
-<img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}">
-
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}">
-
-<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]">
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
 
 It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass
 
