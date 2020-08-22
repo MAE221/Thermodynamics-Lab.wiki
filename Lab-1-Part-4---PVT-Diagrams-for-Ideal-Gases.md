@@ -121,7 +121,7 @@ Using the 1/16 id tube connect the top port (port 1) of the sensor to the cap on
 Construct the circuit in Figure 2. This circuit has 3 parts. Part 1 is changing the single voltage supply from the Photon to a duel supply using the ICL7660. Part 2 is wiring the amplifier using the AD623. Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
 
 <p align="center">
-  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/temperature_circuit.png" alt="pressure_sensor">
+  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/temperature_circuit.png" alt="temperature_circuit">
 </p>
 <p align="center">
   <b>Figure 2: Temperature Measurement Circuit</b>
@@ -158,7 +158,7 @@ Remember to connect the +5 and GND of both dividers as shown in Figure 2.
 # The PVT Apparatus
 
 <p align="center">
-  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/PVT_apparatus.png" alt="pressure_sensor">
+  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/PVT_apparatus.png" alt="PVT_apparatus">
 </p>
 <p align="center">
   <b>Figure 3: PVT Apparatus</b>
