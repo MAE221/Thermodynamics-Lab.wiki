@@ -13,7 +13,7 @@ The Ideal Gas Law describes the equation of state for ideal gases; it relates th
 
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=PV = n\overline{R}T ">
+https://render.githubusercontent.com/render/math?math=PV = n\overline{R}T">
 </p>
 <p align="center">
   <b>Equation 1</b>
@@ -30,7 +30,7 @@ It may also be written in terms of mass; by definition mass is the product of th
 
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=PV = mRT ">
+https://render.githubusercontent.com/render/math?math=PV = mRT">
 </p>
 <p align="center">
   <b>Equation 2</b>
@@ -46,22 +46,56 @@ where <br/>
 From the Ideal Gas Law, one can derive special cases for different processes. 
 
 Boyle’s Law states that the volume of a given amount of gas is inversely related to pressure when temperature is constant.
-					P1 V1=P2 V2		Eq 3
+
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=P_1 V_1=P_2 V_2">
+</p>
+<p align="center">
+  <b>Equation 3</b>
+</p>
 
 Charles’s Law states that the volume of a given amount of gas at constant pressure is directly proportional to its temperature.
-					V1T1=V2T2		Eq 4
+
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=\frac{V_1}{T_1}=frac{V_2}{T_2}">
+</p>
+<p align="center">
+  <b>Equation 4</b>
+</p>
 
 Gay-Lussac’s Law states that for a given mass and constant volume of an ideal gas the pressure exerted on the sides of the container is directly proportional to its absolute temperature.
 
-					P1T1=P2T2		Eq 5
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=\frac{P_1}{T_1}=frac{P_2}{T_2}">
+</p>
+<p align="center">
+  <b>Equation 5</b>
+</p>
 
 Avogadro’s Law states that the volume occupied by an ideal gas is directly proportional to the number of molecules of the gas in the container.
-					V1n1=V2n2		Eq 6
+
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=\frac{V_1}{n_1}=frac{V_2}{n_2}">
+</p>
+<p align="center">
+  <b>Equation 6</b>
+</p>
 
 where n is equal to the number of molecules of gas (or the number of moles)
 
 Combining Eq 3 – 6
-					P1 V1T1=P2V2T2		Eq 7
+
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=\frac{P_1 V_1}{T_1}=frac{P_2 V_2}{T_2}">
+</p>
+<p align="center">
+  <b>Equation 7</b>
+</p>
 
 It is a good approximation for most gases under moderate pressure and temperature conditions. 
 
