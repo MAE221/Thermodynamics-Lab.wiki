@@ -9,24 +9,24 @@
 
 In this experiment, you will use a syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. The temperature is measured by a thermistor built into the base of the syringe whose response time is approximately half a second. The pressure is measured using a pressure transducer. 
 
-The Ideal Gas Law describes the equation of state for ideal gases; it relates the state variables of pressure, temperature and volume to one another. The Ideal gas equation can be written in terms of moles as 
+The Ideal Gas Law describes the equation of state for ideal gases; it relates the state variables of pressure, temperature and volume to one another. The Ideal gas equation can be written in terms of moles as: 
 
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=PV = nRT ">
+https://render.githubusercontent.com/render/math?math=PV = n\overbar{R}T ">
 </p>
 <p align="center">
   <b>Equation 1</b>
 </p>
 
-where 
+where <br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=\overbar{R}=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
 
-It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass
+It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass: 
 
 <p align="center">
   <img width="25%" height="25%" src="
@@ -35,6 +35,12 @@ https://render.githubusercontent.com/render/math?math=PV = mRT ">
 <p align="center">
   <b>Equation 2</b>
 </p>
+
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas} [kg]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas} R=\frac{\overbar{R}}{M}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
 
 where 
 P = Absolute pressure [kPa]
