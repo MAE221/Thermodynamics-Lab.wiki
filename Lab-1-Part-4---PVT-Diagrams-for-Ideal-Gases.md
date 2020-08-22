@@ -20,11 +20,11 @@ https://render.githubusercontent.com/render/math?math=PV = n\overline{R}T ">
 </p>
 
 where <br/>
-<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure}\hspace{3mm}[kPa]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume}\hspace{3mm}[m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=\overline{R}=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature}\hspace{3mm}[K]"><br/>
 
 It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass: 
 
@@ -36,18 +36,12 @@ https://render.githubusercontent.com/render/math?math=PV = mRT ">
   <b>Equation 2</b>
 </p>
 
-<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas} [kg]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}\hspace{5mm}R=\frac{\overline{R}}{M}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
-
-where 
-P = Absolute pressure [kPa]
-V = Volume [m3]
-m = the mass of gas [kg]
-R = the gas constant of the gas R=R/M; Rair = 0.287 kJ/kgK
-T = Absolute temperature (K)
+where <br/>
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure}\hspace{3mm}[kPa]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume}\hspace{3mm}[m^3]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas}\hspace{3mm}[kg]"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}=\frac{\overline{R}}{M}\hspace{8mm}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature}\hspace{3mm}[K]"><br/>
 
 From the Ideal Gas Law, one can derive special cases for different processes. 
 
