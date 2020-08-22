@@ -12,7 +12,7 @@ In this experiment, you will use a syringe to take simultaneous measurements of 
 The Ideal Gas Law describes the equation of state for ideal gases; it relates the state variables of pressure, temperature and volume to one another. The Ideal gas equation can be written in terms of moles as 
 
 <p align="center">
-  <img width="30%" height="30%" src="
+  <img width="25%" height="25%" src="
 https://render.githubusercontent.com/render/math?math=PV = nRT ">
 </p>
 <p align="center">
@@ -28,7 +28,14 @@ T = Absolute temperature [K]
 
 It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass
 
-					PV=mRT				Eq 2
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=PV = mRT ">
+</p>
+<p align="center">
+  <b>Equation 2</b>
+</p>
+
 where 
 P = Absolute pressure [kPa]
 V = Volume [m3]
