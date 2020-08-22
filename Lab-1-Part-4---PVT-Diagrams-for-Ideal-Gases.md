@@ -19,7 +19,7 @@ https://render.githubusercontent.com/render/math?math=PV = nRT ">
   <b>Equation 1</b>
 </p>
 
-where 
+where <img src="https://render.githubusercontent.com/render/math?math=P=\text{Absolute pressure} [kPa]">
 P = Absolute pressure [kPa]
 V = Volume [m3]
 n = the number of moles
