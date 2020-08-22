@@ -19,7 +19,13 @@ https://render.githubusercontent.com/render/math?math=PV = nRT ">
   <b>Equation 1</b>
 </p>
 
-where <img src="https://render.githubusercontent.com/render/math?math=P=\text{Absolute pressure} [kPa]">
+where 
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]">
+<img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]">
+<img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}">
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}">
+<img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]">
+
 P = Absolute pressure [kPa]
 V = Volume [m3]
 n = the number of moles
