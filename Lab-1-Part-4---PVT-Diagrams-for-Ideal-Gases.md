@@ -99,10 +99,26 @@ https://render.githubusercontent.com/render/math?math=\frac{P_1 V_1}{T_1}=\frac{
 
 It is a good approximation for most gases under moderate pressure and temperature conditions. 
 
-5.1 Setting up the Electronics for the PVT Apparatus 
-Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). The pipe fitting connects to a pressure sensor. You will be using a +/- 15 psi sensor shown in Figure 1.
+5## Setting up the Electronics for the PVT Apparatus
 
+Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). The pipe fitting connects to a pressure sensor. You will be using a +/- 15 psi sensor shown in Figure 1.
 
 <p align="center">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
 </p>
+
+
+## Measuring Pressure
+
+Construct a circuit using the pressure sensor. Remember the 5 volts from your Photon connects to pin 2 of the sensor. Pin 4 of the sensor connects to the GND Pin on the Photon and  Pin 3 of the sensor is the output. The output pin of the sensor connects to AI0 of the Photon. 
+
+Move the plunger of the syringe to the 150mL position. 
+
+Using the 1/16 id tube connect the top port (port 1) of the sensor to the cap on the syringe. 
+
+## Measuring Temperature
+
+Construct the circuit in Figure 2. This circuit has 3 parts. Part 1 is changing the single voltage supply from the Photon to a duel supply using the ICL7660. Part 2 is wiring the amplifier using the AD623. Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
+
+# Singe octothorpe
+
