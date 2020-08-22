@@ -39,7 +39,7 @@ https://render.githubusercontent.com/render/math?math=PV = mRT ">
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure} [kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume} [m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas} [kg]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas} R=\frac{\overline{R}}{M}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}\hspace[5mm]R=\frac{\overline{R}}{M}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature} [K]"><br/>
 
 where 
