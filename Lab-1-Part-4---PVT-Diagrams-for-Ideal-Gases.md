@@ -102,9 +102,8 @@ It is a good approximation for most gases under moderate pressure and temperatur
 Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). The pipe fitting connects to a pressure sensor. You will be using a +/- 15 psi sensor shown in Figure 1.
 
 <p align="center">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/pressure_sensor.png" alt="pressure_sensor">
 </p>
-
 
 # Measuring Pressure
 
