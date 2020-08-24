@@ -3,12 +3,17 @@
 ## Objectives
 
 * Explore the uses of a pressure sensor
-* Explore the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with you lungs
+* Understand a U Tube Manometer
+* Explore the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with your lungs
 * Record max MIP and MEP using your Photon
 
 ## Introduction
 
-The last sensor we are going to explore is a pressure transducer. The P-V-T diagram of phase change forms the basis for thermodynamics. How materials exist as solids, liquids, and vapors and co-exist are a locus of all equilibrium states of materials. This exercise will familiarize you with pressure measurements. The three parts of this kit will culminate in to a P-V-T diagram of an ideal gas.
+The last sensor we are going to explore is a pressure transducer. The P-V-T diagram of phase change forms the basis for thermodynamics. How materials exist as solids, liquids, and vapors and co-exist are a locus of all equilibrium states of materials. This exercise will familiarize you with pressure measurements. The three parts of this kit will culminate in a P-V-T diagram of an ideal gas.
+
+## A Verticle U-Tube Manometer
+
+The Vertical U-Tube Manometer is an inexpensive and common differential pressure measurement device. A clear tube is bent into a U shape and 1/2 filled with a liquid of known density. One end of the tube is connected to an area of unknown pressure and the other end left open to the atmosphere or connected an area where the pressure is known. 
 
 ## Setting up a Pressure Sensor
 
