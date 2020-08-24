@@ -15,6 +15,24 @@ The last sensor we are going to explore is a pressure transducer. The P-V-T diag
 
 The Vertical U-Tube Manometer is an inexpensive and common differential pressure measurement device. A clear tube is bent into a U shape and 1/2 filled with a liquid of known density. One end of the tube is connected to an area of unknown pressure and the other end left open to the atmosphere or connected an area where the pressure is known. 
 
+<p align="center">
+    <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/manometer.PNG"> 
+</p>
+<p align="center">
+   <b>Figure 2 A verticle U-tube manometer</b> 
+</p>
+
+The pressure difference measured can be calculated as:
+<p align="center">
+  <img width="15%" height="15%" src="
+https://render.githubusercontent.com/render/math?math=P_d = \rho gh">
+</p>
+<p align="center">
+  <b>Equation 1</b>
+  <br>
+  <i>P<sub>d</sub></i> = Pressure(Pa); <i>&rho;</i> = Density of the liquid in the U-Tube (water 997 kg/m<sup>3</sup></i>) ; <br> <i>g</i> = Acceleration of gravity (9.81 m/s<sup>2</sup></i>); <i>h</i> = Height of the liquid (m)
+</p>
+
 ## Setting up a Pressure Sensor
 
 For the purposes of this lab, we are using a Honeywell SSCSNBN005PDAC5 pressure sensor. The name tells us a lot about the type of pressure sensor we are using. SSC means that the pressure sensor is standard accuracy, compensated/amplified. The S tells us that it is a single inline pin sensor. The NB tells us that it is a specific type of sensor with two ports. The N tells us that it only operates using dry gases (meaning you should probably not get any water into the sensor). The 005PD tells us that the differential pressure range for the sensor is ±5 psi (±34473.8 Pa). The AC tells us that it outputs an analog signal using a specific transfer function. The 5 tells us that it works with 5V. For the purposes of this experiment, it's also good to know that the accuracy of this sensor is ±2%.
