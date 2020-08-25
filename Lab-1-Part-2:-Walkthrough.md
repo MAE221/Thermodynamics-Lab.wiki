@@ -35,6 +35,7 @@
 <p align="center">
    <b>Figure 1: Twisted red and blue wire of the thermocouple wire.</b>   
 </p> 
+
 4. Make a note of which side you want to use for your active junction and which side you want to use for your cold junction. Maybe wrap a piece of tape around the brown shielding at one end of the wire to designate one of the junctions.
 
 5. Remove about 2-3 inches of the brown shielding near the middle of your thermocouple wire. One way this can be done is to use your knife and cut around the perimeter of the brown shielding at either end of the portion of wire that you want to remove the brown shielding from. Next, take your knife and cut down the middle of the brown shielding in between the two cuts you just made previously. Now, the brown shielding can be removed.
