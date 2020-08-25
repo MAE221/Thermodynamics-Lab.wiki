@@ -42,14 +42,12 @@
 
 6. Cut the blue wire in half and strip the blue shielding from both ends of the wire that was just cut. Your modified thermocouple wire is now ready to be used in this lab's circuit.
 
-<!--
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/middlecutTwire.jpg">                                   
 </p>
 <p align="center">
    <b>Figure 1: Middle portion of thermocouple wire that has been stripped of brown shielding and blue wire has been cut and exposed.</b>   
 </p> 
--->
 
 
 
