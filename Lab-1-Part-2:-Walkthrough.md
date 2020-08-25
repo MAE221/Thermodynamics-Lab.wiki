@@ -20,6 +20,15 @@
 3. Select a container that can be used for boiling water, such as a cooking pot, and fill it with water
 4. Start the process of boiling the water, such as using a stove. You will not need the boiled water yet
 ## Thermocouple Type T Wire Setup
+1. Take a sharp knife and cut down the middle of about 1 inch of brown wire shielding on the thermocouple wire. Do this for both ends.There might be a small groove that runs down the center of the thermocouple wire and this can help you guide the knife when you make your cut.
+<p align="center">
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/strippedTwire.jpg">                                   
+</p>
+<p align="center">
+   <b>Figure 1: Exposed thermocouple wires</b>   
+</p>
+2. Use your wire stripper and strip the exposed red and blue wires at both ends.
+3.  
 ## Photon Circuit Setup
 1. Insert the Photon on your breadboard. Make sure your Photon is not being powered: you should never change/build your circuit when it is powered.
 2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
