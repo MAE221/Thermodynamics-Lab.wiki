@@ -70,14 +70,12 @@
    <b>Figure 3: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
 </p>
 4. For the output pin of the AD623, pin 6, you can simply use a stripped wire. This will make it easier to connect to your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 4.
-
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/photoncirc_prethermo.jpg">                                   
 </p>
 <p align="center">
    <b>Figure 4: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
-
 5. Connect the blue wires from the active junction and cold junction to the appropriate pins on the AD623. The blue wires are from the section of wire that was cut from the middle of your thermocouple wire. The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
 6. Connect the free wires that were connected to ground and the output pin of the AD623 to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete.
 # Taking Temperature Measurements
