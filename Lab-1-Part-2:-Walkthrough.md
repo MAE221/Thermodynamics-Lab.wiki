@@ -82,6 +82,7 @@
 <p align="center">
    <b>Figure 4: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
+
 5. Connect the blue wires from the active junction and cold junction to the appropriate pins on the AD623. The blue wires are from the section of wire that was cut from the middle of your thermocouple wire. The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
 6. Connect the free wires that were connected to ground and the output pin of the AD623 to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete.
 
