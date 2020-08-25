@@ -114,7 +114,7 @@ Construct a circuit using the pressure sensor. Remember the 5 volts from your Ph
 
 Move the plunger of the syringe to the 150mL position. 
 
-Using the 1/16 id tube connect the top port (port 1) of the sensor to the cap on the syringe. 
+Use the 1/16" inner-diameter tube to connect the top port (port 1) of the pressure sensor to the cap on the syringe. 
 
 # Measuring Temperature
 
