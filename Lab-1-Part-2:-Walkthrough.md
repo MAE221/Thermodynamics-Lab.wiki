@@ -49,7 +49,6 @@
 
 
 
-## ojjjjj
 ## Photon Circuit Setup
 1. Insert the Photon on your breadboard. Make sure your Photon is not being powered: you should never change/build your circuit when it is powered.
 2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
