@@ -37,7 +37,7 @@
 </p> 
 4. Make a note of which side you want to use for your active junction and which side you want to use for your cold junction. Maybe wrap a piece of tape around the brown shielding at one end of the wire to designate one of the junctions.
 5. Remove about 2-3 inches of the brown shielding near the middle of your thermocouple wire. One way this can be done is to use your knife and cut around the perimeter of the brown shielding at either end of the portion of wire that you want to remove the brown shielding from. Next, take your knife and cut down the middle of the brown shielding in between the two cuts you just made previously. Now, the brown shielding can be removed.
-6. Cut the blue wire in half and strip the blue shielding from both ends of the wire that was just cut.
+6. Cut the blue wire in half and strip the blue shielding from both ends of the wire that was just cut. Your modified thermocouple wire is now ready to be used in this lab's circuit.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/middlecutTwire.jpg">                                   
 </p>
