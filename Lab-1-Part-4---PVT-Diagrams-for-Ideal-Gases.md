@@ -110,7 +110,7 @@ Your kit contains a 150 mL syringe and a cap. The combined volume is approximate
 
 # Measuring Pressure
 
-Construct a circuit using the pressure sensor. Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. Pin 3 is the output of the pressure sensor and connects to AI0 on the Photon (analogue input 0).  
+Construct a circuit using the pressure sensor. Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. Pin 3 is the output of the pressure sensor and connects to AI0 on the Photon.  
 
 Move the plunger of the syringe to the 150mL position. 
 
