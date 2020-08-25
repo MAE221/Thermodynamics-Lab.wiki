@@ -88,7 +88,15 @@
 
 # Taking Temperature Measurements
 1. At this point you will want to have your ice bath and boiled water ready. Place the cold junction inside the ice bath and have the active junction free.
-2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage.
+<p align="center">
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/coldsubmerged.jpg
+">                                   
+</p>
+<p align="center">
+   <b>Figure 4: Submerged cold junction of thermocouple wire.</b>   
+</p>
+
+2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage. If the voltages are slightly off, double check the twisted leads of the active and cold junctions. Try to get as many twists in as possible to ensure that the leads of the red and blue wires are touching
 3. Try submerging your active junction in the ice bath with the cold junction. The multimeter should be reading 0V. Record the voltage.
 4. Once you have your boiling water ready, submerge the active junction in the boiling water. The voltmeter should be reading around 0.6V, but may be less if your water wasn't completely boiling. Record the voltage.
 5. Take each of these voltages and divide by 140, the gain of the circuit. Now compare these compensated values with the values shown in the Thermocouple T value to get a rough idea of the temperatures that you measured.
