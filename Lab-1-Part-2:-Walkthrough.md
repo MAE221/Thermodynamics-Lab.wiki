@@ -16,13 +16,9 @@
 # Procedure
 ## Preliminary Setup
 1. Select a container (such as a drinking glass) and fill it with ice
-Picture
 2. Fill the ice container with water. This will serve as the ice bath for the experiment. You can leave the ice bath container in your fridge to keep it cold
-Picture
 3. Select a container that can be used for boiling water, such as a cooking pot, and fill it with water
-Picture
 4. Start the process of boiling the water, such as using a stove. You will not need the boiled water yet
-Picture
 ## Thermocouple Type T Wire Setup
 ## Photon Circuit Setup
 1. Insert the Photon on your breadboard. Make sure your Photon is not being powered: you should never change/build your circuit when it is powered.
