@@ -95,7 +95,7 @@ https://render.githubusercontent.com/render/math?math=\frac{P_1 V_1}{T_1}=\frac{
   <b>Equation 7</b>
 </p>
 
-It is a good approximation for most gases under moderate pressure and temperature conditions. 
+This is a good approximation for most gases under moderate pressure and temperature conditions. 
 
 # Setting up the Electronics for the PVT Apparatus
 
