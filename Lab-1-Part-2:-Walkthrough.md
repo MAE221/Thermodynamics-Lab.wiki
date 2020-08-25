@@ -59,7 +59,7 @@
 1. At this point you will want to have your ice bath and boiled water ready. Place the cold junction inside the ice bath and have the active junction free.
 2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage.
 3. Try submerging your active junction in the ice bath with the cold junction. The multimeter should be reading 0V. Record the voltage.
-4. Once you have your boiling water ready, submerge the active junction in the boiling water. The voltmeter should be reading around 0.6V, but may be less if your water wasn't completed boiling. Record the voltage.
+4. Once you have your boiling water ready, submerge the active junction in the boiling water. The voltmeter should be reading around 0.6V, but may be less if your water wasn't completely boiling. Record the voltage.
 5. Take each of these voltages and divide by 140, the gain of the circuit. Now compare these compensated values with the values shown in the Thermocouple T value to get a rough idea of the temperatures that you measured.
 6. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed.
 7.  
