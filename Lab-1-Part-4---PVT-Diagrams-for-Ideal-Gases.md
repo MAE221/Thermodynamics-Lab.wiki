@@ -38,7 +38,7 @@ where <br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure}\hspace{3mm}[kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume}\hspace{3mm}[m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas}\hspace{3mm}[kg]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}=\frac{\overline{R}}{M}\hspace{8mm}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{lJ}{kgK}"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}=\frac{\overline{R}}{M}\hspace{8mm}"><img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{kJ}{kgK}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute temperature}\hspace{3mm}[K]"><br/>
 
 From the Ideal Gas Law, one can derive special cases for different processes. 
