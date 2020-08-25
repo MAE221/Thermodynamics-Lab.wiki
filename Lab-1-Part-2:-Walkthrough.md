@@ -28,12 +28,12 @@
    <b>Figure 1: Exposed thermocouple wires after using a knife to cut away the brown shielding</b>   
 </p>
 2. Use your wire stripper and strip the exposed red and blue wires at both ends.
-3. Twisted the exposed leads of the red and blue wires together. It should like the twisted wires shown in Figure . Do this for both ends.
+3. Twisted the exposed leads of the red and blue wires together. It should like the twisted wires shown in Figure 2. Do this for both ends.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/twistedTwire.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 1: Twisted red and blue wire of the thermocouple wire.</b>   
+   <b>Figure 2: Twisted red and blue wire of the thermocouple wire.</b>   
 </p> 
 
 4. Make a note of which side you want to use for your active junction and which side you want to use for your cold junction. Maybe wrap a piece of tape around the brown shielding at one end of the wire to designate one of the junctions.
@@ -46,7 +46,7 @@
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/middlecutTwire.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 1: Middle portion of thermocouple wire that has been stripped of brown shielding and blue wire has been cut and exposed.</b>   
+   <b>Figure 3: Middle portion of thermocouple wire that has been stripped of brown shielding and blue wire has been cut and exposed.</b>   
 </p> 
 
 
@@ -54,33 +54,33 @@
 ## Photon Circuit Setup
 1. Insert the Photon on your breadboard. Make sure your Photon is not being powered: you should never change/build your circuit when it is powered.
 2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
-3. Use the following circuit drawing (Figure 1) and pin-out diagram (Figure 2) to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623. Be aware that pin 1 corresponds to the corner of the chip that has the small circular indent (Figure 3). Take note that pins 3,4,5 are all connected to ground. Remember, you can always double check your resistor's value using the resistance measurement settings on your multimeter. You want to ensure that you have the correct value as that will effect the gain of your circuit. Record that value. Do not worry about making any connections to your thermocouple wire. Those will be handled in a future step.
+3. Use the following circuit drawing (Figure 4) and pin-out diagram (Figure 5) to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623. Be aware that pin 1 corresponds to the corner of the chip that has the small circular indent (Figure 6). Take note that pins 3,4,5 are all connected to ground. Remember, you can always double check your resistor's value using the resistance measurement settings on your multimeter. You want to ensure that you have the correct value as that will effect the gain of your circuit. Record that value. Do not worry about making any connections to your thermocouple wire. Those will be handled in a future step.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/circuit.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 1: Thermocouple circuit using an amplifier to resolve small changes in voltage</b>   
+   <b>Figure 4: Thermocouple circuit using an amplifier to resolve small changes in voltage</b>   
 </p>
 
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/pin%20config.png">                                   
 </p>
 <p align="center">
-   <b>Figure 2: Pin-out of AD623 amplifier</b>   
+   <b>Figure 5: Pin-out of AD623 amplifier</b>   
 </p>
 
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/AD623closeup.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 3: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
+   <b>Figure 6: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
 </p>
-4. For the output pin of the AD623, pin 6, you can simply use a stripped wire. This will make it easier to connect to your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 4.
+4. For the output pin of the AD623, pin 6, you can simply use a stripped wire. This will make it easier to connect to your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 7.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/photoncirc_prethermo.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
+   <b>Figure 7: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
 
 5. Select both blue wires that were cut from the middle of the thermocouple wire. The exposed blue wire that is closest to the active junction will be plugged into the active junction pin of the AD623 (pin 3) and the exposed blue wire that is closest to the cold junction will be plugged into the cold junction pin of the AD623 (pin 2). The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
@@ -93,7 +93,7 @@
 ">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Submerged cold junction of thermocouple wire.</b>   
+   <b>Figure 8: Submerged cold junction of thermocouple wire.</b>   
 </p>
 
 2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage. If the voltages are slightly off, double check the twisted leads of the active and cold junctions. Try to get as many twists in as possible to ensure that the leads of the red and blue wires are touching
@@ -103,7 +103,7 @@
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/activeHot.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Submerged active junction of thermocouple wire in near boiling water.</b>   
+   <b>Figure 9: Submerged active junction of thermocouple wire in near boiling water.</b>   
 </p>
 
 5. Take each of these voltages and divide by 140, the gain of the circuit. Now compare these compensated values with the values shown in the 
