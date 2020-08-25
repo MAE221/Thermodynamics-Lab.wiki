@@ -83,9 +83,9 @@ https://render.githubusercontent.com/render/math?math=\frac{V_1}{n_1}=\frac{V_2}
   <b>Equation 6</b>
 </p>
 
-where n is equal to the number of molecules of gas (or the number of moles)
+where n is equal to the number of molecules of gas (or the number of moles).  
 
-Combining Eq 3 – 6
+Combining Equations 3 – 6:
 
 <p align="center">
   <img width="25%" height="25%" src="
