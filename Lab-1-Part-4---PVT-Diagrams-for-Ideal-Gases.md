@@ -110,7 +110,7 @@ Your kit contains a 150 mL syringe and a cap. The combined volume is approximate
 
 # Measuring Pressure
 
-Construct a circuit using the pressure sensor. Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. Pin 3 is the output of the pressure sensor and connects to AI0 on the Photon.  
+Construct a circuit using the pressure sensor. Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. Pin 3 is the output of the pressure sensor and connects to analog input AI0 on the Photon.  
 
 Move the plunger of the syringe to the 150mL position. 
 
@@ -141,17 +141,17 @@ The +/- 5 volt output are pins 8 and 5 respectively.
 
 Connect the + and - output of the ICL7660 pins 8 and 5 to the + and – input pins 7 and 4 on the AD623. This is the power for the amplifier. 
 
-Rg is the gain resistor 4.7k Ω connect it from pin 1 to 8.
+Rg is the gain resistor 4.7kΩ (yellow-pink-red). Connect it from pin 1 to 8.
 
 Ground (GND) pin 5. 
 
-Pin 6 is the amplified output that connects to the analog input (AI1) of the Photon. 
+Pin 6 is the amplified output that connects to the analog input AI1 of the Photon. 
 
 Pins 2 and 3 are the signals to be compared and the difference amplified. 
 
 ### Part 3
 
-Construct 2 voltage dividers. The first divider will be the thermistor as R1 and a 10k Ω resistor as R2. The junction of these two components connects to pin 2 of the AD623. The second divider acts as a reference. Connect the junction of these two resistors to pin 3 of the AD623. 
+Construct 2 voltage dividers. The first divider will be the thermistor as R1 and a 10kΩ resistor as R2 (brown-black-orange). The junction of these two components connects to pin 2 of the AD623. The second divider acts as a reference. Connect the junction of these two resistors to pin 3 of the AD623. 
 
 Remember to connect the +5 and GND of both dividers as shown in Figure 2. 
 
