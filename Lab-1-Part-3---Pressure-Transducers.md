@@ -71,7 +71,13 @@ Since the Photon can only measure a max of 3.3V, you will have to construct a vo
 ## Notes on constructing the circuit
 
 * Use multimeter to measure the pressure:
-1. Connect the tube to the inlet of the pressure sensor. \figure
+1. Connect the tube to the inlet of the pressure sensor.
+<p align="center">
+    <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/pressure%20sensor.png"> 
+</p>
+<p align="center">
+   <b>Figure 2 Pressure sensor</b> 
+</p>
 2. Insert all four pins into the breadboard. \figure
 3. Set the multimeter to 20V. \figure
 4. Note that the output voltage is an analog signal. So connect pin 2 with the Vin from photon (5V); connect pin 4 with the GND from photon; pin 3 outputs the voltage signal based on the pressure input into the sensor which you are going to measure. So connect pin 3 with the red probe of the multimeter (mAVΩ). You also need to connect the black probe of the multimeter (COM) to the GND from photon as well. Don't connect pin 1 to anything. Now the multimeter should display the voltage output by the pressure sensor.  \figure
