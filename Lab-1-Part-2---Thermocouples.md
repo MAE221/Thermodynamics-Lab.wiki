@@ -106,8 +106,9 @@ I hope that you realize by now why it’s important to amplify some sensor signa
 5. Present all of the above data in a table format
 ## Photon Measurements
 1. Include the code that was written in MATLAB to acquire voltage data from the Photon
-2. Photon and dial thermometer measurements from at least <b>ASDASFAS</b> temperatures
+2. Average Photon voltage reading and dial thermometer measurements from at least <b>ASDASFAS</b> temperatures
 3. Convert all voltage measurements into temperatures using the polynomial calibration curve and the table. Compare the difference in converted temperatures between the two methods and explain why there might be a difference. Explain why there might be a difference between the table and the calibration curve. 
+4. Present all of the above data (mean voltage readings, dial thermometer measurements, converted mean voltages to temperatures using the table and calibration curve) in a table format. It may also be beneficial to include additional table elements that record the differences between the Photon and dial measurements and the differences between the table and calibration curve conversion methods. These additional table elements may assist with making arguments regarding accuracy of the Photon versus dial thermometer and with identifying differences between the calibration curve and the table conversion methods.
 ## Other Questions
 1. Do you think the Photon or the dial thermometer is more accurate at measuring temperatures?
 2. Explain whether or not the Photon and/or multimeter has the ability to measure a 0.8mV signal, which would be the approximate signal if an amplifier was not used in this experiment.
