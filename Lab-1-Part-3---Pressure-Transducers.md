@@ -68,6 +68,10 @@ https://render.githubusercontent.com/render/math?math=P_{app} = P_{min} %2B \fra
 
 Since the Photon can only measure a max of 3.3V, you will have to construct a voltage divider to take the 5V output from the pressure sensor down to 3V. Refer to Lab 1 Part 1 manual's section regarding voltage dividers. It’s a good idea not to use resistors smaller than 1kΩ. The output for the pressure sensor connects to R1. The junction of R1 and R2 connects to analog input port of your Photon. Don’t forget to connect the other side of R2 to Ground. Create a program using [pressureSensor.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/presssureSensor.m) that takes in the voltage and converts it to the correct voltage using the voltage divider equation. We have provided you a function to help you convert this voltage into pressure. How does the data you took by hand compare with the Photon data? Does the calibration curve look weird or different than what you expected? Why? (Hint: look at y-intercept)
 
-## Walkthrough
+## Notes on constructing the circuit
+
+* Setting up pressure sensor:
+> 1. Connect the tube to the inlet of the pressure sensor
+
 
 
