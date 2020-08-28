@@ -103,7 +103,12 @@ I hope that you realize by now why it’s important to amplify some sensor signa
 2. Voltage read from multimeter when testing active junction in ice bath
 3. Voltage read from multimeter when testing active junction in boiling water
 4. Using the table provided in the lab guide and your circuit's gain, convert the above measured voltages to temperatures
+5. Present all of the above data in a table format
 ## Photon Measurements
 1. Include the code that was written in MATLAB to acquire voltage data from the Photon
-2. Photon and dial thermometer measurements from at least <b>ASDASFAS</b? temperatures
+2. Photon and dial thermometer measurements from at least <b>ASDASFAS</b> temperatures
+3. Convert all voltage measurements into temperatures using the polynomial calibration curve and the table. Compare the difference in converted temperatures between the two methods and explain why there might be a difference. Explain why there might be a difference between the table and the calibration curve. 
+## Other Questions
+1. Do you think the Photon or the dial thermometer is more accurate at measuring temperatures?
+2. Explain whether or not the Photon and/or multimeter has the ability to measure a 0.8mV signal, which would be the approximate signal if an amplifier was not used in this experiment.
  
