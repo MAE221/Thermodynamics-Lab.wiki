@@ -70,8 +70,19 @@ Since the Photon can only measure a max of 3.3V, you will have to construct a vo
 
 ## Notes on constructing the circuit
 
-* Setting up pressure sensor:
-> 1. Connect the tube to the inlet of the pressure sensor
+* Use multimeter to measure the pressure:
+1. Connect the tube to the inlet of the pressure sensor. \figure
+2. Insert all four pins into the breadboard. \figure
+3. Set the multimeter to 20V. \figure
+4. Connect pin 2 with the Vin from photon (5V); connect pin 4 with the GND from photon; pin 3 outputs the voltage signal based on the pressure input into the sensor which you are going to measure. So connect pin 3 with the red probe of the multimeter (mAVΩ). You also need to connect the black probe of the multimeter (COM) to the GND from photon as well. Don't connect pin 1 to anything. Now the multimeter should display the voltage output by the pressure sensor.  \figure
+
+* Use photon to measure the pressure:
+1. You still need to connect pin 2 with the Vin and pin 4 with GND. Now you also need to use photon to measure the voltage output from pin 3. Photon can only measures voltage within 3.3V, so you need to build a voltage divider. You can use two 1KΩ resistors to divide the voltage by half. 
+\figure
+2. Now connect pin 3 with to one of the resistors, say R1. Connect R1 and R2. Then connect R2 with the GND. You need to measure the voltage on R2. So, you need to connect the junction of R1 and R2 with a 
+
+
+
 
 
 
