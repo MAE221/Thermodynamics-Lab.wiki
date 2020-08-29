@@ -73,7 +73,7 @@ Since the Photon can only measure a max of 3.3V, you will have to construct a vo
 * Use multimeter to measure the pressure:
 1. Connect the tube to the inlet of the pressure sensor.
 <p align="center">
-    <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/pressure%20sensor.png"> 
+    <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/pressure%20sensor.png"> 
 </p>
 <p align="center">
    <b>Figure 2 Pressure sensor</b> 
