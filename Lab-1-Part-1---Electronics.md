@@ -114,7 +114,7 @@ https://render.githubusercontent.com/render/math?math=\frac{1}{R_{total}} = \fra
 </p>
 
 ### Assembling a Circuit
-Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)) and take this quiz. This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
+Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
 
 The purpose of this exercise is to familiarize you with the handling of electronic components and the construction of circuits on the breadboard. Build the circuit shown below on your breadboard, installing a 1kΩ resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
 
