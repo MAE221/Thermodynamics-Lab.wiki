@@ -229,7 +229,8 @@ Replace the light bulbs with three resistors of your choice (greater than 500Ω)
    <b>Figure 8</b> 
 </p>
 
-**Exercise 3 - Complete questions from this section in the worksheet **
+
+**Exercise 3 - Complete questions from this section in the worksheet.**
 
 ### Voltage Division
 Figure 9 contains a voltage divider circuit. The transfer function for this circuit is
