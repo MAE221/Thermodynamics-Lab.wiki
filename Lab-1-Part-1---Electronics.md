@@ -12,7 +12,7 @@ This laboratory begins by setting up the photon and exploring the basics of the 
 Upon completion of this lab, you will be required to write a technical reference sheet. More information on this is given at the end of this chapter. The technical report will be due at the beginning of your next lab period. 
 
 ## Step 1 - Setting up the photon
-The first step of this lab is to set up your Particle Photon. The lab TA will guide you through the tutorial [here](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon).
+The first step of this lab is to set up your Particle Photon. The lab TA will guide you through the tutorial [to set up your photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon) and also to [connect your photon to MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB)
 
 ## Laboratory Tools and Instruments
 
