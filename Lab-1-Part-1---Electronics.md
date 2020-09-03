@@ -1,14 +1,10 @@
-# Welcome:
 Welcome to the first week of the MAE221 lab course. This week will be focused on getting your Photon up and running and using it to read basic circuit data. You should complete 'This Worksheet' as you work through the lab. This worksheet should be submitted to your lab TA at the start of your next lab.
 
 # Objectives: 
-* Become familiar with various electronics equipment.
-* Understand series and parallel circuits
-* Explore the uses of a resistor 
-* Understand the equation _V=IR_
-* Convert voltage to current using _V=IR_
-* Understand current limiting
-* Use and understand a voltage divider
+* Get your Photon working and able to accept MATLAB commands
+* Become familiar with various electronics equipment and some basic principles of electronics.
+* Record voltage and current outputs of a circuit using you photon.
+* Complete 'This Worksheet' and submit it to your lab TA.
 
 # Introduction 
 
