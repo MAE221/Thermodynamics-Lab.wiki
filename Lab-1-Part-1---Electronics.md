@@ -134,17 +134,14 @@ The sketch on this page shows connections literally, which we hope is helpful in
 
 **NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
 
-# Measuring Parameters with a Multimeter
 
-This part of the lab will take you step by step in measuring currents, voltages, and resistances of various circuits with the use of your multimeter and several resistors.
-
-## The Functions of a Resistor
+### The Functions of a Resistor
 Resistors slow the flow of electrons, and as a result, they have three basic functions: 
 1. Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage into current. 
 2. When current flows through a resistor, there is a measurable voltage drop between the positive and negative sides. This voltage drop can be used to determine the current as per the relationship between current and voltage determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
 3. Because resistors slow the flow of electrons, in more complicated circuits, resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
 
-## The Resistor as a Voltage to Current Converter 
+### The Resistor as a Voltage to Current Converter 
 If a known voltage is applied across a given resistance, a unique current will be generated. Start by calculating the expected current across the 1kΩ resistor of Figure 1 using Ohm’s law, the following equation.
 
 <p align="center">
