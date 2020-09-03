@@ -119,8 +119,7 @@ Resistors slow the flow of electrons, and as a result, they have three basic fun
 3. Because resistors slow the flow of electrons, in more complicated circuits, resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
 
 ### The Resistor as a Voltage to Current Converter 
-If a known voltage is applied across a given resistance, a unique current will be generated. Start by calculating the expected current across the 1kΩ resistor of Figure 1 using Ohm’s law:
-
+If a known voltage is applied across a given resistance, a unique current will be generated. This relationship is given by Ohm's Law: 
 <p align="center">
   <img width="15%" height="15%" src="
 https://render.githubusercontent.com/render/math?math=V = IR">
