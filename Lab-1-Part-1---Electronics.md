@@ -129,10 +129,9 @@ https://render.githubusercontent.com/render/math?math=V = IR">
   <b>Equation 2</b>
 </p>
 
-### Assembling a Circuit
 Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
 
-The purpose of this exercise is to familiarize you with the handling of electronic components and the construction of circuits on the breadboard. Build the circuit shown below on your breadboard, installing a 1kΩ resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
+Build the circuit shown below on your breadboard, installing a 1kΩ resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
 
 <p align="center">
   <img width="25%" height="25%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%201%20setup.jpg">
@@ -149,7 +148,6 @@ The sketch on this page shows connections literally, which we hope is helpful in
 </p>
 
 **NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
-
 
 Read the current on the multimeter and verify that this is approximately the same as your calculation (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA. 
 
