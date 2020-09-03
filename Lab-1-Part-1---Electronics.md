@@ -78,8 +78,7 @@ The Particle Photon that we have included in your kit is a powerful tool similar
 https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Photon.jpg" alt="Resistor">
 </p>
 
-
-## Step 3 - Getting familiar with circuits
+## Step 3 - Getting familiar with circuits and resistors
 We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. Below shows how multiple resistors in series behave.
 
 <p align="center">
@@ -113,6 +112,23 @@ https://render.githubusercontent.com/render/math?math=\frac{1}{R_{total}} = \fra
   <b>Equation 1.2</b>
 </p>
 
+### The resistor
+Resistors slow the flow of electrons, and as a result, they have three basic functions: 
+1. Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage into current. 
+2. When current flows through a resistor, there is a measurable voltage drop between the positive and negative sides. This voltage drop can be used to determine the current as per the relationship between current and voltage determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
+3. Because resistors slow the flow of electrons, in more complicated circuits, resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
+
+### The Resistor as a Voltage to Current Converter 
+If a known voltage is applied across a given resistance, a unique current will be generated. Start by calculating the expected current across the 1kΩ resistor of Figure 1 using Ohm’s law, the following equation.
+
+<p align="center">
+  <img width="15%" height="15%" src="
+https://render.githubusercontent.com/render/math?math=V = IR">
+</p>
+<p align="center">
+  <b>Equation 2</b>
+</p>
+
 ### Assembling a Circuit
 Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
 
@@ -134,23 +150,6 @@ The sketch on this page shows connections literally, which we hope is helpful in
 
 **NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
 
-
-### The Functions of a Resistor
-Resistors slow the flow of electrons, and as a result, they have three basic functions: 
-1. Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage into current. 
-2. When current flows through a resistor, there is a measurable voltage drop between the positive and negative sides. This voltage drop can be used to determine the current as per the relationship between current and voltage determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
-3. Because resistors slow the flow of electrons, in more complicated circuits, resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
-
-### The Resistor as a Voltage to Current Converter 
-If a known voltage is applied across a given resistance, a unique current will be generated. Start by calculating the expected current across the 1kΩ resistor of Figure 1 using Ohm’s law, the following equation.
-
-<p align="center">
-  <img width="15%" height="15%" src="
-https://render.githubusercontent.com/render/math?math=V = IR">
-</p>
-<p align="center">
-  <b>Equation 2</b>
-</p>
 
 Read the current on the multimeter and verify that this is approximately the same as your calculation (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA. 
 
