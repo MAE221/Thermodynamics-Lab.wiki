@@ -3,7 +3,7 @@ Welcome to the first week of the MAE221 lab course. This week will be focused on
 # Objectives: 
 * Get your Photon working and able to accept MATLAB commands
 * Become familiar with various electronics equipment and some basic principles of electronics.
-* Record voltage and current outputs of a circuit using you photon.
+* Record voltage and current outputs of a circuit using your photon.
 * Complete 'This Worksheet' and submit it to your lab TA.
 
 # Introduction 
