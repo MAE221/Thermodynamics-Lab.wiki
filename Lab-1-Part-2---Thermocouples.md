@@ -98,12 +98,14 @@ I hope that you realize by now why it’s important to amplify some sensor signa
 
 ***
 # Lab Report Guidelines
+<!--
 ## Multimeter Measurements
 1. Voltage read from multimeter when testing active junction at room temperature
 2. Voltage read from multimeter when testing active junction in ice bath
 3. Voltage read from multimeter when testing active junction in boiling water
 4. Using the table provided in the lab guide and your circuit's gain, convert the above measured voltages to temperatures
 5. Present all of the above data in a table format
+-->
 ## Photon Measurements
 1. Include the code that was written in MATLAB to acquire voltage data from the Photon
 2. Average Photon voltage reading and dial thermometer measurements from at least <b>ASDASFAS</b> temperatures
