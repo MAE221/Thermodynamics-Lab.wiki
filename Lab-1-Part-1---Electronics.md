@@ -150,7 +150,7 @@ The sketch on this page shows connections literally, which we hope is helpful in
 
 **NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
 
-**Exercise 1 - Read the current on the multimeter and verify that this is approximately the same as calculated using Ohm's Law (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA.** 
+**Exercise 1 - See worksheet for details. Read the current on the multimeter and verify that this is approximately the same as calculated using Ohm's Law (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA.** 
 
 ## The Resistor as a Current to Voltage Converter
 
