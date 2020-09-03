@@ -128,7 +128,7 @@ https://render.githubusercontent.com/render/math?math=V = IR">
 <p align="center">
   <b>Equation 2</b>
 </p>
-where **V** is the voltage in volts, **I** is the current in Amps and **R** is the resistance in Ohms. 
+where __V__ is the voltage in volts, **I** is the current in Amps and **R** is the resistance in Ohms. 
 
 Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
 
