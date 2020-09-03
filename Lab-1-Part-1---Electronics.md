@@ -78,8 +78,8 @@ The Particle Photon that we have included in your kit is a powerful tool similar
 https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Photon.jpg" alt="Resistor">
 </p>
 
-## Basic Resistor Circuits
 
+## Step 3 - Getting familiar with basic Resistor Circuits
 We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. Below shows how multiple resistors in series behave.
 
 <p align="center">
