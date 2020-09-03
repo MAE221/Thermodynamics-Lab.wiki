@@ -1,4 +1,5 @@
-# Welcome: 
+# Welcome:
+Welcome to the first week of the MAE221 lab course. This week will be focused on getting your Photon up and running and using it to read basic circuit data. You should complete 'This Worksheet' as you work through the lab. This worksheet should be submitted to your lab TA at the start of your next lab.
 
 # Objectives: 
 * Become familiar with various electronics equipment.
