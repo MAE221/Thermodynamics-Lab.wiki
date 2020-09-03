@@ -1,3 +1,5 @@
+# Welcome: 
+
 # Objectives: 
 * Become familiar with various electronics equipment.
 * Understand series and parallel circuits
