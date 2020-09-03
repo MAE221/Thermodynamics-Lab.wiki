@@ -84,14 +84,25 @@ Since the Photon can only measure a max of 3.3V, you will have to construct a vo
 
 3. Set the multimeter to 20V.
 
-4. Note that the output voltage is an analog signal. So connect pin 2 with the Vin from photon (5V); connect pin 4 with the GND from photon; pin 3 outputs the voltage signal based on the pressure input into the sensor which you are going to measure. So connect pin 3 with the red probe of the multimeter (mAVΩ). You also need to connect the black probe of the multimeter (COM) to the GND from photon as well. Don't connect pin 1 to anything. Now the multimeter should display the voltage output by the pressure sensor.
+4. Note that the output voltage is an analog signal. So connect pin 2 with the Vin from photon (5V); connect pin 4 with the GND from photon; pin 3 outputs the voltage signal based on the pressure input into the sensor which you are going to measure. So connect pin 3 with the red probe of the multimeter (mAVΩ). You also need to connect the black probe of the multimeter (COM) to the GND from photon as well. Don't connect pin 1 to anything. Put a 10KΩ resistor between pin 3 and GND to protect the circuit. Now the multimeter should display the voltage output by the pressure sensor.
+<p align="center">
+    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/multimeter_pressure.jpg"> 
+</p>
+<p align="center">
+   <b>Figure 4 Use multimeter to measure the pressure</b> 
+</p>
 
 ### Using Photon To Measure the Pressure
 
-1. You still need to connect pin 2 with the VIN and pin 4 with GND. Now you also need to use photon to measure the voltage output from pin 3. The Photon can only measure voltage within 3.3V, so you need to build a voltage divider. You can use two 1KΩ resistors to divide the voltage by half. 
+1. You still need to connect pin 2 with the VIN and pin 4 with GND. Now you also need to use photon to measure the voltage output from pin 3. The Photon can only measure voltage within 3.3V, so you need to build a voltage divider. You can use two 10KΩ resistors to divide the voltage by half. 
 
-2. Now connect pin 3 with to one of the resistors, say R1. Connect R1 and R2. Then connect R2 with the GND. You need to measure the voltage on R2, so you need to connect the junction of R1 and R2 with an analog pin from photon. In this way, you can sample the voltage signal and use MATLAB to process the data.
-
+2. Now connect pin 3 with to one of the resistors, say R1. Connect R1 and R2. Then connect R2 with the GND. You need to measure the voltage on R2, so connect the junction of R1 and R2 with an analog pin from photon. In this way, you can sample the voltage signal and use MATLAB to process the data.
+<p align="center">
+    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/photon_pressure.jpg"> 
+</p>
+<p align="center">
+   <b>Figure 5 Use photon to measure the pressure</b> 
+</p>
 
 
 
