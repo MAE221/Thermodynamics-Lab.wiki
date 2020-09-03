@@ -8,7 +8,7 @@ Welcome to the first week of the MAE221 lab course. This week will be focused on
 
 # Introduction 
 
-This laboratory begins by quickly exploring the basics of the equipment that you will be using in the electronics lab. Then, basic concepts of series and parallel circuits are reviewed before proceeding to a detailed investigation of voltage dividers and data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits). 
+This laboratory begins by setting up the photon and exploring the basics of the equipment that you will be using in the electronics lab. Then, the concepts of series and parallel circuits are reviewed before proceeding to a detailed investigation of voltage dividers and data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits). 
 Upon completion of this lab, you will be required to write a technical reference sheet. More information on this is given at the end of this chapter. The technical report will be due at the beginning of your next lab period. 
 
 ## Laboratory Tools and Instruments
