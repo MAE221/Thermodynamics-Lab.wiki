@@ -183,11 +183,11 @@ An important function of resistors is the protection of circuit elements that ca
 
 Measure the current through the circuit. You should see about 7mA. Measure the voltage drop across D1 and R1 the same way you measured the voltage drop across the resistors in the previous exercise. Refer to Figure 2.4. You should measure about 1.7 volts and 3.3 volts respectively, a total of 5 volts. The current through the entire circuit can be calculated by subtracting the D1 voltage drop from the supply voltage (voltage at the 470Ω resistor) and using Ohms law.
 
-# Series and Parallel Circuits.
+### Series and Parallel Circuits.
 
 Series circuits have the same current through each component; parallel circuits have the same voltage drop across each parallel component. We'll motivate the purpose of the parallel circuit by first building another series circuit. 
 
-## Light Bulb Series Circuits
+### Light Bulb Series Circuits
 Build the light bulb circuit in figure 4. Note the current and the bulb brightness and then, one at a time, wire in two more bulbs, as shown in figure 5. You should have noticed that as each light bulb was added, the resistance of the circuit increases so the current must decrease, and therefore the bulbs become dimmer with each additional bulb. Also note that if one light bulb were to burn out, the circuit is broken and all of the bulbs will turn off.
 
 <p align="center">
@@ -203,7 +203,7 @@ Build the light bulb circuit in figure 4. Note the current and the bulb brightne
    <b>Figure 5</b> 
 </p>
 
-## Light Bulb Parallel Circuits
+### Light Bulb Parallel Circuits
 
 Now wire the bulbs in parallel, as shown in Figure 6, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits and designed the parallel circuit - an ingenious innovation for the time.
  
@@ -229,7 +229,7 @@ Replace the light bulbs with three resistors of your choice (greater than 500Ω)
    <b>Figure 8</b> 
 </p>
 
-## Voltage Division
+### Voltage Division
 Figure 9 contains a voltage divider circuit. The transfer function for this circuit is
 
 <p align="center">
@@ -251,11 +251,11 @@ A typical voltage divider is shown in Figure 8. Construct this circuit and measu
    <b>Figure 9</b> 
 </p>
 
-# Using Your Photon
+## Step 4 - Data collection via the Photon
 
 In this part of the lab, you will be using your Particle Photon to collect data. Please see Particle Photon tutorial for [setting up your Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon), [setting up your Photon to work with MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB), and this [pin diagram](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Pin-Diagram) of your Photon. We also recommend that you check out how to program in [MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial) and [Particle IDE](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Programming-Tutorial). This is not required for this lab, however, will be great to learn. Additionally, you will be required to program in MATLAB in future labs.
 
-## Measuring an LED Circuit
+### Measuring an LED Circuit
 
 Construct the circuit shown in Figure 10 only this time you will use your Photon as your multimeter. Connect one of the analog output pins to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect one of the analog input pins to the junction of the diode and resistor. Open the program "[Voltage_vs_Current_Curve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)" in MATLAB. Input the necessary information at the top of the program. Then, run the program. The Program steps the voltage output of the output pin 0.2 volts per loop. Analog input pin reads the voltage drop across the resistor and divides that voltage by the resistor's value (in this case 470Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot the current on the y-axis and voltage on the x-axis. Now in the program, change resistance from 470 to 1000. Replace the 470Ω with a 1kΩ in your circuit and re-run the program.
 
@@ -268,7 +268,7 @@ Construct the circuit shown in Figure 10 only this time you will use your Photon
 
 **NOTE**: Explain why the slope changes with resistor value. Would you say the diode is a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?  
 
-## Measuring an Incandescent Lamp Circuit
+### Measuring an Incandescent Lamp Circuit
 
 Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in the resistor. Compare the voltage vs current curve to the diode curve. Would you say that the lamp is a linear or non-linear device? What characteristic of the lamp is changing with an increase in voltage? 
 
