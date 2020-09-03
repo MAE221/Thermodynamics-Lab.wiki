@@ -229,6 +229,8 @@ Replace the light bulbs with three resistors of your choice (greater than 500Ω)
    <b>Figure 8</b> 
 </p>
 
+**Exercise 3 - Complete questions from this section in the worksheet **
+
 ### Voltage Division
 Figure 9 contains a voltage divider circuit. The transfer function for this circuit is
 
@@ -266,11 +268,11 @@ Construct the circuit shown in Figure 10 only this time you will use your Photon
    <b>Figure 10</b> 
 </p>
 
-**NOTE**: Explain why the slope changes with resistor value. Would you say the diode is a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?  
+**Exercise 4 - Copy graphs produced by the code above into the worksheet and explain why the slope changes with resistor value. Is the diode a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way? **
 
 ### Measuring an Incandescent Lamp Circuit
 
-Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in the resistor. Compare the voltage vs current curve to the diode curve. Would you say that the lamp is a linear or non-linear device? What characteristic of the lamp is changing with an increase in voltage? 
+Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in the resistor. 
 
 <p align="center">
    <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%2011%20schem.png"> 
@@ -278,3 +280,5 @@ Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp
 <p align="center">
    <b>Figure 11</b> 
 </p>
+
+**Exercise 5 - Copy graphs produced by the code above into the worksheet. Compare the voltage vs current curve to the diode curve. Is the lamp a linear or non-linear device? What characteristic of the lamp is changing with an increase in voltage?  **
