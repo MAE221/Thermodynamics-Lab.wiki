@@ -79,7 +79,7 @@ https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Pho
 </p>
 
 
-## Step 3 - Getting familiar with basic Resistor Circuits
+## Step 3 - Getting familiar with basic resistor circuits
 We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. Below shows how multiple resistors in series behave.
 
 <p align="center">
