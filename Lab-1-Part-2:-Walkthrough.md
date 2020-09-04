@@ -91,6 +91,7 @@
 <p align="center">
    <b>Figure 8: Photon circuit diagram for connecting to multimeter.</b>   
 </p>
+
 # Taking Temperature Measurements
 1. At this point you will want to have your ice bath and boiled water ready. Place the cold junction inside the ice bath and have the active junction free.
 <p align="center">
