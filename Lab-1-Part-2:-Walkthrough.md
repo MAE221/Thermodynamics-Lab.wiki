@@ -84,7 +84,7 @@
 </p>
 
 <p align="center">
-   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Multimeter.jpg">                                   
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Multimeter.png">                                   
 </p>
 <p align="center">
    <b>Figure 7: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
