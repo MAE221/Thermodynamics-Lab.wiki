@@ -83,16 +83,14 @@
    <b>Figure 7: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
 
+5. Select both blue wires that were cut from the middle of the thermocouple wire. The exposed blue wire that is closest to the active junction will be plugged into the active junction pin of the AD623 (pin 3) and the exposed blue wire that is closest to the cold junction will be plugged into the cold junction pin of the AD623 (pin 2). The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
+6. Connect the free wires that were connected to ground and the output pin of the AD623 (pin 6) to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete. You can use Figure 8 as a reference.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Multimeter.png">                                   
 </p>
 <p align="center">
-   <b>Figure 7: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
+   <b>Figure 8: Photon circuit diagram for connecting to multimeter.</b>   
 </p>
-
-5. Select both blue wires that were cut from the middle of the thermocouple wire. The exposed blue wire that is closest to the active junction will be plugged into the active junction pin of the AD623 (pin 3) and the exposed blue wire that is closest to the cold junction will be plugged into the cold junction pin of the AD623 (pin 2). The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
-6. Connect the free wires that were connected to ground and the output pin of the AD623 (pin 6) to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete.
-
 # Taking Temperature Measurements
 1. At this point you will want to have your ice bath and boiled water ready. Place the cold junction inside the ice bath and have the active junction free.
 <p align="center">
@@ -100,7 +98,7 @@
 ">                                   
 </p>
 <p align="center">
-   <b>Figure 8: Submerged cold junction of thermocouple wire.</b>   
+   <b>Figure 9: Submerged cold junction of thermocouple wire.</b>   
 </p>
 
 2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage. If the voltages are slightly off, double check the twisted leads of the active and cold junctions. Try to get as many twists in as possible to ensure that the leads of the red and blue wires are touching
@@ -110,11 +108,17 @@
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/activeHot.jpg">                                   
 </p>
 <p align="center">
-   <b>Figure 9: Submerged active junction of thermocouple wire in near boiling water.</b>   
+   <b>Figure 10: Submerged active junction of thermocouple wire in near boiling water.</b>   
 </p>
 
 5. Take each of these voltages and divide by 140, the gain of the circuit. Now compare these compensated values with the values shown in the 
 table for a [type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf) to get a rough idea of the temperatures that you measured.
-6. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed.
+6. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed. You can use the diagram in Figure 11 as a reference.
+<p align="center">
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Photon.png">                                   
+</p>
+<p align="center">
+   <b>Figure 11: Photon circuit diagram for connecting to an analog pin on the Photon.</b>   
+</p>
 7. At this point you may want to have some more boiled water ready in case it has cooled off and another ice bath in case the ice has melted. You will now use the [Thermocouple.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple.m) MATLAB script to run through a few experiments. You will need to write your own part of the code to save your temperature recordings. You should try and conduct tests at a few different temperatures (ice bath, room temperature, boiling water, etc.) and make sure you acquire several data points at each temperature so that you can then take an average. <b>While taking measurements with the Photon, you will also need to simultaneously take measurements with the temperature dial, as you will be making comparisons between Photon and dial measurements </b>. Make sure you record all the dial readings. It is also a good idea to let the active junction rest at its new temperature before taking data.
 ### <b>While conducting your experiments, make sure you are considering the Lab Report Guidelines on the [Lab 1 Part 2 Thermocouples](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples) page.
