@@ -40,3 +40,28 @@ To get you familiar with some of the Photon-MATLAB integration commands, you wil
 Hit the run command. This will run the tinker.m command and allow you to manipulate the Photon using MATLAB's command line. The commands/functions you will use for this are found [here](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial).
 
 **NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);`. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
+
+## flash.m
+'''
+    %Enter your photon name%
+     name = 'myphoton';
+     %Enter the unique access token for your photon%
+     atoken = 'abc123';
+     %Set the digital pin for the LED%
+     dpin = 'D7';
+
+    % Create a new Photon Object %
+    g = Photon(name,atoken);
+    % Display some info on your connected photon, Make Sure it is powered on!! %
+    g.getConnectedDevices()
+
+    % Check if device is connected %
+    if g.getConnection
+       
+        g.digitalWrite(dpin,1); %Set digital pin hi
+        pause(1)                %Wait 1 second
+        g.digitalWrite(dpin,0); %Set digital pin low
+        pause(1)
+
+    end
+'''
