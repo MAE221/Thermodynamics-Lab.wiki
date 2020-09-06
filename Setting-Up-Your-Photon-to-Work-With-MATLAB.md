@@ -42,7 +42,10 @@ Hit the run command. This will run the tinker.m command and allow you to manipul
 **NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);`. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
 
 ## flash.m
-'''
+
+
+'''MATLAB
+
     %Enter your photon name%
      name = 'myphoton';
      %Enter the unique access token for your photon%
