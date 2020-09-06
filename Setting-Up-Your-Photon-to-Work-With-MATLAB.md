@@ -44,7 +44,7 @@ Hit the run command. This will run the tinker.m command and allow you to manipul
 ## flash.m
 
 
-'''MATLAB
+```
 
     %Enter your photon name%
      name = 'myphoton';
@@ -67,4 +67,4 @@ Hit the run command. This will run the tinker.m command and allow you to manipul
         pause(1)
 
     end
-'''
+```
