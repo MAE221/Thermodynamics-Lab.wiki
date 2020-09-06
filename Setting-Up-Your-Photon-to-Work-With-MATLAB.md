@@ -42,7 +42,7 @@ Hit the run command. This will run the tinker.m command and allow you to manipul
 **NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);`. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
 
 ## flash.m
-
+To check that you have everything setup correctly. Open up Matlab and copy the following code into a new script file:
 
 ```
 
@@ -68,3 +68,5 @@ Hit the run command. This will run the tinker.m command and allow you to manipul
 
     end
 ```
+
+Replace 'myphoton' with your Photon name. Replace 'abc123' with your access token. Note: this is NOT your Photon ID. To find your access token, return to the Photon website. On the bottom left, you should see a gear. Click this, and you should be able to find your access token. Now run this code in the Matlab command window and you should see your particle photon LED blink once then turn off.
