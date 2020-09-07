@@ -272,7 +272,7 @@ Construct the circuit shown in Figure 10 only this time you will use your Photon
 
 **Exercise 4 - Copy graphs produced by the code above into the worksheet and explain why the slope changes with resistor value. Is the diode a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?**
 
-### Measuring an Incandescent Lamp Circuit
+<!--### Measuring an Incandescent Lamp Circuit
 
 Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in the resistor. 
 
@@ -284,4 +284,4 @@ Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp
 </p>
 
 
-**Exercise 5 - Copy graphs produced by the code above into the worksheet. Compare the voltage vs current curve to the diode curve. Is the lamp a linear or non-linear device? What characteristic of the lamp is changing with an increase in voltage?**
+**Exercise 5 - Copy graphs produced by the code above into the worksheet. Compare the voltage vs current curve to the diode curve. Is the lamp a linear or non-linear device? What characteristic of the lamp is changing with an increase in voltage?**-->
