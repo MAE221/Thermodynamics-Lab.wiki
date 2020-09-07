@@ -31,16 +31,6 @@ Click on the editor tab and click 'New'. Copy and paste the [Photon.m](https://g
 
 If you have never used MATLAB before, you should look through some of the programs we have provided you and look at a few tutorials. You should also look at the [MATLAB help page](https://www.mathworks.com/help/matlab/).
 
-## tinker.m
-
-You will first need to ensure that your Photon is plugged into your computer. Open up your terminal again and run the `particle serial list` command using Particle CLI. This will output the name of your Photon and the serial port it is connected to. Remember this. You may have to run the `particle serial list` command again if you disconnect and reconnect your Photon as the serial port number may have changed. 
-
-To get you familiar with some of the Photon-MATLAB integration commands, you will be using the tinker.m program. Create a new script and copy and paste [tinker.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/tinker.m) into that script. You will need to partially edit this script. At the top of the script, change the 'name' variable to the name of your Photon. Change the 'atoken' variable to the access token for your Photon. Change the 'port' variable to the serial port you found via Particle CLI. 
-
-Hit the run command. This will run the tinker.m command and allow you to manipulate the Photon using MATLAB's command line. The commands/functions you will use for this are found [here](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial).
-
-**NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);`. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
-
 ## flash.m
 To check that you have everything setup correctly. Open up Matlab and copy the following code into a new script file:
 
@@ -70,3 +60,13 @@ To check that you have everything setup correctly. Open up Matlab and copy the f
 ```
 
 Replace 'myphoton' with your Photon name. Replace 'abc123' with your access token. Note: this is NOT your Photon ID. To find your access token, return to the Photon website. On the bottom left, you should see a gear. Click this, and you should be able to find your access token. Now run this code in the Matlab command window and you should see your particle photon LED blink once then turn off.
+
+## tinker.m
+
+You will first need to ensure that your Photon is plugged into your computer. Open up your terminal again and run the `particle serial list` command using Particle CLI. This will output the name of your Photon and the serial port it is connected to. Remember this. You may have to run the `particle serial list` command again if you disconnect and reconnect your Photon as the serial port number may have changed. 
+
+To get you familiar with some of the Photon-MATLAB integration commands, you will be using the tinker.m program. Create a new script and copy and paste [tinker.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/tinker.m) into that script. You will need to partially edit this script. At the top of the script, change the 'name' variable to the name of your Photon. Change the 'atoken' variable to the access token for your Photon. Change the 'port' variable to the serial port you found via Particle CLI. 
+
+Hit the run command. This will run the tinker.m command and allow you to manipulate the Photon using MATLAB's command line. The commands/functions you will use for this are found [here](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial).
+
+**NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);`. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
