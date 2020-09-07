@@ -4,7 +4,7 @@ Welcome to the first week of the MAE221 lab course. This week will be focused on
 * Get your Photon working and able to accept MATLAB commands
 * Become familiar with various electronics equipment and some basic principles of electronics.
 * Record voltage and current outputs of a circuit using your photon.
-* Complete 'This Worksheet' and submit it to your lab TA.
+* Complete this [Worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/MAE221_Worksheet.docx) and submit it though canvas before the start of your next lab.
 
 # Introduction 
 
