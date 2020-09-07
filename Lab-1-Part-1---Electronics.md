@@ -154,8 +154,8 @@ The sketch on this page shows connections literally, which we hope is helpful in
 
 ### The Resistor as a Current to Voltage Converter
 
-Replace the 1k resistor of your circuit with two resistors - a 910Ω (900Ω resistors are rare) and a 100Ω, as shown in Figure 2.  
-**Exercise 2 - Use the multimeter to measure the voltage across each resistor. The current through the entire circuit will remain at 5mA, but there are two distinct voltages across R1 and R2 (~4.5 V and ~0.5 V, respectively a total of ~5 volts), and both of these voltages can be used as signals to other devices. Use the measured voltages and the values of the resistors to calculate the current flowing through each resistor and record these values on the worksheet.**
+Replace the 1k resistor of your circuit with two resistors (which add up to near 1000Ω), as shown in Figure 2.  
+**Exercise 2 - Use the multimeter to measure the voltage across each resistor. The current through the entire circuit will remain at 5mA, but there are two distinct voltages across R1 and R2 and both of these voltages can be used as signals to other devices. Use the measured voltages and the values of the resistors to calculate the current flowing through each resistor and record these values on the worksheet.**
 Most data acquisition devices (oscilloscope, computer data acquisition cards, Photon/Argon) measure only voltage, not current. When using one of these devices, this is the only way that current can be measured.
 
 <p align="center">
