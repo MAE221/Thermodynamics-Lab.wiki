@@ -270,7 +270,7 @@ Construct the circuit shown in Figure 10 only this time you will use your Photon
 </p>
 
 
-**Exercise 4 - Copy graphs produced by the code above into the worksheet and explain why the slope changes with resistor value. Is the diode a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?**
+**Exercise 4 - Copy graphs produced by the code above into the worksheet and explain why the current/voltage out slope changes with resistor value. Is the diode a linear or non-linear device?
 
 <!--### Measuring an Incandescent Lamp Circuit
 
