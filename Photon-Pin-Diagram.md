@@ -8,3 +8,6 @@ Things to note:
 * Only pin A3-A5 can write an analog signal.
 * Pins A0-A5 can read an analog signal. 
 * All digital pins can write and read digital signals.
+
+### LED Colors
+* Click this [link](https://docs.particle.io/tutorials/device-os/led/photon/)to see what the flashing LED means. 
