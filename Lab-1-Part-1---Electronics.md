@@ -35,8 +35,7 @@ We will be using the 4.8 volt power source pin on the Photon for our circuits. T
 These are 6" long jumper wires with male connectors on both ends. These jumper wires can be used for pretty much everything! They work great with breadboards, Arduinos, and really any 0.1" pitch prototyping board. Each group of jumpers are connected to each other and can either be pulled apart in any quantity (from 1-20, of course) or kept whole based on you needs.
 
 <p align="center">
-  <img width="45%" height="45%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Wires.jpg" alt="Wires">
-  <img width="45%" height="45%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/Wirestripper.jpg?raw=true" alt="Wire Stripper">
+  <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/JumperCableImage.JPG" alt="Wires">
 </p>
 
 ### Banana Plug to Clip Lead and Clip to Clip Leads
