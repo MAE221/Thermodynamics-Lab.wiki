@@ -37,19 +37,9 @@ These are 6" long jumper wires with male connectors on both ends. These jumper w
 <p align="center">
   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/JumperCableImage.JPG" alt="Wires">
 </p>
-
-### Banana Plug to Clip Lead and Clip to Clip Leads
-
-In addition to some basic wires, you were also given a positive and negative banana plug to clip leads and clip to clip leads. You can utilize the banana to clip leads by plugging the banana plug into your multimeter (replacing the probes) and clipping the clip ends to parts of a circuit you wish to measure. You can also use the clip to clip leads to connect parts of a circuit together.
-
-<p align="center">
-  <img width="45%" height="45%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Banana%20clips.jpg" alt="Wires">
-  <img width="29%" height="29%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/clip%20to%20clip.jpg" alt="Wire Stripper">
-</p>
    
 ### Resistor Kit
-Resistors are electrical components that add electrical resistance to a circuit. Their concept is fairly simple, a resistive substance with a specific resistance is covered with an insulating material such as ceramic. Varying the resistive substance creates resistors of different resistances. 
-The resistor kit that you have received contains all the resistors you will need to complete this lab and future labs. Open your kit and lay the label printed side up on to the lid. The label now coincides with the resistors and their values starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or by using a multimeter. It is always a good idea to verify the resistance value by using your multimeter.
+Your Resistor Kit contains all the resistors you will need to complete the labs experiments. Open your kit and lay the label printed side up on to the lid. The label now coincide with the resistors starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or use your multimeter. It is always a good idea to verify the resistance value by using your multimeter.  
 
 <p align="center">
   <img width="50%" height="50%" src="
