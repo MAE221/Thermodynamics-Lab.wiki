@@ -21,7 +21,7 @@ This introduction will give you a basic understanding of some of the devices you
 The breadboard is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. Some holes are electrically connected and some are separated or electrically isolated. A great explanation of how a breadboard works can be found [here](https://www.youtube.com/watch?v=6WReFkfrUIk&feature=youtu.be).
 
 <p align="center">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
+  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
 </p>
 
 ### Power Supply
