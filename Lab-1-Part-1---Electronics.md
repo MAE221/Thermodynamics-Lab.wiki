@@ -68,17 +68,11 @@ A Digital Multimeter is an instrument that can measure voltage, current, and res
 https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Multimeter.jpg" alt="Resistor">
 </p>
 
-### The Particle Photon
-
-The Particle Photon that we have included in your kit is a powerful tool similar to an Arduino that can measure inputs and output signals. This allows the building of complicated circuits that can be used for a wide array of applications such as robotics, control systems, etc. This tool differs from the Arduino by allowing cloud-based functionalities such as remote-controlled variables, inputs, etc. For the purpose of this lab, we will only be reading and writing voltages to measure things such as the current and voltage at specific parts of a circuit. We will also, for the most part, be ignoring several of the cloud-based functionalities for the sake of simplicity, time, and efficiency. We will discuss the Photon more later on, however, we encourage you to explore this powerful device further.
-
-<p align="center">
-  <img width="75%" height="75%" src="
-https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Photon.jpg" alt="Resistor">
-</p>
-
 ## Step 3 - Getting familiar with circuits and resistors
-We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. Below shows how multiple resistors in series behave.
+We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. 
+
+###Resistor Basics
+Recall that resistances in series add directly, as in Equation 2.1 and Figure 2.1, and parallel resistances add inversely, as in Equation 2.2 and Figure 2.2.
 
 <p align="center">
   <img width="75%" height="75%" src="
