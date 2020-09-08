@@ -183,10 +183,10 @@ Series circuits have the same current through each component; parallel circuits 
 Build the light bulb circuit in figure 4. Note the current and the bulb brightness and then, one at a time, wire in two more bulbs, as shown in figure 5. You should have noticed that as each light bulb was added, the resistance of the circuit increases so the current must decrease, and therefore the bulbs become dimmer with each additional bulb. Also note that if one light bulb were to burn out, the circuit is broken and all of the bulbs will turn off.
 
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%204%20schem.png">                               
+   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicIncandescentLightCircuit.JPG">                               
 </p>
 <p align="center">
-   <b>Figure 4</b> 
+   <b>Figure 4 - Basic Incandescent Light Circuit</b> 
 </p>
 <p align="center">
    <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%205%20schem.png"> 
