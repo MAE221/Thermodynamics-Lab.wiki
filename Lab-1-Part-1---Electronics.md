@@ -207,20 +207,15 @@ Now wire the bulbs in parallel, as shown in Figure 6, again installing each ligh
    <b>Figure 6 -Parallel Light Circuit</b> 
 </p>
 
-Replace the light bulbs with three resistors of your choice (greater than 500Ω), as shown in Figure 7, and then using Equation 1.2, determine the equivalent resistance _R<sub>eq</sub>_, and predict the current measured by the ammeter A in Figure 7. Verify the theory, practice, and record your results in your notebook.
+Replace the light bulbs with three resistors of your choice (greater than 500Ω), as shown in Figure 7q, and then using Equation 3, determine the equivalent resistance _R<sub>eq</sub>_, and predict the current measured by the ammeter A in Figure 7b. Verify the theory, practice, and record your results in your notebook.
 
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%207%20schem.png"> 
+   <img width="800%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/ParallelResistiveCircuit.JPG"> 
 </p>
 <p align="center">
-   <b>Figure 7</b> 
+   <b>Figure 7 - Parallel Resistive Circuit and Resistive Equivalent (Req)</b> 
 </p>
-<p align="center">
-   <img width="40%" height="40%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%208%20schem.png"> 
-</p>
-<p align="center">
-   <b>Figure 8</b> 
-</p>
+
 
 
 **Exercise 3 - Complete questions from this section in the worksheet.**
