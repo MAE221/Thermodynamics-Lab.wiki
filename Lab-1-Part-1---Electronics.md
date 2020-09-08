@@ -116,7 +116,7 @@ The purpose of this exercise is to familiarize you with the handling of electron
 The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
 
 <p align="center">
-   <img width="35%" height="35%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit_Schematic.JPG">                                   
+   <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit_Schematic.JPG">                                   
 </p>
 <p align="center">
    <b>Figure 1 - Schematic Diagram of a Basic Resistive Circuit</b>   
