@@ -201,7 +201,7 @@ Build the light bulb circuit in figure 4. Note the current and the bulb brightne
 Now wire the bulbs in parallel, as shown in Figure 6, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits and designed the parallel circuit - an ingenious innovation for the time.
  
 <p align="center">
-   <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/ParallelLightCircuit.JPG"> 
+   <img width="60%" height="60%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/ParallelLightCircuit.JPG"> 
 </p>
 <p align="center">
    <b>Figure 6 -Parallel Light Circuit</b> 
@@ -236,15 +236,13 @@ An essential assumption in the derivation of this equation (which you can, and s
 A typical voltage divider is shown in Figure 8. Construct this circuit and measure **_<sup>V<sub>out</sub></sup>&frasl;<sub>V<sub>in</sub></sub>_**. This should agree with Equation 3. 
 
 <p align="center">
-   <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/VoltageDivision.JPGg"> 
+   <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/VoltageDivision.JPG"> 
 </p>
 <p align="center">
-   <b>Figure 9</b> 
+   <b>Figure 9 - Voltage Divider</b> 
 </p>
 
 ## Step 4 - Data collection via the Photon
-
-In this part of the lab, you will be using your Particle Photon to collect data. Please see Particle Photon tutorial for [setting up your Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon), [setting up your Photon to work with MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB), and this [pin diagram](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Pin-Diagram) of your Photon. We also recommend that you check out how to program in [MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial) and [Particle IDE](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Programming-Tutorial). This is not required for this lab, however, will be great to learn. Additionally, you will be required to program in MATLAB in future labs.
 
 ### Measuring an LED Circuit
 
