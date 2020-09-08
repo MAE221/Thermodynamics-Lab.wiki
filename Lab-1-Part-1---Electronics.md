@@ -131,16 +131,16 @@ Before preceding any further we will require you to watch these two videos ([How
 The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Connect the 4.8 volt pin from your Photon to the resistor. Use a red wire and red banana to clip to connect your multimeter. Use a black wire and black banana to clip to connect to the ground pin of your Photon. Rotate the dial on your Multimeter to DC 200mA. Finely, plug your Photon into the USB socket in your computer. 
 
 <p align="center">
-  <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit.JPG">
+  <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit.JPG">
 </p>
 
 The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
 
 <p align="center">
-   <img width="35%" height="35%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/Figure%201%20schem.png?raw=true">                                   
+   <img width="35%" height="35%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit_Schematic.JPG">                                   
 </p>
 <p align="center">
-   <b>Figure 1</b>   
+   <b>Figure 1 - Schematic Diagram of a Basic Resistive Circuit</b>   
 </p>
 
 **NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
