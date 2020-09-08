@@ -18,7 +18,7 @@ The first step of this lab is to set up your Particle Photon. The lab TA will gu
 This introduction will give you a basic understanding of some of the devices you have received in Kit 1.
 
 ### The Breadboard
-The breadboard is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. Some holes are electrically connected and some are separated or electrically isolated. A great explanation of how breadboard work can be found [here](https://www.youtube.com/watch?v=6WReFkfrUIk&feature=youtu.be).
+The breadboard is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. Some holes are electrically connected and some are separated or electrically isolated. A great explanation of how a breadboard works can be found [here](https://www.youtube.com/watch?v=6WReFkfrUIk&feature=youtu.be).
 
 <p align="center">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
