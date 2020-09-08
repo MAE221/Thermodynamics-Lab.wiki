@@ -201,7 +201,7 @@ Build the light bulb circuit in figure 4. Note the current and the bulb brightne
 Now wire the bulbs in parallel, as shown in Figure 6, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits and designed the parallel circuit - an ingenious innovation for the time.
  
 <p align="center">
-   <img width="60%" height="60%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/ParallelLightCircuit.JPG"> 
+   <img width="55%" height="55%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/ParallelLightCircuit.JPG"> 
 </p>
 <p align="center">
    <b>Figure 6 -Parallel Light Circuit</b> 
@@ -249,7 +249,7 @@ A typical voltage divider is shown in Figure 8. Construct this circuit and measu
 Construct the circuit shown in Figure 9 only this time you will use your Photon as the Power Supply and multimeter. Connect the Photon Voltage Output Pin to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect the Photon AI-0 pin to the junction of the diode and resistor. Refer to Figure 9. Run the program called [Voltage_vs_Current_Curve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)". The Program steps the voltage out of the output pin .2 volts per second. AI-0 reads the voltage drop across the resistor and divides that voltage by the resistors value (in this case 470 Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot current on the Y axis and voltage on the X axis. Now in the program change the 470 Ω resistor to a 1k resistor. Replace the 470 with a 1k in your circuit. 
 
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/PhotonLEDCircuit.JPG"> 
+   <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/PhotonLEDCircuit.JPG"> 
 </p>
 <p align="center">
    <b>Figure 9 - LED Circuit</b> 
