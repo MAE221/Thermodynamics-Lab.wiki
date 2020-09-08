@@ -77,7 +77,7 @@ Recall that resistances in series add directly, as in Equation 2.1 and Figure 2.
 
 <p align="center">
   <img width="75%" height="75%" src="
-https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/series_resistors_mod.jpg" alt = "Resistors in parallel">
+https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/series_resistors_mod.JPG" alt = "Resistors in parallel">
 </p>
 
 Recall that the resistors in series follow the following equation:
@@ -93,7 +93,7 @@ This means that resistances of each resistor add directly. However, this is diff
 
 <p align="center">
   <img width="75%" height="75%" src="
-https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/resistors%20parallel.PNG" alt = "resistors in parallel">
+https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/parallel_resistors_mod.JPG">
 </p>
 
 For parallel resistors, the following equation for resistance applies.
