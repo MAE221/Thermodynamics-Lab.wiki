@@ -27,7 +27,7 @@ The breadboard is a way to build electronic prototype circuits without soldering
 ### Power Supply
 We will be using the 4.8 volt power source pin on the Photon for our circuits. This pin can supply 1 Amp at 4.8 volts.
 <p align="center">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
+  <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/ParticleAsPowerSupply.JPG" alt="Breadboard">
 </p>
 
 
