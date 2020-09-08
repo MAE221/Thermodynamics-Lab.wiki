@@ -44,7 +44,7 @@ Your Resistor Kit contains all the resistors you will need to complete the labs 
 <p align="center">
   <img width="50%" height="50%" src="
 https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/resistor_color_codes_chart.png" alt="Resistor">
-  <img width="50%" height="50%" src="
+  <img width="40%" height="40%" src="
 https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/ResistorKit.JPG" alt="Resistor">
 
 </p>
