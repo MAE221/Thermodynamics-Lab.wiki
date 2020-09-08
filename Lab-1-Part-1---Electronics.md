@@ -71,12 +71,13 @@ https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Mul
 ## Step 3 - Getting familiar with circuits and resistors
 We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. 
 
-###Resistor Basics
+### Resistor Basics
+
 Recall that resistances in series add directly, as in Equation 2.1 and Figure 2.1, and parallel resistances add inversely, as in Equation 2.2 and Figure 2.2.
 
 <p align="center">
   <img width="75%" height="75%" src="
-https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/series%20resistors.PNG" alt = "Resistors in parallel">
+https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/series_resistors_mod.jpg" alt = "Resistors in parallel">
 </p>
 
 Recall that the resistors in series follow the following equation:
