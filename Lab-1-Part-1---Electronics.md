@@ -24,6 +24,13 @@ The breadboard is a way to build electronic prototype circuits without soldering
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
 </p>
 
+### Power Supply
+We will be using the 4.8 volt power source pin on the Photon for our circuits. This pin can supply 1 Amp at 4.8 volts.
+<p align="center">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
+</p>
+
+
 ### Wires and Wire Strippers
 You have been given many 6 inch wires to be used as jumper cables.
 These jumper wires can be used for pretty much everything! They work great with breadboards, Arduinos, and really any 0.1" pitch prototyping board. To make use of the wires, you will need to strip about 1cm of rubber coating from each end of the wire. This can be done using the adjustable wire stripper you have been given. Set the length to 1cm by moving the slider with "20-30 AWG" written on it. Then turn to the wire gauge setter at the end of the stripper to 20 AWG. Insert the wire into the hole at the end, clamp the yellow parts and then pull out the wire. This may be slightly difficult in the case that you have gotten 18 AWG wire, but the strippers should still work.
