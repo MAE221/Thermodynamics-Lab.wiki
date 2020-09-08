@@ -106,6 +106,7 @@ https://render.githubusercontent.com/render/math?math=\frac{1}{R_{total}} = \fra
   <b>Equation 1.2</b>
 </p>
 
+
 ### The resistor
 Resistors slow the flow of electrons, and as a result, they have three basic functions: 
 1. Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage into current. 
@@ -126,7 +127,8 @@ where V is the voltage in Volts, I is the current in Amps and R is the resistanc
 
 Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
 
-Build the circuit shown below on your breadboard, installing a 1kΩ resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
+### Assembling a circuit:
+The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Connect the 4.8 volt pin from your Photon to the resistor. Use a red wire and red banana to clip to connect your multimeter.  Use a black wire and black banana to clip to connect to the ground pin of your Photon. Rotate the dial on your Multimeter to DC 200mA. Use the Banana to Clip lead cables showen in Figure 2.3. Finely, plug your Photon into the USB socket in your computer. 
 
 <p align="center">
   <img width="25%" height="25%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%201%20setup.jpg">
