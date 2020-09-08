@@ -151,10 +151,10 @@ Replace the 1k resistor of your circuit with two resistors (which add up to near
 Most data acquisition devices (oscilloscope, computer data acquisition cards, Photon/Argon) measure only voltage, not current. When using one of these devices, this is the only way that current can be measured.
 
 <p align="center">
-   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/VoltageAcResistors.JPG">                                   
+   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/VoltageAcResistors.JPG">                                   
 </p>
 <p align="center">
-   <b>Figure 2</b>   
+   <b>Figure 2 - Voltage Measured Across Resistors</b>   
 </p>
 
 
