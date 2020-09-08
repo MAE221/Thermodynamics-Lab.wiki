@@ -165,10 +165,10 @@ An important function of resistors is the protection of circuit elements that ca
 
 
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%203%20schem.png">                                   
+   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/Protected_LED_Circuit.JPG">                                   
 </p>
 <p align="center">
-   <b>Figure 3</b>   
+   <b>Figure 3 - Protected LED Circuit</b>   
 </p>
 
 **NOTE**: An LED is a true diode. An aspect of all diodes is they conduct in only one direction. Current flows from long lead to short, but we all inevitably forget this, so if the LED does not work, just turn it around. The Diode will not conduct until the avalanche voltage is reached. For the LED it’s 1.7 volts. After 1.7 volts, the diode has virtually no resistance. It is essentially a wire. Without the series 470Ω resistor, the diode would quickly burn out. A typical LED needs about 20mA.
