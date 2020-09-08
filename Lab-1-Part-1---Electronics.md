@@ -221,7 +221,7 @@ Replace the light bulbs with three resistors of your choice (greater than 500Ω)
 **Exercise 3 - Complete questions from this section in the worksheet.**
 
 ### Voltage Division
-Figure 9 contains a voltage divider circuit. The transfer function for this circuit is
+Figure 8 contains a voltage divider circuit. The transfer function for this circuit is
 
 <p align="center">
   <img width="50%" height="50%" src="
@@ -236,7 +236,7 @@ An essential assumption in the derivation of this equation (which you can, and s
 A typical voltage divider is shown in Figure 8. Construct this circuit and measure **_<sup>V<sub>out</sub></sup>&frasl;<sub>V<sub>in</sub></sub>_**. This should agree with Equation 3. 
 
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%209%20schem.png"> 
+   <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/VoltageDivision.JPGg"> 
 </p>
 <p align="center">
    <b>Figure 9</b> 
