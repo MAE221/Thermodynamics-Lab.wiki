@@ -57,7 +57,7 @@ A light-emitting diode (LED) is a semiconductor device that emits light when an 
   <img width="25%" height="25%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Lamp.jpg" alt="Wire Stripper">
 </p>
 <p align="center">
-  <b>LED                             incandescent lamp  </b>
+  <b>LED (Left Image)  incandescent lamp (Right Image) </b>
 </p>
 ### Multimeter
 A Digital Multimeter is an instrument that can measure voltage, current, and resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to the potential we are measuring. Current and resistance are measured in series. We will give more detail regarding this as we go through the experiments. 
