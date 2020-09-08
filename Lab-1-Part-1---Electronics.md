@@ -50,9 +50,7 @@ https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/ResistorKit.J
 </p>
 
 ### LEDs and Incandescent Lamps
-A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An LED is also a type of diode meaning that current can only flow in one direction. This is accomplished by using a combination of "doped" semiconductors to allow current to flow in only one direction. On the LED, the longer wire is the positive terminal and the shorter wire is the negative terminal.
-
-An incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament. Most incandescent lamps work by filling a glass container with an inert gas such as argon and running a current across a tungsten filament. The tungsten filament then heats up to ~4600°F (2550°C) causing it to emit light. As one can tell, this way of producing light is highly inefficient as much of the energy is converted into heat.
+A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament.
 
 <p align="center">
   <img width="25%" height="25%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/LED.jpg" alt="LED">
