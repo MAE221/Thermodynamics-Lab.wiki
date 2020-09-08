@@ -106,8 +106,27 @@ https://render.githubusercontent.com/render/math?math=\frac{1}{R_{total}} = \fra
   <b>Equation 1.2</b>
 </p>
 
+### Assembling a circuit:
+The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Connect the 4.8 volt pin from your Photon to the resistor. Use a red wire and red banana to clip to connect your multimeter. Use a black wire and black banana to clip to connect to the ground pin of your Photon. Rotate the dial on your Multimeter to DC 200mA. Finaly, plug your Photon into the USB socket in your computer. 
 
-### The resistor
+<p align="center">
+  <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit.JPG">
+</p>
+
+The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
+
+<p align="center">
+   <img width="35%" height="35%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit_Schematic.JPG">                                   
+</p>
+<p align="center">
+   <b>Figure 1 - Schematic Diagram of a Basic Resistive Circuit</b>   
+</p>
+
+**NOTE** on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
+
+**Exercise 1 - See worksheet for details.** 
+
+### The Functions of a Resistor
 Resistors slow the flow of electrons, and as a result, they have three basic functions: 
 1. Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage into current. 
 2. When current flows through a resistor, there is a measurable voltage drop between the positive and negative sides. This voltage drop can be used to determine the current as per the relationship between current and voltage determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
@@ -124,28 +143,6 @@ https://render.githubusercontent.com/render/math?math=V = IR">
 </p>
 
 where V is the voltage in Volts, I is the current in Amps and R is the resistance in Ohms. 
-
-Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
-
-### Assembling a circuit:
-The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Connect the 4.8 volt pin from your Photon to the resistor. Use a red wire and red banana to clip to connect your multimeter. Use a black wire and black banana to clip to connect to the ground pin of your Photon. Rotate the dial on your Multimeter to DC 200mA. Finely, plug your Photon into the USB socket in your computer. 
-
-<p align="center">
-  <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit.JPG">
-</p>
-
-The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
-
-<p align="center">
-   <img width="35%" height="35%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit_Schematic.JPG">                                   
-</p>
-<p align="center">
-   <b>Figure 1 - Schematic Diagram of a Basic Resistive Circuit</b>   
-</p>
-
-**NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
-
-**Exercise 1 - See worksheet for details.** 
 
 ### The Resistor as a Current to Voltage Converter
 
