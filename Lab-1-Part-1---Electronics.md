@@ -128,11 +128,10 @@ where V is the voltage in Volts, I is the current in Amps and R is the resistanc
 Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/ts0EVc9vXcs)). This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given. You may need to install the battery in your multimeter before using it for the first time. 
 
 ### Assembling a circuit:
-The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Connect the 4.8 volt pin from your Photon to the resistor. Use a red wire and red banana to clip to connect your multimeter.  Use a black wire and black banana to clip to connect to the ground pin of your Photon. Rotate the dial on your Multimeter to DC 200mA. Use the Banana to Clip lead cables showen in Figure 2.3. Finely, plug your Photon into the USB socket in your computer. 
+The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Connect the 4.8 volt pin from your Photon to the resistor. Use a red wire and red banana to clip to connect your multimeter. Use a black wire and black banana to clip to connect to the ground pin of your Photon. Rotate the dial on your Multimeter to DC 200mA. Finely, plug your Photon into the USB socket in your computer. 
 
 <p align="center">
-  <img width="25%" height="25%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%201%20setup.jpg">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%201%20BB.png">
+  <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/BasicResistiveCircuit.JPG">
 </p>
 
 The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
