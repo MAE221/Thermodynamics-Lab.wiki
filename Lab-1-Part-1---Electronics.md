@@ -165,7 +165,7 @@ An important function of resistors is the protection of circuit elements that ca
 
 
 <p align="center">
-   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/Protected_LED_Circuit.JPG">                                   
+   <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/Protected_LED_Circuit.JPG">                                   
 </p>
 <p align="center">
    <b>Figure 3 - Protected LED Circuit</b>   
