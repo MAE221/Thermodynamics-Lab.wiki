@@ -188,11 +188,12 @@ Build the light bulb circuit in figure 4. Note the current and the bulb brightne
 <p align="center">
    <b>Figure 4 - Basic Incandescent Light Circuit</b> 
 </p>
+
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%205%20schem.png"> 
+   <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/SeriesLightCircuit.JPG"> 
 </p>
 <p align="center">
-   <b>Figure 5</b> 
+   <b>Figure 5 - Series Light Circuit</b> 
 </p>
 
 ### Light Bulb Parallel Circuits
@@ -200,10 +201,10 @@ Build the light bulb circuit in figure 4. Note the current and the bulb brightne
 Now wire the bulbs in parallel, as shown in Figure 6, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits and designed the parallel circuit - an ingenious innovation for the time.
  
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%206%20schem.png"> 
+   <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/ParallelLightCircuit.JPG"> 
 </p>
 <p align="center">
-   <b>Figure 6</b> 
+   <b>Figure 6 -Parallel Light Circuit</b> 
 </p>
 
 Replace the light bulbs with three resistors of your choice (greater than 500Ω), as shown in Figure 7, and then using Equation 1.2, determine the equivalent resistance _R<sub>eq</sub>_, and predict the current measured by the ammeter A in Figure 7. Verify the theory, practice, and record your results in your notebook.
