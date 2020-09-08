@@ -2,7 +2,7 @@ Welcome to the first week of the MAE221 lab course. This week will be focused on
 
 # Objectives: 
 * Get your Photon working and able to accept MATLAB commands
-* Become familiar with various electronics equipment and some basic principles of electronics.
+* Become familiar with lab equipment: trainer, power supply, multimeters.
 * Record voltage and current outputs of a circuit using your photon.
 * Complete this [Worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/MAE221_Worksheet.docx) and submit it though canvas before the start of your next lab.
 
@@ -18,7 +18,7 @@ The first step of this lab is to set up your Particle Photon. The lab TA will gu
 This introduction will give you a basic understanding of some of the devices you have received in Kit 1.
 
 ### The Breadboard
-The breadboard is a way to build electronic prototype circuits without soldering. Components are connected to the breadboard by pressing in their pins or wires into the board's holes. On the board, each group of 5 holes in a row is electrically connected (i.e. row 1: column a, b, c, d, and e). Rows are electrically isolated from each other (i.e. row 1 and row 2 are isolated) and groups of 5 holes in a row are also isolated (columns a, b, c, d, and e are isolated from columns f, g, h, i, and j). It is best to use your multimeter and pre-cut wires to explore the layout of the board. 
+The breadboard is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. On the board, each group of 5 holes in a row is electrically connected (i.e. row 1: column a, b, c, d, and e). Rows are electrically isolated from each other (i.e. row 1 and row 2 are isolated) and groups of 5 holes in a row are also isolated (columns a, b, c, d, and e are isolated from columns f, g, h, i, and j).Please watch [this video](https://www.youtube.com/watch?v=6WReFkfrUIk&feature=youtu.be) on how to use a breadboard.
 
 <p align="center">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
