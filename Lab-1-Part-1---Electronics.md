@@ -239,20 +239,20 @@ A typical voltage divider is shown in Figure 8. Construct this circuit and measu
    <img width="70%" height="70%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/VoltageDivision.JPG"> 
 </p>
 <p align="center">
-   <b>Figure 9 - Voltage Divider</b> 
+   <b>Figure 8 - Voltage Divider</b> 
 </p>
 
 ## Step 4 - Data collection via the Photon
 
 ### Measuring an LED Circuit
 
-Construct the circuit shown in Figure 10 only this time you will use your Photon as your multimeter. Connect one of the analog output pins to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect one of the analog input pins to the junction of the diode and resistor. Open the program "[Voltage_vs_Current_Curve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)" in MATLAB. Input the necessary information at the top of the program. Then, run the program. The Program steps the voltage output of the output pin 0.2 volts per loop. Analog input pin reads the voltage drop across the resistor and divides that voltage by the resistor's value (in this case 470Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot the current on the y-axis and voltage on the x-axis. Now in the program, change resistance from 470 to 1000. Replace the 470Ω with a 1kΩ in your circuit and re-run the program.
+Construct the circuit shown in Figure 9 only this time you will use your Photon as the Power Supply and multimeter. Connect the Photon Voltage Output Pin to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect the Photon AI-0 pin to the junction of the diode and resistor. Refer to Figure 9. Run the program called [Voltage_vs_Current_Curve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/LED_Voltage_vs_Current_Curve.m)". The Program steps the voltage out of the output pin .2 volts per second. AI-0 reads the voltage drop across the resistor and divides that voltage by the resistors value (in this case 470 Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot current on the Y axis and voltage on the X axis. Now in the program change the 470 Ω resistor to a 1k resistor. Replace the 470 with a 1k in your circuit. 
 
 <p align="center">
-   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Figure%2010%20schem.png"> 
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/PhotonLEDCircuit.JPG"> 
 </p>
 <p align="center">
-   <b>Figure 10</b> 
+   <b>Figure 9 - LED Circuit</b> 
 </p>
 
 
