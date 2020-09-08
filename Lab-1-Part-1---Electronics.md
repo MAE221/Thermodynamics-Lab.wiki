@@ -73,14 +73,13 @@ We will now review some of the basic electronic circuits that most of you have h
 
 ### Resistor Basics
 
-Recall that resistances in series add directly, as in Equation 2.1 and Figure 2.1, and parallel resistances add inversely, as in Equation 2.2 and Figure 2.2.
 
 <p align="center">
   <img width="75%" height="75%" src="
 https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part1/series_resistors_mod.JPG" alt = "Resistors in parallel">
 </p>
 
-Recall that the resistors in series follow the following equation:
+Recall that resistances in series add directly:
 
 <p align="center">
   <img width="50%" height="50%" src="
@@ -89,7 +88,8 @@ https://render.githubusercontent.com/render/math?math=R_{total} = R_1 %2B R_2 %2
 <p align="center">
   <b>Equation 1.1</b>
 </p>
-This means that resistances of each resistor add directly. However, this is different for resistors in parallel as shown below.
+
+In parallel resistances add inversely:
 
 <p align="center">
   <img width="75%" height="75%" src="
