@@ -36,6 +36,8 @@ This situation can be remedied in one of two ways. One way is to use an electron
    <b>Figure 2</b>   
 </p>
 
+Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. The amplifiers that you are using for this experients aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties. 
+
 ## Setting up the Type T Thermocouple Wire
  
 You have been given a four-feet long piece of thermocouple wire. Remove about 2 inches of the brown insulation from both ends of the wire. Do this by cutting down the middle of the insulation with a knife or other cutter, peel off the insulation, and cut it off. Be careful to only cut the brown insulation and not to cut the red or blue wire. Inside you will see a red and blue wire. Remove about **<sup>1</sup>&frasl;<sub>2</sub>** inch of insulation from both wires on both ends of the thermocouple wire. Then twist the bare red and blue wires together on both ends of the thermocouple wire. One end of your twisted thermocouple wire end will act as the active junction and the other will act as the CJC junction.
