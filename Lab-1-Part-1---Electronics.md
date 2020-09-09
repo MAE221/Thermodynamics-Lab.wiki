@@ -256,7 +256,7 @@ Construct the circuit shown in Figure 9 only this time you will use your Photon 
 </p>
 
 
-**Exercise 4 - Copy graphs produced by the code above into the worksheet and explain why the current/voltage out slope changes with resistor value. Is the diode a linear or non-linear device?**
+**Exercise 4 - Copy graphs produced by the code above into the worksheet and explain why the current/voltage out slope changes with resistor value.**
 
 
 <!--### Measuring an Incandescent Lamp Circuit
