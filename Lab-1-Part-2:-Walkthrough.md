@@ -7,12 +7,11 @@
 6. 670 ohm resistor
 7. Dial thermometer
 8. Thermocouple Type T wire
-9. Wire stripper
-10. Sharp knife
-11. Several stripped wires
-12. Container for boiling water
-13. Container for ice water
-14. Ice
+9. Sharp knife
+10. Several stripped wires
+11. Container for boiling water
+12. Container for ice water
+13. Ice
 # Procedure
 ## Preliminary Setup
 1. Select a container (such as a drinking glass) and fill it with ice
@@ -27,7 +26,7 @@
 <p align="center">
    <b>Figure 1: Exposed thermocouple wires after using a knife to cut away the brown shielding</b>   
 </p>
-2. Use your wire stripper and strip the exposed red and blue wires at both ends.
+2. Use the knife and strip the exposed red and blue wires at both ends.
 3. Twisted the exposed leads of the red and blue wires together. It should like the twisted wires shown in Figure 2. Do this for both ends.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/twistedTwire.jpg">                                   
@@ -75,7 +74,7 @@
 <p align="center">
    <b>Figure 6: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
 </p>
-4. For the output pin of the AD623, pin 6, you should connect a stripped wire to a 10k Ohm resistor which is then connected to ground. An additional stripped wire should then be connected at the same node as the output voltage from pin 6 (in the same row on your breadboard). The addition of the 10k Ohm resistor lets all of the current from the output pin to be dumped to ground rather than to your multimeter. The freestanding stripped wire at the pin 6 and resistor node will be connected to the input probe of your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 7.
+4. For the output pin of the AD623, pin 6, you should connect a wire to a 10k Ohm resistor which is then connected to ground. An additional wire should then be connected at the same node as the output voltage from pin 6 (in the same row on your breadboard). The addition of the 10k Ohm resistor lets all of the current from the output pin to be dumped to ground rather than to your multimeter. The freestanding wire at the pin 6 and resistor node will be connected to the input probe of your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 7.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/photoncirc_prethermo.jpg">                                   
 </p>
@@ -83,7 +82,7 @@
    <b>Figure 7: Photon circuit construction before making any connections to the thermocouple wire or the multimeter.</b>   
 </p>
 
-5. Select both blue wires that were cut from the middle of the thermocouple wire. The exposed blue wire that is closest to the active junction will be plugged into the active junction pin of the AD623 (pin 3) and the exposed blue wire that is closest to the cold junction will be plugged into the cold junction pin of the AD623 (pin 2). The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some stripped wires to ensure a secure connection.
+5. Select both blue wires that were cut from the middle of the thermocouple wire. The exposed blue wire that is closest to the active junction will be plugged into the active junction pin of the AD623 (pin 3) and the exposed blue wire that is closest to the cold junction will be plugged into the cold junction pin of the AD623 (pin 2). The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some wires to ensure a secure connection.
 6. Connect the free wires that were connected to ground and the output pin of the AD623 (pin 6) to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete. You can use Figure 8 as a reference.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Multimeter.png">                                   
@@ -102,7 +101,7 @@
    <b>Figure 9: Submerged cold junction of thermocouple wire.</b>   
 </p>
 
-2. Plug in your Photon and turn on your multimeter to the 2000m setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage. If the voltages are slightly off, double check the twisted leads of the active and cold junctions. Try to get as many twists in as possible to ensure that the leads of the red and blue wires are touching
+2. Plug in your Photon and turn on your multimeter to the 20V setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage. If the voltages are slightly off, double check the twisted leads of the active and cold junctions. Try to get as many twists in as possible to ensure that the leads of the red and blue wires are touching
 3. Try submerging your active junction in the ice bath with the cold junction. The multimeter should be reading 0V. Record the voltage.
 4. Once you have your boiling water ready, submerge the active junction in the boiling water. The voltmeter should be reading around 0.6V, but may be less if your water wasn't completely boiling. Record the voltage.
 <p align="center">
@@ -112,7 +111,7 @@
    <b>Figure 10: Submerged active junction of thermocouple wire in near boiling water.</b>   
 </p>
 
-5. Take each of these voltages and divide by 140, the gain of the circuit. Now compare these compensated values with the values shown in the 
+5. Take each of these voltages and divide by the gain of the circuit. Now compare these compensated values with the values shown in the 
 table for a [type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf) to get a rough idea of the temperatures that you measured.
 6. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed. You can use the diagram in Figure 11 as a reference.
 <p align="center">
