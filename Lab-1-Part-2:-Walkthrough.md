@@ -115,7 +115,7 @@
 table for a [type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf) to get a rough idea of the temperatures that you measured and ask yourself if they make sense.  
 <p align="center">
   <img width="40%" height="40%" src="
-https://render.githubusercontent.com/render/math?math=V_{out} = 1 %2B \frac{100k \Omega}{R_g} \times V_{in} ">
+https://render.githubusercontent.com/render/math?math=V_{out} = (1 %2B \frac{100k \Omega}{R_g}) \times V_{in} ">
 </p>
 <p align="center">
   <b>Equation 1</b>
