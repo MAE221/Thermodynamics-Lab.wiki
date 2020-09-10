@@ -111,8 +111,15 @@
    <b>Figure 10: Submerged active junction of thermocouple wire in near boiling water.</b>   
 </p>
 
-5. Take each of these voltages and divide by the gain of the circuit. Now compare these compensated values with the values shown in the 
-table for a [type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf) to get a rough idea of the temperatures that you measured.
+5. Take each of these voltages and divide by the gain of the circuit. The gain can be calculated using Equation 1 and the resistor value. Now compare these compensated values with the values shown in the 
+table for a [type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf) to get a rough idea of the temperatures that you measured and ask yourself if they make sense.  
+<p align="center">
+  <img width="40%" height="40%" src="
+https://render.githubusercontent.com/render/math?math=V_{out} = 1 %2B \frac{100k \Omega}{R_g} \times V_{in} ">
+</p>
+<p align="center">
+  <b>Equation 1</b>
+</p>
 6. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed. You can use the diagram in Figure 11 as a reference.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Photon.png">                                   
