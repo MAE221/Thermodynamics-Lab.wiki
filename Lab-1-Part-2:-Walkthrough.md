@@ -13,7 +13,7 @@
 12. Container for ice water
 13. Ice
 
-#Worksheet
+# Worksheet
 You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/Lab2_ThermocoupleWorksheet.docx).
 
 # Procedure
