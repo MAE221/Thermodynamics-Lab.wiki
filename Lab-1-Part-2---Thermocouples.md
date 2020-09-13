@@ -36,7 +36,7 @@ This situation can be remedied in one of two ways. One way is to use an electron
    <b>Figure 2</b>   
 </p>
 
-Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. The amplifiers that you are using for this experients aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties. 
+Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for this experients aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
 
 ## Setting up the Type T Thermocouple Wire
  
