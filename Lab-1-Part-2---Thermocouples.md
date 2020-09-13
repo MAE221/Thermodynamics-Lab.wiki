@@ -80,7 +80,7 @@ https://render.githubusercontent.com/render/math?math=V_{out} = (1 %2B \frac{100
 
 Connect your multimeter red clip lead to pin 6 and black to ground from your power supply using the banana plug to clip wire you were provided. You should read about ~0.13V depending on the temperature of the room. Now immerse the active junction in the ice water along with the CJC. You should read ~0V.
 
-Boil a cup of water either on the stove or in a microwave. Immerse the active junction in the boiling water. You should read ~0.6V. Divide these voltages by the gain (140) and compare your results to the [table for a type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf).
+Boil a cup of water either on the stove or in a microwave. Immerse the active junction in the boiling water. You should read ~0.6V. Divide these voltages by the gain (calculated from Equation 1) and compare your results to the [table for a type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf).
 
 ## Use Your Photon to Make a Thermometer
 
