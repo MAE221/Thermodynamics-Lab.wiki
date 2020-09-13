@@ -115,3 +115,5 @@ I hope that you realize by now why it’s important to amplify some sensor signa
 1. Do you think the Photon or the dial thermometer is more accurate at measuring temperatures?
 2. Explain whether or not the Photon and/or multimeter has the ability to measure a 0.8mV signal, which would be the approximate signal if an amplifier was not used in this experiment.
 -->
+## Worksheet
+You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/Lab2_ThermocoupleWorksheet.docx)
