@@ -12,8 +12,10 @@
 11. Container for boiling water
 12. Container for ice water
 13. Ice
+
 #Worksheet
-You can find the worksheet here.
+You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/Lab2_ThermocoupleWorksheet.docx).
+
 # Procedure
 ## Preliminary Setup
 1. Select a container (such as a drinking glass) and fill it with ice
