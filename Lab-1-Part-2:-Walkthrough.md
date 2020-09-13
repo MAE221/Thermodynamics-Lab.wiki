@@ -5,13 +5,14 @@
 4. Minigrabber/banana plug cables for your multimeter
 5. AD623 amplifier chip
 6. 670 or 680 ohm resistor
-7. Dial thermometer
-8. Thermocouple Type T wire
-9. Sharp knife
-10. Wires
-11. Container for boiling water
-12. Container for ice water
-13. Ice
+7. 10k ohm resistor
+8. Dial thermometer
+9. Thermocouple Type T wire
+10. Sharp knife
+11. Wires
+12. Container for boiling water
+13. Container for ice water
+14. Ice
 
 # Worksheet
 You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/Lab2_ThermocoupleWorksheet.docx).
