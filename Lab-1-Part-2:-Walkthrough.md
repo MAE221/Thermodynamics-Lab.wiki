@@ -12,6 +12,8 @@
 11. Container for boiling water
 12. Container for ice water
 13. Ice
+#Worksheet
+You can find the worksheet here.
 # Procedure
 ## Preliminary Setup
 1. Select a container (such as a drinking glass) and fill it with ice
