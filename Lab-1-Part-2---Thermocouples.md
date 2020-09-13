@@ -66,7 +66,7 @@ Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and th
 
 <p align="center">
   <img width="40%" height="40%" src="
-https://render.githubusercontent.com/render/math?math=V_{out} = 1 %2B \frac{100k \Omega}{R_g} \times V_{in} ">
+https://render.githubusercontent.com/render/math?math=V_{out} = (1 %2B \frac{100k \Omega}{R_g}) \times V_{in} ">
 </p>
 <p align="center">
   <b>Equation 1</b>
