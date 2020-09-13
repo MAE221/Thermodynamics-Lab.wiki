@@ -4,11 +4,11 @@
 3. Multimeter
 4. Minigrabber/banana plug cables for your multimeter
 5. AD623 amplifier chip
-6. 670 ohm resistor
+6. 670 or 680 ohm resistor
 7. Dial thermometer
 8. Thermocouple Type T wire
 9. Sharp knife
-10. Several stripped wires
+10. Wires
 11. Container for boiling water
 12. Container for ice water
 13. Ice
