@@ -19,7 +19,7 @@ port = 'PORT';
 
 g = Photon(name, atoken, port);
 
-%% YOUR CODE HERE
+%% OUR CODE
 
 numTestTemps=3; %Number of tested temperatures
 numTests=10; %Number of tests per temperature
@@ -48,7 +48,7 @@ for I=1:numTestTemps
         tempPhoton(I)=volt2temp(tempVoltsCorr(I)*1000);
         %Converting gain-compensated raw voltage data into temperature
 end
-%% OUR CODE
+%% FUNCTION CODE
 
 % For this function, give it an input voltage ranging from 0-9.288mV and it
 % will output the temperature corresponding to that voltage in degrees
