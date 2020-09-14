@@ -27,6 +27,7 @@ tempVolts=zeros(numTests,numTestTemps); %initializing the matrix
 
 for I=1:numTestTemps
     for i=1:numTests
+        disp('Taking voltage measurements');
         tempVolts(i,I)=g.analogRead('A4');
         %Output will be formatted as a matrix. You can look at the values
         %in the Matlab Workspace. Each column is for a different
