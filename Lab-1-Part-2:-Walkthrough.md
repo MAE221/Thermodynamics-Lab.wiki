@@ -5,14 +5,13 @@
 4. Minigrabber/banana plug cables for your multimeter
 5. AD623 amplifier chip
 6. 670 or 680 ohm resistor
-7. 10k ohm resistor
-8. Dial thermometer
-9. Thermocouple Type T wire
-10. Sharp knife
-11. Wires
-12. Container for boiling water
-13. Container for ice water
-14. Ice
+7. Dial thermometer
+8. Thermocouple Type T wire
+9. Sharp knife
+10. Wires
+11. Container for boiling water
+12. Container for ice water
+13. Ice
 
 # Worksheet
 You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/Lab2_ThermocoupleWorksheet.docx).
@@ -79,7 +78,10 @@ You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/b
 <p align="center">
    <b>Figure 6: Close-up of AD623 amplifier. The  circle in the upper left corner indicates pin 1 on the pin-out diagram in Figure 2.</b>   
 </p>
+<!--
 4. For the output pin of the AD623, pin 6, you should connect a wire to a 10k Ohm resistor which is then connected to ground. An additional wire should then be connected at the same node as the output voltage from pin 6 (in the same row on your breadboard). The addition of the 10k Ohm resistor lets all of the current from the output pin to be dumped to ground rather than to your multimeter. The freestanding wire at the pin 6 and resistor node will be connected to the input probe of your multimeter. An additional free wire can be connected to ground for the ground connector on your multimeter. At this point your circuit should like Figure 7.
+-->
+4. For the output pin of the AD623, connect a freestanding wire. The free male end of the wire will connect to the input terminal of your multimeter. The mini grabber cables will work well for this connection. At this point, your circuit should look like Figure 7.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/photoncirc_prethermo.jpg">                                   
 </p>
