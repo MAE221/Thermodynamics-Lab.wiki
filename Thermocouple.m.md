@@ -1,10 +1,15 @@
-```
+clear all
+close all
+clc
+
 % Enter your photon name
 
-name = 'PHOTON_NAME';
+name = 'NAME';
+
 % Enter the unique access token for your Photon
 
-atoken = 'ACCESS_TOKEN';
+atoken = 'TOKEN';
+
 % Enter the port your Photon is connected to. If you have trouble with
 % this, leave it blank and the Photon will connect via the Cloud (though
 % much slower than the port)
@@ -14,13 +19,34 @@ port = 'PORT';
 g = Photon(name, atoken, port);
 
 %% YOUR CODE HERE
-% Write some code to collect data from the amplifier using the analogRead(Port) command.
-% You probably want to loop the command at least 5 times and average those values to be more accurate.
-% Then convert the voltage from the amplifier to the voltage outputted by the thermocouple
-% using the equation for gain. Then use the function volt2temp(voltage) to find the 
-% temperature in Celsius.
 
+numTestTemps=3; %Number of tested temperatures
+numTests=10; %Number of tests per temperature
+tempVolts=zeros(numTests,numTestTemps); %initializing the matrix
 
+for I=1:numTestTemps
+    for i=1:numTests
+        tempVolts(i,I)=g.analogRead('A4');
+        %Output will be formatted as a matrix. You can look at the values
+        %in the Matlab Workspace. Each column is for a different
+        %temperature case and each row represents a different measurement 
+    end
+    disp('Code is paused. Press enter when you are ready to continue. You should wait a few minutes in between temperature cases.');
+    pause;
+end
+
+%%
+resistor=675;
+gain=(1+100e3/resistor);
+tempVoltsAvg=mean(tempVolts,1); %Taking the average of all the rows in the same column
+tempVoltsCorr=tempVoltsAvg/gain; %Correcting the raw voltage for the gain of the system
+dialTemps=([0,0,0]-32)*(5/9); %fahrenheit to celsius
+%Useful place to store dial temp information
+tempPhoton=zeros(1,numTestTemps);%Initializing matrix
+for I=1:numTestTemps
+        tempPhoton(I)=volt2temp(tempVoltsCorr(I)*1000);
+        %Converting gain-compensated raw voltage data into temperature
+end
 %% OUR CODE
 
 % For this function, give it an input voltage ranging from 0-9.288mV and it
@@ -53,4 +79,3 @@ temperature = T0 + ((v-v0)*(p1+(v-v0)*(p2+(v-v0)*(p3+p4*(v-v0)))))/(1+(v-v0)*(q1
 
 return;
 end
-```
