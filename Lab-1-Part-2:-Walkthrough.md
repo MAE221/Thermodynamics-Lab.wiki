@@ -92,7 +92,7 @@ You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/b
 5. Select both blue wires that were cut from the middle of the thermocouple wire. The exposed blue wire that is closest to the active junction will be plugged into the active junction pin of the AD623 (pin 3) and the exposed blue wire that is closest to the cold junction will be plugged into the cold junction pin of the AD623 (pin 2). The blue wire may be pretty thin and you may have trouble connecting it to your breadboard. You can try using your mini grabber cables and some wires to ensure a secure connection.
 6. Connect the free wires that were connected to ground and the output pin of the AD623 (pin 6) to the appropriate connections on the multimeter. Your circuit for the multimeter measurements is complete. You can use Figure 8 as a reference.
 <p align="center">
-   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Multimeter.png">                                   
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Multimeter_v2.png">                                   
 </p>
 <p align="center">
    <b>Figure 8: Photon circuit diagram for connecting to multimeter.</b>   
@@ -129,7 +129,7 @@ https://render.githubusercontent.com/render/math?math=V_{out} = (1 %2B \frac{100
 </p>
 6. At this point, if you have recorded the approximately correct voltages outlined in the previous steps, you are ready to take measurements with your Photon. Turn off your Photon and multimeter and disconnect the multimeter from your circuit. You can now take the free wire that was connected to the live terminal (the red one) on your multimeter and connect it to an analog pin on your Photon. The free wire that was connected to the ground terminal of your multimeter can be removed. You can use the diagram in Figure 11 as a reference.
 <p align="center">
-   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Photon.png">                                   
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermoLab_Photon_v2.png">                                   
 </p>
 <p align="center">
    <b>Figure 11: Photon circuit diagram for connecting to an analog pin on the Photon.</b>   
