@@ -51,7 +51,10 @@ end
 
 %% YOUR CODE HERE
 %Write some codes for creating the plots needed for Exercise 2 of the worksheet.
-%You will need to plot the calibration curve, the curves for the maximum and minimum range of its error, and a scatter plot of the table calibrated data. All of it must be on the same plot. Don't forget to include a legend, title, axis labels, and appropriate units.
+%You will need to plot the calibration curve, the curves for the maximum and 
+%minimum range of its error, and a scatter plot of the table calibrated data. 
+%All of it must be on the same plot. Don't forget to include 
+%a legend, title, axis labels, and appropriate units.
 
 %% FUNCTION CODE
 
