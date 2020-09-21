@@ -48,7 +48,7 @@ end
 
 % The measured data is saved in Pressure.    
 disp('The measurement results are (unit: Pa):')
-disp(abs(Pressure))    
+disp(Pressure)   
 
 plot(1:Run_No, Pressure, 'ro')
 xlabel('Runs', 'Fontsize',16)
