@@ -9,6 +9,9 @@ atoken = 'Access Token';
 port = 'Port';
 % Change it to the analog pin connected to the sensor output (A0 to A5)
 read_pin = 'A5';      
+% change the value here to the resistance you are using.
+Resistance_1 = 1000;
+Resistance_2 = 1000;
 
 
 vIn = 4.8;
@@ -17,9 +20,6 @@ pMin = -34473.8;
 
 g = Photon(name, atoken, port);
 
-% % change the value here to the resistance you are using.
-Resistance_1 = 1000;
-Resistance_2 = 1000;
 Pressure_atmosphere = 101325; %Pa, or 14.696 psi
 
 
