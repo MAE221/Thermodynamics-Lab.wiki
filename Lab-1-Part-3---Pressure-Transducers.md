@@ -107,7 +107,7 @@ Since the Photon can only measure a max of 3.3V, you will have to construct a vo
     <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/photon_pressure.jpg"> 
 </p>
 <p align="center">
-   <b>Figure 5 Use photon to measure the pressure</b> 
+   <b>Figure 6 Use photon to measure the pressure</b> 
 </p>
 
 
