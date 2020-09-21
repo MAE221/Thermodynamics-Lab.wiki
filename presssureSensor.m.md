@@ -46,7 +46,7 @@ for i = 1:Run_No
 end
 
 % The measured data is saved in Pressure.    
-disp('The measurement results are (unit: psi):')
+disp('The measurement results are (unit: Pa):')
 disp(abs(Pressure))    
 
 plot(1:Run_No, Pressure, 'ro')
