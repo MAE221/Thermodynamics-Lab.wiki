@@ -6,6 +6,7 @@
 * Understand a U Tube Manometer
 * Explore the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with your lungs
 * Record max MIP and MEP using your Photon
+* Finish the [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/work%20sheet%203.docx)
 
 ## Introduction
 
