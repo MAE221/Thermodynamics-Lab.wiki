@@ -91,6 +91,12 @@ Since the Photon can only measure a max of 3.3V, you will have to construct a vo
 <p align="center">
    <b>Figure 4 Use multimeter to measure the pressure</b> 
 </p>
+<p align="center">
+    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/circuit.jpg"> 
+</p>
+<p align="center">
+   <b>Figure 5 Use multimeter to measure the pressure (2)</b> 
+</p>
 
 ### Using Photon To Measure the Pressure
 
