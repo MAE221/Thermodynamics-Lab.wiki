@@ -1,12 +1,14 @@
-```
 % Enter your photon name
-name = 'PHOTON_NAME';
+name = 'Photon Name';
 % Enter the unique access token for your Photon
-atoken = 'ACCESS_TOKEN';
+atoken = 'Access Token';
 % Enter the port your Photon is connected to. If you have trouble with
 % this, leave it blank and the Photon will connect via the Cloud (though
 % much slower than the port)
-port = 'PORT';
+port = 'Port';
+% Change it to the analog pin connected to the sensor output (A0 to A5)
+read_pin = 'A5';      
+
 
 vIn = 4.8;
 pMax = 34473.8;
@@ -14,17 +16,43 @@ pMin = -34473.8;
 
 g = Photon(name, atoken, port);
 
-%% YOUR CODE HERE
-% Write a code that will use analogRead to measure the voltage outputted by the 
-% voltage divider. You probably want to take multiple data points. Afterward, convert
-% the voltages from the voltage divider to the voltage outputted by the pressure sensor
-% using the voltage divider equation. Then plug those voltages into the transferFunction
-% function built into this code.
+% % change the value here to the resistance you are using.
+Resistance_1 = 1000;
+Resistance_2 = 1000;
+Pressure_atmosphere = 101325; %Pa, or 14.696 psi
 
-% Note: create variable vOut. vOut should be the voltages outputted by the
-% pressure sensor.
 
-pressureApp = transferFunction(vIn, vOut, pMin, pMax);
+Run_No = 5;
+Pressure = zeros(1,Run_No);
+
+for i = 1:Run_No
+    
+    disp('Please exhale (or inhale)')  
+    pause(1)
+    
+    v_Read = g.analogRead(read_pin);
+    vOut = v_Read/Resistance_2 * (Resistance_1 + Resistance_2);
+    
+    pressureApp = transferFunction(vIn, vOut, pMin, pMax);
+    Pressure(i) = pressureApp;
+    
+    if i < Run_No
+        disp('Finish reading signals, prepare for next run')
+        pause(3)
+    else
+        disp('Finish reading signals')
+    
+    end
+end
+
+% The measured data is saved in Pressure.    
+disp('The measurement results are (unit: psi):')
+disp(abs(Pressure))    
+
+plot(1:Run_No, Pressure, 'ro')
+xlabel('Runs', 'Fontsize',16)
+ylabel('Pressure', 'Fontsize',16)
+
 
 %% OUR CODE
 
