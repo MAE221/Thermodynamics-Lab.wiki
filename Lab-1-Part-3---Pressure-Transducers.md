@@ -52,7 +52,7 @@ Connect the tubing provided to the top port.
 
 **NOTE**: The output type is analog.
 
-Exhale into the tube to measure your maximum expiratory pressure (MEP). Inhale to measure your maximum inspiratory pressure (MIP). Record the output voltages using your multimeter. Measure at least 5.
+Exhale into the tube to measure your maximum expiratory pressure (MEP). Inhale to measure your maximum inspiratory pressure (MIP). Record the output voltages using your multimeter. Measure at least 5 times.
 
 <p align="center">
   <img width="70%" height="70%" src="
