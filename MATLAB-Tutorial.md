@@ -8,7 +8,9 @@ The example script can be used as a template for making figures like this:
 </p>
 and for printing output like this: 
 
-```Printing an integer: 6
+```
+Printing an integer: 6
 Printing 8 decimal places:       6.28318531
 Printing in scientific notation: 6.283185E+00
-Printing as a string: 6.2832```
+Printing as a string: 6.2832
+```
