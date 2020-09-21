@@ -42,8 +42,7 @@ Insert the pressure sensor into the breadboard. Wire it up according to Figure 2
 Connect the tubing provided to the bottom port. Important: This is a differential (+/- 5psi) sensor meaning it compares one port to the other. If both ports are at the same pressure the output voltage should be nominally half the supply voltage (in this case 4.8 volts). + 5psi = 4.8 volts and – 5psi = 0 volts. Exhale into the tube to measure your Maximum Expiratory Pressure (MEP). Inhale to measure your Maximum Inspiratory Pressure (MIP). Record the output voltages using your multimeter. Measure at least 5 intermediate pressures as well. 
 
 <p align="center">
-    <img width="100%" height="100%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/new%20pressure%20sensor.PNG"> 
-   <img width="100%" height="100%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/pin%20layout%20table.PNG"> 
+    <img width="100%" height="100%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/pins.png"> 
 </p>
 <p align="center">
    <b>Figure 2</b> 
@@ -86,7 +85,7 @@ Pin 2 of the sensor connects to the 4.8 volt supply of your Photon (pin labeled 
 
 4. Note that the output voltage is an analog signal. So connect pin 2 with the Vin from photon (5V); connect pin 4 with the GND from photon; pin 3 outputs the voltage signal based on the pressure input into the sensor which you are going to measure. So connect pin 3 with the red probe of the multimeter (mAVΩ). You also need to connect the black probe of the multimeter (COM) to the GND from photon as well. Don't connect pin 1 to anything. Put a 10KΩ resistor between pin 3 and GND to protect the circuit. Now the multimeter should display the voltage output by the pressure sensor.
 <p align="center">
-    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/multimeter_pressure.jpg"> 
+    <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/multimeter_pressure.jpg"> 
 </p>
 <p align="center">
    <b>Figure 4 Use multimeter to measure the pressure</b> 
@@ -104,7 +103,7 @@ Pin 2 of the sensor connects to the 4.8 volt supply of your Photon (pin labeled 
 
 2. Now connect pin 3 with to one of the resistors, say R1. Connect R1 and R2. Then connect R2 with the GND. You need to measure the voltage on R2, so connect the junction of R1 and R2 with an analog pin from photon. In this way, you can sample the voltage signal and use MATLAB to process the data.
 <p align="center">
-    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/photon_pressure.jpg"> 
+    <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part3/photon_pressure.jpg"> 
 </p>
 <p align="center">
    <b>Figure 6 Use photon to measure the pressure</b> 
