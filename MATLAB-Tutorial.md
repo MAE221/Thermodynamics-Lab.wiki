@@ -1,4 +1,4 @@
-The script [matlab_examples.m](https://github.com/MAE221/Thermodynamics-Lab/Matlab/matlab_examples.m) demonstrates how to perform common commands in MATLAB.  
+The script [matlab_examples.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Matlab/matlab_examples.m) demonstrates how to perform common commands in MATLAB.  
 For additional options and usage on any function, type ```help <function>``` in the Command Window.  
 The full documentation of all MATLAB syntax and built-in functions is available at [MathWorks](https://www.mathworks.com/help/matlab/).
 
