@@ -36,12 +36,10 @@ https://render.githubusercontent.com/render/math?math=P_d = \rho gh">
 
 ## Setting up a Pressure Sensor
 
-For the purposes of this lab, we are using a Honeywell SSCSNBN005PDAC5 pressure sensor. The name tells us a lot about the type of pressure sensor we are using. SSC means that the pressure sensor is standard accuracy, compensated/amplified. The S tells us that it is a single inline pin sensor. The NB tells us that it is a specific type of sensor with two ports. The N tells us that it only operates using dry gases (meaning you should probably not get any water into the sensor). The 005PD tells us that the differential pressure range for the sensor is ±5 psi (±34473.8 Pa). The AC tells us that it outputs an analog signal using a specific transfer function. The 5 tells us that it works with 5V. For the purposes of this experiment, it's also good to know that the accuracy of this sensor is ±2%. For more information regarding this pressure sensor and other pressure sensors, check out the [datasheet](https://www.mouser.com/datasheet/2/187/honeywell-sensing-trustability-ssc-series-standard-1095240.pdf)for this sensor.
+For the purposes of this lab, we are using a Honeywell SSCSNBN005PDAC5 pressure sensor. The name tells us a lot about the type of pressure sensor we are using. SSC means that the pressure sensor is standard accuracy, compensated/amplified. The S tells us that it is a single inline pin sensor. The NB tells us that it is a specific type of sensor with two ports. The N tells us that it only operates using dry gases (meaning you should probably not get any water into the sensor). The 005PD tells us that the differential pressure range for the sensor is ±5 psi (±34473.8 Pa). The AC tells us that it outputs an analog signal using a specific transfer function. The 5 tells us that it works with 5V. For the purposes of this experiment, it's also good to know that the accuracy of this sensor is ±2%. For more information regarding this pressure sensor and other pressure sensors, check out the [datasheet](https://www.mouser.com/datasheet/2/187/honeywell-sensing-trustability-ssc-series-standard-1095240.pdf) for this sensor.
 
 Insert the pressure sensor into the breadboard. Wire it up according to Figure 2.
-Connect the tubing provided to the top port. 
-
-**NOTE**: This is a differential (± 5psi) sensor meaning it compares one port to the other. If both ports are at the same pressure the output voltage should be nominally half the supply voltage (in this case 5 volts). + 5psi = 5 volts and – 5psi = 0 volts.
+Connect the tubing provided to the bottom port. Important: This is a differential (+/- 5psi) sensor meaning it compares one port to the other. If both ports are at the same pressure the output voltage should be nominally half the supply voltage (in this case 4.8 volts). + 5psi = 4.8 volts and – 5psi = 0 volts. Exhale into the tube to measure your Maximum Expiratory Pressure (MEP). Inhale to measure your Maximum Inspiratory Pressure (MIP). Record the output voltages using your multimeter. Measure at least 5 intermediate pressures as well. 
 
 <p align="center">
     <img width="100%" height="100%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/new%20pressure%20sensor.PNG"> 
@@ -67,7 +65,8 @@ https://render.githubusercontent.com/render/math?math=P_{app} = P_{min} %2B \fra
 
 ## Use your Photon to Measure Pressure
 
-Since the Photon can only measure a max of 3.3V, you will have to construct a voltage divider to take the 5V output from the pressure sensor down to 3V. Refer to Lab 1 Part 1 manual's section regarding voltage dividers. It’s a good idea not to use resistors smaller than 1kΩ. The output for the pressure sensor connects to R1. The junction of R1 and R2 connects to analog input port of your Photon. Don’t forget to connect the other side of R2 to Ground. Create a program using [pressureSensor.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/presssureSensor.m) that takes in the voltage and converts it to the correct voltage using the voltage divider equation. We have provided you a function to help you convert this voltage into pressure. How does the data you took by hand compare with the Photon data? Does the calibration curve look weird or different than what you expected? Why? (Hint: look at y-intercept)
+Pin 2 of the sensor connects to the 4.8 volt supply of your Photon (pin labeled VIN). Pin 4 of the sensor connects to Ground. The output from the pressure sensor (pin 3) is ranging from 0-4.8V, but the photon only measures up to 3.3V. So build a voltage divider using two resistors (with resistance no smaller than 1kΩ). Connect the junction of the two resistors to AI0 of your Photon.  Run the program [pressureSensor.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/presssureSensor.m) and plot the data. How does the data you took by hand compare with the Photon data? 
+
 
 ## Notes on Constructing the Circuit
 
