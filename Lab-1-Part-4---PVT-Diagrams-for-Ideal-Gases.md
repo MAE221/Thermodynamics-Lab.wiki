@@ -1,8 +1,8 @@
 # Objectives
 
 * Understand the relationship between Pressure, Volume and Temperature for ideal gases
-* Record and plot PVT data using your Photon (template MATLAB script)
-* Complete this worksheet
+* Record and plot PVT data using your Photon (template MATLAB script: [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m))
+* Complete this [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx)
 
 # Introduction
 
