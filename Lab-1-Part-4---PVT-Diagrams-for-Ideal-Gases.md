@@ -166,7 +166,21 @@ Remember to connect the +5 and GND of both dividers as shown in Figure 2.
 
 # The Experiment
 
-At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor.
+<p align="center">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab1Part4_circuit_1.jpg" alt="PVT_circuit_1">
+</p>
+<p align="center">
+  <b>Figure 4: PVT Circuit (1)</b>
+</p>
+
+<p align="center">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab1Part4_circuit_2.jpg" alt="PVT_circuit_2">
+</p>
+<p align="center">
+  <b>Figure 5: PVT Circuit (2)</b>
+</p>
+
+At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor, as shown in Figures 4 and 5.
 Make sure the cap is pressed firmly on the syringe. 
 
 Holding the cap in one hand, compress the plunger to the 60mL position. If the cap pops off just reinstall it firmly on the syringe. 
