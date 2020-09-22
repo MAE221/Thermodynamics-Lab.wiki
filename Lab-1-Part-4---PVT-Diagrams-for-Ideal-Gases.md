@@ -114,8 +114,11 @@ Your kit contains a 150 mL syringe and a cap. The combined volume is approximate
 Construct a circuit using the [ASDXRRX015PDAA5](http://www.farnell.com/datasheets/1765461.pdf) pressure sensor, following the analog output in Figure 1. Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. Pin 3 is the output of the pressure sensor and connects to analog input AI0 on the Photon.  
 
 Move the plunger of the syringe to the 150mL position. 
-
 Use the 1/16" inner-diameter tube to connect the top port (port 1) of the pressure sensor to the cap on the syringe. 
+
+As noted in the datasheet, this pressure sensor has the same transfer function as the one from [Lab 1 Part 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers) (see Equation 2). 
+However, the pressure range for this sensor is ±15 psi. 
+The accuracy of this sensor is ±2%. 
 
 # Measuring Temperature
 
