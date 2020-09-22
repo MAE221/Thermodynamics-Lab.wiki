@@ -1,7 +1,8 @@
 # Objectives
 
-* Understand the relationship between Pressure, Volume and Temperature for at least 5 different changes in Volume
-* Record and plot PVT data using your Photon
+* Understand the relationship between Pressure, Volume and Temperature for ideal gases
+* Record and plot PVT data using your Photon (template MATLAB script)
+* Complete this worksheet
 
 # Introduction
 
