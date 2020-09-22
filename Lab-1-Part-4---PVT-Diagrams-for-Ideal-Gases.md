@@ -127,6 +127,11 @@ Part 1 is changing the single voltage supply from the Photon to a dual supply us
 Part 2 is wiring the amplifier using the [AD623](https://www.analog.com/media/en/technical-documentation/data-sheets/ad623.pdf), which is the same op-amp we used in [Lab 1 Part 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples). 
 Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
 
+A thermistor is just a resistor whose resistance is dependent on temperature (more dependent than standard resistors). 
+The thermistor we are using is RL0503-5820-97-MS. 
+This [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/NTC_Type_MS_Datasheet.pdf) states the accuracy is ±1C at 25C, and we can assume this accuracy for the range of temperatures we will be measuring. 
+The relation between resistance and temperature is detailed in this [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/TempResistanceCurvesGuide.pdf), but this function is already provided for you in the MATLAB script. 
+
 <p align="center">
   <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/temperature_circuit.png" alt="temperature_circuit">
 </p>
