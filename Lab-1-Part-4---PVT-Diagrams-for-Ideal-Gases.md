@@ -166,6 +166,18 @@ Remember to connect the +5 and GND of both dividers as shown in Figure 2.
 
 # The Experiment
 
+At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor, as shown in Figures 4 and 5.
+
+Edit this MATLAB script to record the increase in pressure and temperature with your Photon. 
+Take measurements for at least 5 volumes between 150mL and 60mL. 
+This is the data you need to complete the worksheet. 
+
+### Tip
+
+Make sure the cap is pressed firmly on the syringe, and hold the cap in one hand while compressing the plunger. 
+If the cap pops off just reinstall it firmly on the syringe. 
+To readjust the plunger disconnect the tube from the pressure sensor first, then reconnect it for your next data point. 
+
 <p align="center">
   <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab1Part4_circuit_1.jpg" alt="PVT_circuit_1">
 </p>
@@ -179,12 +191,3 @@ Remember to connect the +5 and GND of both dividers as shown in Figure 2.
 <p align="center">
   <b>Figure 5: PVT Circuit (2)</b>
 </p>
-
-At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor, as shown in Figures 4 and 5.
-Make sure the cap is pressed firmly on the syringe. 
-
-Holding the cap in one hand, compress the plunger to the 60mL position. If the cap pops off just reinstall it firmly on the syringe. 
-
-To readjust the plunger disconnect the tube from the pressure sensor first then reconnect it for your next data point. 
-
-Your Photon should record the increase in pressure and temperature. Do this for at least 3 positions between 150mL and 60mL. 
