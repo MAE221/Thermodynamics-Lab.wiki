@@ -117,8 +117,7 @@ Move the plunger of the syringe to the 150mL position.
 Use the 1/16" inner-diameter tube to connect the top port (port 1) of the pressure sensor to the cap on the syringe. 
 
 As noted in the datasheet, this pressure sensor has the same transfer function as the one from [Lab 1 Part 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers) (see Equation 2). 
-However, the pressure range for this sensor is ±15 psi. 
-The accuracy of this sensor is ±2%. 
+However, the pressure range for this sensor is ±15 psi and the accuracy is ±2%. 
 
 # Measuring Temperature
 
