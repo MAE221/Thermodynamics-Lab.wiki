@@ -121,7 +121,11 @@ However, the pressure range for this sensor is ±15 psi and the accuracy is ±2%
 
 # Measuring Temperature
 
-Construct the circuit in Figure 2. This circuit has 3 parts. Part 1 is changing the single voltage supply from the Photon to a duel supply using the ICL7660. Part 2 is wiring the amplifier using the AD623. Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
+Construct the circuit in Figure 2. 
+This circuit has 3 parts. 
+Part 1 is changing the single voltage supply from the Photon to a dual supply using the [ICL7660](https://datasheets.maximintegrated.com/en/ds/ICL7660-MAX1044.pdf). 
+Part 2 is wiring the amplifier using the [AD623](https://www.analog.com/media/en/technical-documentation/data-sheets/ad623.pdf), which is the same op-amp we used in [Lab 1 Part 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples). 
+Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
 
 <p align="center">
   <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/temperature_circuit.png" alt="temperature_circuit">
