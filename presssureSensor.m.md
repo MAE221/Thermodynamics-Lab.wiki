@@ -1,4 +1,6 @@
 ```
+clear all
+
 % Enter your photon name
 name = 'Photon Name';
 % Enter the unique access token for your Photon
@@ -29,7 +31,7 @@ Pressure = zeros(1,Run_No);
 for i = 1:Run_No
     
     disp('Please exhale (or inhale)')  
-    pause(1)
+    pause(2)
     
     v_Read = g.analogRead(read_pin);
     vOut = v_Read/Resistance_2 * (Resistance_1 + Resistance_2);
@@ -38,8 +40,8 @@ for i = 1:Run_No
     Pressure(i) = pressureApp;
     
     if i < Run_No
-        disp('Finish reading signals, prepare for next run')
-        pause(3)
+        disp('Finish reading signals, prepare for next run in 10 sec')
+        pause(10)
     else
         disp('Finish reading signals')
     
