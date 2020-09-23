@@ -84,6 +84,34 @@ void setup() {
     }
     // expose functions
     expose();
+    pinMode(A0, OUTPUT);
+    analogWrite(A0, 0);
+    pinMode(A1, OUTPUT);
+    analogWrite(A1, 0);
+    pinMode(A2, OUTPUT);
+    analogWrite(A2, 0);
+    pinMode(A3, OUTPUT);
+    analogWrite(A3, 0);
+    pinMode(A4, OUTPUT);
+    analogWrite(A4, 0);
+    pinMode(A5, OUTPUT);
+    analogWrite(A5, 0);
+    pinMode(D0, OUTPUT);
+    digitalWrite(D0,0);
+    pinMode(D1, OUTPUT);
+    digitalWrite(D1,0);
+    pinMode(D2, OUTPUT);
+    digitalWrite(D2,0);
+    pinMode(D3, OUTPUT);
+    digitalWrite(D3,0);
+    pinMode(D4, OUTPUT);
+    digitalWrite(D4,0);
+    pinMode(D5, OUTPUT);
+    digitalWrite(D5,0);
+    pinMode(D6, OUTPUT);
+    digitalWrite(D6,0);
+    pinMode(D7, OUTPUT);
+    digitalWrite(D7,0);
 }
 
 void loop() {
@@ -431,6 +459,7 @@ int getStr(String& str, int len) {
         String p1 = pin.substring(t3+1);
         int val = p1.toInt();
         //pinMode(p,OUTPUT);
+        
 
         readVar[p] = 0;
 
