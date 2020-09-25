@@ -184,6 +184,8 @@ Edit [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/L
 Take measurements for at least 5 volumes between 150mL and 60mL. 
 This is the data you need to complete the [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx). 
 
+If you need help with the uncertainty calculations, you can reference the error analysis section of the [Technical Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines). 
+
 ### Tip
 
 Make sure the cap is pressed firmly on the syringe, and hold the cap in one hand while compressing the plunger. 
