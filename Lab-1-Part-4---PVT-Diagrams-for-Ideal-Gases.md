@@ -6,9 +6,12 @@
 
 # Introduction
 
-In this experiment, you will use a syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. The temperature is measured by a thermistor built into the base of the syringe whose response time is approximately half a second. The pressure is measured using a pressure transducer. 
+In this experiment, you will use a syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. 
+The temperature is measured by a thermistor built into the base of the syringe whose response time is approximately half a second. 
+The pressure is measured using a pressure transducer. 
 
-The Ideal Gas Law describes the equation of state for ideal gases; it relates the state variables of pressure, temperature and volume to one another. The Ideal gas equation can be written in terms of moles as: 
+The Ideal Gas Law describes the equation of state for ideal gases; it relates the state variables of pressure, temperature and volume to one another. 
+The Ideal gas equation can be written in terms of moles as: 
 
 <p align="center">
   <img width="25%" height="25%" src="
@@ -25,7 +28,8 @@ where <br/>
 <img src="https://render.githubusercontent.com/render/math?math=\overline{R}=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=T=\text{absolute temperature}\hspace{3mm}[K]"><br/>
 
-It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. Equation 2 shows the ideal gas law in terms of mass: 
+It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. 
+Equation 2 shows the ideal gas law in terms of mass: 
 
 <p align="center">
   <img width="25%" height="25%" src="
@@ -100,7 +104,10 @@ This is a good approximation for most gases under moderate pressure and temperat
 
 # Setting up the Electronics for the PVT Apparatus
 
-Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). The pipe fitting connects to a pressure sensor. You will be using a +/- 15 psi sensor shown in Figure 1.
+Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. 
+The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). 
+The pipe fitting connects to a pressure sensor. 
+You will be using a +/- 15 psi sensor shown in Figure 1.
 
 <p align="center">
   <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/pressure_sensor.png" alt="pressure_sensor">
@@ -111,7 +118,9 @@ Your kit contains a 150 mL syringe and a cap. The combined volume is approximate
 
 # Measuring Pressure
 
-Construct a circuit using the [ASDXRRX015PDAA5](http://www.farnell.com/datasheets/1765461.pdf) pressure sensor, following the analog output in Figure 1. Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. Pin 3 is the output of the pressure sensor and connects to analog input AI0 on the Photon.  
+Construct a circuit using the [ASDXRRX015PDAA5](http://www.farnell.com/datasheets/1765461.pdf) pressure sensor, following the analog output in Figure 1. 
+Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. 
+Pin 3 is the output of the pressure sensor and connects to analog input A0 on the Photon.  
 
 Move the plunger of the syringe to the 150mL position. 
 Use the 1/16" inner-diameter tube to connect the top port (port 1) of the pressure sensor to the cap on the syringe. 
@@ -141,19 +150,25 @@ The relation between resistance and temperature is detailed in this [datasheet](
 
 ## Notes on constructing the circuit
 
-You may want to use one breadboard for the Photon and pressure sensor and the other for the circuit in Figure 2. The breadboards should snap together. 
+You may want to use one breadboard for the Photon and pressure sensor and the other for the circuit in Figure 2. 
+The breadboards should snap together. 
 
 ### Part 1
 
-C1 and C2  are electrolytic capacitors so polarization is important. Notice that C1 positive leg connects to pin 2 and the other leg connects to pin 4. C2 positive leg connects to GND and the other leg connects to pin 5. The GND leg of the capacitor has the light color strip. 
+C1 and C2  are electrolytic capacitors so polarization is important. 
+Notice that C1 positive leg (longer) connects to pin 2 and the negative leg (shorter) connects to pin 4. 
+C2 positive leg (longer) connects to GND and the negative leg (shorter) connects to pin 5. 
+The negative/GND leg of the capacitor has the light color strip. 
 
 The +/- 5 volt output are pins 8 and 5 respectively. 
 
 ### Part 2
 
-Connect the + and - output of the ICL7660 pins 8 and 5 to the + and – input pins 7 and 4 on the AD623. This is the power for the amplifier. 
+Connect the + and - output of the ICL7660 pins 8 and 5 to the + and – input pins 7 and 4 on the AD623. 
+This is the power for the amplifier. 
 
-Rg is the gain resistor 4.7kΩ (yellow-pink-red). Connect it from pin 1 to 8.
+Rg is the gain resistor 4.7kΩ (yellow-pink-red). 
+Connect it from pin 1 to 8.
 
 Ground (GND) pin 5. 
 
@@ -163,7 +178,11 @@ Pins 2 and 3 are the signals to be compared and the difference amplified.
 
 ### Part 3
 
-Construct 2 voltage dividers. The first divider will be the thermistor as R1 and a 10kΩ resistor as R2 (brown-black-orange). The junction of these two components connects to pin 2 of the AD623. The second divider acts as a reference. Connect the junction of these two resistors to pin 3 of the AD623. 
+Construct 2 voltage dividers. 
+The first divider will be the thermistor as R1 and a 10kΩ resistor as R2 (brown-black-orange). 
+The junction of these two components connects to pin 2 of the AD623. 
+The second divider acts as a reference. 
+Connect the junction of these two resistors to pin 3 of the AD623. 
 
 Remember to connect the +5 and GND of both dividers as shown in Figure 2. 
 
