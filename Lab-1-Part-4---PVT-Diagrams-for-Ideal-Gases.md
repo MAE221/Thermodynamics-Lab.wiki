@@ -16,7 +16,6 @@
 * 10 kΩ resistors (x3)
 * 4.7 kΩ resistor (or similar value)
 * wires
-* strong muscles
 
 # Introduction
 
