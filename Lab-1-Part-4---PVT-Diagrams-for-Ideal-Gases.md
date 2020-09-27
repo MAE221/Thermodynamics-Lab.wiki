@@ -4,6 +4,20 @@
 * Record and plot PVT data using your Photon (template MATLAB script: [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m))
 * Complete this [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx)
 
+# Materials
+
+* Breadboards (x2 recommended)
+* Photon
+* 150 mL syringe with thermistor
+* 015PDAA5 pressure sensor
+* ICL7660 voltage convertor
+* AD623 operational amplifier
+* 10 uF capacitors (x2)
+* 10 kΩ resistors (x3)
+* 4.7 kΩ resistor (or similar value)
+* wires
+* strong muscles
+
 # Introduction
 
 In this experiment, you will use a syringe to take simultaneous measurements of the temperature and pressure of a gas (air) as it is compressed. 
