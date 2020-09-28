@@ -215,7 +215,9 @@ At this point you should have the thermistor connected to the temperature measur
 Edit [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m) to record the increase in pressure and temperature with your Photon. 
 If you need help with coding in MATLAB, refer to the [MATLAB Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Tutorial). 
 
-Take measurements for at least 5 volumes between 150mL and 60mL. 
+Take at least 4 measurements over a range of volumes (we recommend 180, 160, 140, 120 mL). 
+Note that the cap adds 30 mL to the reading on the syringe. 
+The uncertainty in the volume measurement is half of the smallest increment marking (±2.5 mL). 
 This is the data you need to complete the [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx). 
 
 If you need help with the uncertainty calculations, you can reference the error analysis section of the [Technical Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines). 
