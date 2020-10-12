@@ -26,7 +26,7 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
 3. At the cathode, hydrogen ions combine with electrons from the circuit to form H<sub>2</sub>.
 
 <p align="center">
-   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/electrolysis.png">                                   
+   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/electrolysis.png">                                   
 </p>
 <p align="center">
    <b>Figure 1: Electrolysis Process</b>   
