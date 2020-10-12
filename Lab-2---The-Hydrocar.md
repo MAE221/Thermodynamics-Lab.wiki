@@ -25,7 +25,7 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
 1. H<sub>2</sub>O reacts at the anode to form O<sub>2</sub>, H<sup>+</sup> (hydrogen ions), and electrons. 
 2. The presence of a potential difference allows for electrons to flow through the circuit and only hydrogen ions flow through the membrane to the cathode.
 3. At the cathode, hydrogen ions combine with electrons from the circuit to form H<sub>2</sub>.
-There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
+\\There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
 and a reaction that occurs at the cathode: 4H<sup>+</sup>+4e<sup>-</sup>->2H<sub>2</sub>
 
 The net reaction from the electrolysis process can be summarized as: 2H<sub>2</sub>O->2H<sub>2</sub>+O<sub>2</sub>
