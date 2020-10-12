@@ -19,7 +19,7 @@ In your hydrocar kit, there will be a short instructional booklet. Please follow
 
 The PV cell provided for this lab is responsible for converting light energy into electrical energy.
 
-## Electrolysis
+## Electrolysis: Electrical Energy to Chemical Energy
 The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 1. The steps are as follows:
 1. H<sub>2</sub>O reacts at the anode to form O<sub>2</sub>, H<sup>+</sup> (hydrogen ions), and electrons. 
 2. The presence of a potential difference allows for electrons to flow through the circuit and only hydrogen ions flow through the membrane to the cathode.
@@ -36,10 +36,19 @@ When the solar panel is connected to the fuel cell as explained in the instructi
 
 # Measuring the Electrical Energy consumed for Electrolysis
 
-In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. Students should also used their multimeter to measure the current going through the fuel cell circuit. Current measurements cannot be made using the Photon, so students will need to record current measurements at the same time they take voltage measurements with the Photon. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage and current in the circuit. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule, shown in Equation.
+In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. Students should also used their multimeter to measure the current going through the fuel cell circuit. Current measurements cannot be made using the Photon, so students will need to record current measurements using their multimeter at the same time they take voltage measurements with the Photon. A model circuit diagram of the setup can be found in Figure . Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage and current in the circuit. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule, shown in Equation.
 
 
 dsadsadsadsa$\int_{a}^{b} f(x) \,dx,$hgfdgfdgfdsdfd
+
+# Fuel Cell: Chemical Energy to Electrical Energy
+
+With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 2. The steps of the fuel cell reaction are: 
+1. Hydrogen gas is supplied at the anode of the circuit and reacts with a catalyst at the anode. The reaction between the hydrogen gas and the catalyst separates the hydrogen gas into hydrogen ions and electrons. 
+2. Electrons flow from the anode to the cathode. 
+3. Hydrogen ions flow through the membrane and combine with the oxygen gas and the electrons to create water molecules.
+
+Fuel cell
 
 ## I-V Curves
 
