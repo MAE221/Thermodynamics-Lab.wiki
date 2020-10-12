@@ -15,7 +15,18 @@ In your hydrocar kit, there will be a short instructional booklet. Please follow
 
 # Measuring Parameters of Hydro car
 
-Add stuff here
+## Solar Panel Efficiency
+
+The PV cell provided for this lab is responsible for converting light energy into electrical energy.
+
+## Electrolysis Efficiency
+
+The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 1. The steps are as follows:
+1. H2) reacts at the anode to form O2, H+ (hydrogen ions), and electrons. 
+2. The presence of a potential difference allows for electrons to flow through the circuit and only hydrogen ions flow through the membrane to the cathode.
+3. At the cathode, hydrogen ions combine with electrons from the circuit to form H2.
+There is reaction that occurs at the anode: 2H<sub>2<\sub>O->)2+4H++4e-
+and a reaction that occurs at the cathode: 4H++4e-->2H2
 
 ## I-V Curves
 
