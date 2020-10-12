@@ -11,7 +11,7 @@ ADD MORE
 
 ## Assembling Vehicles
 
-Follow the instructions provided by the box.
+In your hydrocar kit, there will be a short instructional booklet. Please follow the instructions provided in the booklet to assemble your hydrocar.
 
 # Measuring Parameters of Hydro car
 
