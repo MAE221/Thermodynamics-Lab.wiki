@@ -25,6 +25,13 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
 2. The presence of a potential difference allows for electrons to flow through the circuit and only hydrogen ions flow through the membrane to the cathode.
 3. At the cathode, hydrogen ions combine with electrons from the circuit to form H<sub>2</sub>.
 
+<p align="center">
+   <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/electrolysis.png">                                   
+</p>
+<p align="center">
+   <b>Figure 1: Electrolysis Process</b>   
+</p>
+
 There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
 <br>and a reaction that occurs at the cathode: 4H<sup>+</sup>+4e<sup>-</sup>->2H<sub>2</sub></br>
 
