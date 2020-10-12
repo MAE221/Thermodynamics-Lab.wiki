@@ -56,10 +56,17 @@ dsadsadsadsa$\int_{a}^{b} f(x) \,dx,$hgfdgfdgfdsdfd
 
 # Fuel Cell: Chemical Energy to Electrical Energy
 
-With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 2. The steps of the fuel cell reaction are: 
+With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 3. The steps of the fuel cell reaction are: 
 1. Hydrogen gas is supplied at the anode of the circuit and reacts with a catalyst at the anode. The reaction between the hydrogen gas and the catalyst separates the hydrogen gas into hydrogen ions and electrons. 
 2. Electrons flow from the anode to the cathode. 
 3. Hydrogen ions flow through the membrane and combine with the oxygen gas and the electrons to create water molecules.
+
+<p align="center">
+   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/fuelcell.png">                                   
+</p>
+<p align="center">
+   <b>Figure 3: Fuel Cell Process of converting hydrogen and oxygen gas into water</b>   
+</p>
 
 There is reaction that occurs at the anode: 2H<sub>2</sub>->4e<sup>-</sup>+4H<sup>+</sup>
 <br>and a reaction that occurs at the cathode: O<sub>2</sub>+4e<sup>-</sup>+4H<sup>+</sup>->2H<sub>2</sub>O
