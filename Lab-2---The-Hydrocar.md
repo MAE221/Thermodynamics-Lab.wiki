@@ -71,12 +71,20 @@ With the stored hydrogen and oxygen gas, the fuel cell can now be used to power 
 There is reaction that occurs at the anode: 2H<sub>2</sub>->4e<sup>-</sup>+4H<sup>+</sup>
 <br>and a reaction that occurs at the cathode: O<sub>2</sub>+4e<sup>-</sup>+4H<sup>+</sup>->2H<sub>2</sub>O
 
-The net reaction from the fuel cell process can be summarized as: O2H<sub>2</sub>+O<sub>2</sub>->2H<sub>2</sub>
+The net reaction from the fuel cell process can be summarized as: 2H<sub>2</sub>+O<sub>2</sub>->2H<sub>2</sub>O
 
 The net reaction of the fuel cell is the opposite of the reaction from the electrolysis process. Therefore, the same energy/mol calculation that was made from the electrolysis portion can be used but it is now the negative of that calculation because the reaction was reversed.
 
 # Measuring the Electrical Energy produced by the Fuel Cell
 
+In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, current measurements must be recorded at the same time as voltage measurements so that an accurate depiction of how the electrical power changes with time can be reached. A circuit diagram for how to take these measurements is shown in Figure 4. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
+
+<p align="center">
+   <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_Fuelcell.png">                                   
+</p>
+<p align="center">
+   <b>Figure 4: Circuit diagram for measuring electrical energy produced by the hydrogen fuel cell</b>   
+</p>
 
 ## I-V Curves
 
