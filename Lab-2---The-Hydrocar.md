@@ -62,7 +62,7 @@ With the stored hydrogen and oxygen gas, the fuel cell can now be used to power 
 3. Hydrogen ions flow through the membrane and combine with the oxygen gas and the electrons to create water molecules.
 
 <p align="center">
-   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/fuelcell.png">                                   
+   <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/fuelcell.png">                                   
 </p>
 <p align="center">
    <b>Figure 3: Fuel Cell Process of converting hydrogen and oxygen gas into water</b>   
