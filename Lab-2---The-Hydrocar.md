@@ -28,6 +28,7 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
 There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
 and a reaction that occurs at the cathode: 4H<sup>+</sup>+4e<sup>-</sup>->2H<sub>2</sub>
 
+The net reaction from the electrolysis process can be summarized as: 2H<sub>2</sub>O->2H<sub>2</sub>+O<sub>2</sub>
 ## I-V Curves
 
 ## Efficiency
