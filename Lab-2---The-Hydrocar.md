@@ -40,6 +40,7 @@ In the previous section, the energy required for the endothermic electrolysis re
 
 
 $\int_a^b f(x) \,dx,$
+
 ## I-V Curves
 
 ## Efficiency
