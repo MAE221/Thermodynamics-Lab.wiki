@@ -48,12 +48,8 @@ With the stored hydrogen and oxygen gas, the fuel cell can now be used to power 
 2. Electrons flow from the anode to the cathode. 
 3. Hydrogen ions flow through the membrane and combine with the oxygen gas and the electrons to create water molecules.
 
-At the anode, the reaction is: 2H<sub>2->4H<sup>+</sup>+4e<sup>-</sup>
-
-<br>and at the cathode, the reaction is: O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>->2H<sub>2</sub>O </br>
-
-Fuel cell
-
+There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
+<br>and a reaction that occurs at the cathode: 4H<sup>+</sup>+4e<sup>-</sup>->2H<sub>2</sub></br>
 ## I-V Curves
 
 ## Efficiency
