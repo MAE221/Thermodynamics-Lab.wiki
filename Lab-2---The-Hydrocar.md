@@ -33,6 +33,9 @@ The net reaction from the electrolysis process can be summarized as: 2H<sub>2</s
 
 But how can we use this reaction to measure the efficiency of the electrolysis process? Reactions can be divided into two groups, endothermic (require energy) and exothermic (expel energy). From our understanding of how the hydrocar operates, we can hypothesize that the reaction is endothermic because the fuel cell requires energy from the solar cell to operate. To measure the energy required for this reaction, the bond energies associated with the bonds that are broken/created in the reaction. Broken bonds are exothermic and created bonds are endothermic. Bond energies for some common chemical bonds can be found at this [link](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Bond_Energies).
 
+When the the solar panel is connected to the fuel cell as explained in the instructional booklet, the hydrogen and oxygen gas will displace the water inside the beakers, causing the water level to rise. After the water inside the hydrogen beaker starts to bubble up, disconnect the solar panel from the fuel cell. The total amount of hydrogen and oxygen gas produced during the process is equal to the difference in the water level before and after electrolysis. Use XXXX and XXXX as the densities for hydrogen and oxygen gas, respectively to determine the mass of each produced. Next, use a periodic table to convert from kg to mols for each gas. Add the two quantities together to determine the net number of mols of product produced from this reaction. Use the energy per mol calculation from earlier and the total number of mols to determine the net energy required for the electrolysis reaction. This calculation will be left for a worksheet exercise during week 1 of this lab.
+
+
 ## I-V Curves
 
 ## Efficiency
