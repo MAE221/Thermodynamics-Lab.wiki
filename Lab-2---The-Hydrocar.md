@@ -70,6 +70,14 @@ With the stored hydrogen and oxygen gas, the fuel cell can now be used to power 
 
 There is reaction that occurs at the anode: 2H<sub>2</sub>->4e<sup>-</sup>+4H<sup>+</sup>
 <br>and a reaction that occurs at the cathode: O<sub>2</sub>+4e<sup>-</sup>+4H<sup>+</sup>->2H<sub>2</sub>O
+
+The net reaction from the fuel cell process can be summarized as: O2H<sub>2</sub>+O<sub>2</sub>->2H<sub>2</sub>
+
+The net reaction of the fuel cell is the opposite of the reaction from the electrolysis process. Therefore, the same energy/mol calculation that was made from the electrolysis portion can be used but it is now the negative of that calculation because the reaction was reversed.
+
+# Measuring the Electrical Energy produced by the Fuel Cell
+
+
 ## I-V Curves
 
 ## Efficiency
