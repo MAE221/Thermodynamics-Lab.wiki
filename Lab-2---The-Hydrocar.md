@@ -33,6 +33,10 @@ Once the solar cell is exposed to light, the photovoltaic effect comes into effe
    <b>Figure 2: Flow of current in a PV cell due to the photovoltaic effect</b>   
 </p>
 
+## Acquiring an IV Curve
+
+Using the solar panel to power the electrolysis process will require a large amount of time (on the order of hours). It will be difficult to measure voltage with the Photon and current with a multimeter by hand for that long period of time. Instead, we can construct an IV curve in which the voltage is measured using the Photon when there are different resistor loads. Ohm's law will then allow us to solve for the current. To create the IV curve for the solar panel, assemble the circuit shown in Figure . You will vary R_load by swapping in different resistors. 15 resistors is a good amount of resistors to test. Once you have collected the IV dataset, it is important to now fit a function to the data. A function of the form a*exp(b*x)+c*exp(d*x) tends to work well. But always double-check! With this function, it will now be much easier to determine the current for a measurement measured by the Photon during the electrolysis process.
+
 ## Electrolysis: Electrical Energy to Chemical Energy
 The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 3. The steps are as follows:
 1. H<sub>2</sub>O reacts at the anode to form O<sub>2</sub>, H<sup>+</sup> (hydrogen ions), and electrons. 
@@ -57,7 +61,7 @@ When the solar panel is connected to the fuel cell as explained in the instructi
 
 # Measuring the Electrical Energy consumed for Electrolysis
 
-In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. Students should also used their multimeter to measure the current going through the fuel cell circuit. Current measurements cannot be made using the Photon, so students will need to record current measurements using their multimeter at the same time they take voltage measurements with the Photon. A model circuit diagram of the setup can be found in Figure 4. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage and current in the circuit. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule, shown in Equation.
+In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. Students should also used their multimeter to measure the current going through the fuel cell circuit. Current measurements cannot be made using the Photon, so students will need to record current measurements using their multimeter at the same time they take voltage measurements with the Photon. A model circuit diagram of the setup can be found in Figure 4. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage and current in the circuit. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule.
 
 <p align="center">
    <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_Electrolysis.png">                                   
@@ -65,8 +69,6 @@ In the previous section, the energy required for the endothermic electrolysis re
 <p align="center">
    <b>Figure 4: Circuit diagram for taking the current and voltage measurements necessary to calculate the electrical power of the circuit</b>   
 </p>
-
-dsadsadsadsa$\int_{a}^{b} f(x) \,dx,$hgfdgfdgfdsdfd
 
 # Fuel Cell: Chemical Energy to Electrical Energy
 
