@@ -5,9 +5,7 @@
 * Observe how the amount of light per area (lumens) affects photovoltaic energy output.
 
 # Introduction
-This 2 week laboratory will analyze the performance of a hydrocar system. Performance of each individual subsystem will be carefully investigated to predict the efficiency of the entire hydrocar system. Students will gain a stronger understanding of how photovoltaic (PV) and hydrogen fuel cells work and the underlying processes that affect their efficiency. Students will use their Photons and their data acquisition skills they gained from the previous labs to take measurements to make conclusions on the efficiency of different subsystems. Finally, students will present their findings in a lab report.
-
-ADD MORE
+This 2 week laboratory will analyze the performance of a hydrocar system. Performance of each individual subsystem will be carefully investigated to predict the efficiency of the entire hydrocar system. Students will gain a stronger understanding of how photovoltaic (PV) and hydrogen fuel cells work and the underlying processes that affect their efficiency. Students will use their Photons and their data acquisition skills they gained from the previous labs to take measurements and make conclusions on the efficiency of different subsystems. Finally, students will present their findings in a lab report.
 
 ## Assembling Vehicles
 
