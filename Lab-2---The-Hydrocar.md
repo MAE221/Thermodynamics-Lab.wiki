@@ -35,7 +35,14 @@ Once the solar cell is exposed to light, the photovoltaic effect comes into effe
 
 ## Acquiring an IV Curve
 
-Using the solar panel to power the electrolysis process will require a large amount of time (on the order of hours). It will be difficult to measure voltage with the Photon and current with a multimeter by hand for that long period of time. Instead, we can construct an IV curve in which the voltage is measured using the Photon when there are different resistor loads. Ohm's law will then allow us to solve for the current. To create the IV curve for the solar panel, assemble the circuit shown in Figure . You will vary R_load by swapping in different resistors. 15 resistors is a good amount of resistors to test. Once you have collected the IV dataset, it is important to now fit a function to the data. A function of the form a*exp(b*x)+c*exp(d*x) tends to work well. But always double-check! With this function, it will now be much easier to determine the current for a measurement measured by the Photon during the electrolysis process.
+Using the solar panel to power the electrolysis process will require a large amount of time (on the order of hours). It will be difficult to measure voltage with the Photon and current with a multimeter by hand for that long period of time. Instead, we can construct an IV curve in which the voltage is measured using the Photon when there are different resistor loads. Ohm's law will then allow us to solve for the current. To create the IV curve for the solar panel, assemble the circuit shown in Figure 3. You will vary R_load by swapping in different resistors. 15 resistors is a good amount of resistors to test. Once you have collected the IV dataset, it is important to now fit a function to the data. A function of the form a*exp(b*x)+c*exp(d*x) tends to work well. But always double-check! With this function, it will now be much easier to determine the current for a measurement measured by the Photon during the electrolysis process.
+
+<p align="center">
+   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_solarIV.png">                                   
+</p>
+<p align="center">
+   <b>Figure 3: Solar cell circuit for acquiring the IV curve while varying R_load</b>   
+</p>
 
 ## Electrolysis: Electrical Energy to Chemical Energy
 The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 3. The steps are as follows:
