@@ -15,12 +15,26 @@ In your hydrocar kit, there will be a short instructional booklet. Please follow
 
 ## Solar Panels
 
-A PV cell, or solar panel, is responsible for converting light energy to electrical energy. The underlying principle that dictates the operation of solar panels is the photovoltaic effect which is where electrons can be excited to another energy level due to interaction from a photon. Most common solar panels are made of silicon but the silicon used is usually impure, meaning it is mixed with other materials. Silicon has 4 valence electrons. When silicon is mixed, commonly known as doped, with a material like phosphorus that has 5 valence electrons, it is known as n-doped silicon. If silicon is doped with a material like boron that has 3 valence electrons, it is known as p-doped silicon. N-doped silicon has an extra electron and p-doped silicon is missing an electron and this missing electron is normally referred to as a hole. When n-doped and p-doped silicon is combined, the extra electrons from the n-doped side diffuse to the holes on the p-doped side. There will then be holes closer to the n-type and extra electrons closer to the p-type sides of the junction. The junction between the two opposite doped material is known as the depletion region. Figure shows what the junction of the two materials looks like. Across the depletion region, an electric potential will build as the electrons and holes flow from one side to the other. Electrons and holes will flow backwards as well, but the electric potential will get to a level in which there will be a balance between the number of electrons/holes flowing across the depletion region.
+A PV cell, or solar panel, is responsible for converting light energy to electrical energy. The underlying principle that dictates the operation of solar panels is the photovoltaic effect which is where electrons can be excited to another energy level due to interaction from a photon. Most common solar panels are made of silicon but the silicon used is usually impure, meaning it is mixed with other materials. Silicon has 4 valence electrons. When silicon is mixed, commonly known as doped, with a material like phosphorus that has 5 valence electrons, it is known as n-doped silicon. If silicon is doped with a material like boron that has 3 valence electrons, it is known as p-doped silicon. N-doped silicon has an extra electron and p-doped silicon is missing an electron and this missing electron is normally referred to as a hole. When n-doped and p-doped silicon is combined, the extra electrons from the n-doped side diffuse to the holes on the p-doped side. There will then be holes closer to the n-type and extra electrons closer to the p-type sides of the junction. The junction between the two opposite doped material is known as the depletion region. Figure 1 shows what the junction of the two materials looks like. Across the depletion region, an electric potential will build as the electrons and holes flow from one side to the other. Electrons and holes will flow backwards as well, but the electric potential will get to a level in which there will be a balance between the number of electrons/holes flowing across the depletion region.
 
-Once the solar cell is exposed to light, the photovoltaic effect comes into effect. Photons will be excited to their next energy level and are then free to move into the material. All throughout the material, electrons are excited, but not all of them. At the depletion region, thanks to the presence of an already existing electric potential, the extra electrons are excited from the p-type side of the junction to flow to the positively charged n-type side of the junction. The holes on the n-type side of the junction flow to the negatively charged p-type side of the junction. So, electrons flow from the p-type side to the n-type side and vice versa for the holes. Since current flows in the direction of positive charge (therefore in the direction of the holes), current flows from the n-type side to the p-type side. The current extracted by this process can then be used as electrical energy.
+<p align="center">
+   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/pnJunction.png">                                   
+</p>
+<p align="center">
+   <b>Figure 1: Creation of the depletion region at the junction of p and n-doped silicon</b>   
+</p>
+
+Once the solar cell is exposed to light, the photovoltaic effect comes into effect. Photons will be excited to their next energy level and are then free to move into the material. All throughout the material, electrons are excited, but not all of them. At the depletion region, thanks to the presence of an already existing electric potential, the extra electrons are excited from the p-type side of the junction to flow to the positively charged n-type side of the junction. The holes on the n-type side of the junction flow to the negatively charged p-type side of the junction. So, electrons flow from the p-type side to the n-type side and vice versa for the holes. Since current flows in the direction of positive charge (therefore in the direction of the holes), current flows from the n-type side to the p-type side. The current extracted by this process can then be used as electrical energy. Figure 2 shows how the photovoltaic effect creates a current in PV cell.
+
+<p align="center">
+   <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/photovoltaic.png">                                   
+</p>
+<p align="center">
+   <b>Figure 2: Flow of current in a PV cell due to the photovoltaic effect</b>   
+</p>
 
 ## Electrolysis: Electrical Energy to Chemical Energy
-The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 1. The steps are as follows:
+The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 3. The steps are as follows:
 1. H<sub>2</sub>O reacts at the anode to form O<sub>2</sub>, H<sup>+</sup> (hydrogen ions), and electrons. 
 2. The presence of a potential difference allows for electrons to flow through the circuit and only hydrogen ions flow through the membrane to the cathode.
 3. At the cathode, hydrogen ions combine with electrons from the circuit to form H<sub>2</sub>.
@@ -29,7 +43,7 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
    <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/electrolysis.png">                                   
 </p>
 <p align="center">
-   <b>Figure 1: Electrolysis Process</b>   
+   <b>Figure 3: Electrolysis Process</b>   
 </p>
 
 There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
@@ -43,20 +57,20 @@ When the solar panel is connected to the fuel cell as explained in the instructi
 
 # Measuring the Electrical Energy consumed for Electrolysis
 
-In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. Students should also used their multimeter to measure the current going through the fuel cell circuit. Current measurements cannot be made using the Photon, so students will need to record current measurements using their multimeter at the same time they take voltage measurements with the Photon. A model circuit diagram of the setup can be found in Figure 2. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage and current in the circuit. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule, shown in Equation.
+In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. Students should also used their multimeter to measure the current going through the fuel cell circuit. Current measurements cannot be made using the Photon, so students will need to record current measurements using their multimeter at the same time they take voltage measurements with the Photon. A model circuit diagram of the setup can be found in Figure 4. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage and current in the circuit. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule, shown in Equation.
 
 <p align="center">
    <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_Electrolysis.png">                                   
 </p>
 <p align="center">
-   <b>Figure 2: Circuit diagram for taking the current and voltage measurements necessary to calculate the electrical power of the circuit</b>   
+   <b>Figure 4: Circuit diagram for taking the current and voltage measurements necessary to calculate the electrical power of the circuit</b>   
 </p>
 
 dsadsadsadsa$\int_{a}^{b} f(x) \,dx,$hgfdgfdgfdsdfd
 
 # Fuel Cell: Chemical Energy to Electrical Energy
 
-With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 3. The steps of the fuel cell reaction are: 
+With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 5. The steps of the fuel cell reaction are: 
 1. Hydrogen gas is supplied at the anode of the circuit and reacts with a catalyst at the anode. The reaction between the hydrogen gas and the catalyst separates the hydrogen gas into hydrogen ions and electrons. 
 2. Electrons flow from the anode to the cathode. 
 3. Hydrogen ions flow through the membrane and combine with the oxygen gas and the electrons to create water molecules.
@@ -65,7 +79,7 @@ With the stored hydrogen and oxygen gas, the fuel cell can now be used to power 
    <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/fuelcell.png">                                   
 </p>
 <p align="center">
-   <b>Figure 3: Fuel Cell Process of converting hydrogen and oxygen gas into water</b>   
+   <b>Figure 5: Fuel Cell Process of converting hydrogen and oxygen gas into water</b>   
 </p>
 
 There is reaction that occurs at the anode: 2H<sub>2</sub>->4e<sup>-</sup>+4H<sup>+</sup>
@@ -77,13 +91,13 @@ The net reaction of the fuel cell is the opposite of the reaction from the elect
 
 # Measuring the Electrical Energy produced by the Fuel Cell
 
-In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, current measurements must be recorded at the same time as voltage measurements so that an accurate depiction of how the electrical power changes with time can be reached. A circuit diagram for how to take these measurements is shown in Figure 4. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
+In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, current measurements must be recorded at the same time as voltage measurements so that an accurate depiction of how the electrical power changes with time can be reached. A circuit diagram for how to take these measurements is shown in Figure 6. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
 
 <p align="center">
    <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_Fuelcell.png">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Circuit diagram for measuring electrical energy produced by the hydrogen fuel cell</b>   
+   <b>Figure 6: Circuit diagram for measuring electrical energy produced by the hydrogen fuel cell</b>   
 </p>
 
 ## I-V Curves
