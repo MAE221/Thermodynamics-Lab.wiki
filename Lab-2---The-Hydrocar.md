@@ -44,6 +44,8 @@ Using the solar panel to power the electrolysis process will require a large amo
    <b>Figure 3: Solar cell circuit for acquiring the IV curve while varying R_load</b>   
 </p>
 
+While you can try and take your measurements outside, it will be difficult to ensure a constant amount of solar energy for hours at a time. It is recommended to use a desk lamp, one where the bulb can get extremely close to the PV cell. If you use a desk lamp, make sure you record the wattage of the bulb and the type of light bulb. Your light bulb will most likely be either an incandescent or an LED. Incandescents are notoriously inefficient where only 10% of the energy is converted into light energy and the rest is converted into heat. An LED is much more efficient and typically has an efficiency of 80%. For this lab, it is safe to assume that the light power produced by your light bulb is constant over the course of the experiment. Using the time it takes for your measurements, the bulb wattage, and the bulb efficiency, you can estimate the amount of light energy that your solar panel was exposed to. 
+
 ## Electrolysis: Electrical Energy to Chemical Energy
 The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 4. The steps are as follows:
 1. H<sub>2</sub>O reacts at the anode to form O<sub>2</sub>, H<sup>+</sup> (hydrogen ions), and electrons. 
