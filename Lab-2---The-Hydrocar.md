@@ -2,7 +2,8 @@
 * Explore solar energy and hydrogen-based energy.
 * Understand efficiency and how it affects the power output of a machine.
 * Construct I-V curves.
-
+* Become familiar with using equation fitting in MATLAB
+* Test data acquisition skills.
 # Introduction
 This 2 week laboratory will analyze the performance of a hydrocar system. Performance of each individual subsystem will be carefully investigated to predict the efficiency of the entire hydrocar system. Students will gain a stronger understanding of how photovoltaic (PV) and hydrogen fuel cells work and the underlying processes that affect their efficiency. Students will use their Photons and their data acquisition skills they gained from the previous labs to take measurements and make conclusions on the efficiency of different subsystems. Finally, students will present their findings in a lab report.
 
@@ -44,7 +45,7 @@ Using the solar panel to power the electrolysis process will require a large amo
 </p>
 
 ## Electrolysis: Electrical Energy to Chemical Energy
-The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 3. The steps are as follows:
+The fuel cell provided for this lab is responsible for conducting the electrolysis process and the forward fuel cell process. Electrolysis is the chemical process in which water molecules are split into oxygen and hydrogen molecules using an electric potential. In the case of this lab, the electric potential is provided by the PV cell or the battery. A diagram of the electrolysis process can be found in Figure 4. The steps are as follows:
 1. H<sub>2</sub>O reacts at the anode to form O<sub>2</sub>, H<sup>+</sup> (hydrogen ions), and electrons. 
 2. The presence of a potential difference allows for electrons to flow through the circuit and only hydrogen ions flow through the membrane to the cathode.
 3. At the cathode, hydrogen ions combine with electrons from the circuit to form H<sub>2</sub>.
@@ -53,7 +54,7 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
    <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/electrolysis.png">                                   
 </p>
 <p align="center">
-   <b>Figure 3: Electrolysis Process</b>   
+   <b>Figure 4: Electrolysis Process</b>   
 </p>
 
 There is reaction that occurs at the anode: H<sub>2</sub>O->(1/2)O<sub>2</sub>+2H<sup>+</sup>+2e<sup>-</sup>
@@ -65,7 +66,7 @@ But how can we use this reaction to measure the efficiency of the electrolysis p
 
 # Measuring the Electrical Energy consumed for Electrolysis
 
-In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. A model circuit diagram of the setup can be found in Figure 4. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage in the circuit. To get a time history of the current in the circuit, students will need to use their IV curve and fitted function to determine the current. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule.
+In the previous section, the energy required for the endothermic electrolysis reaction was calculated. However, the fuel cell had to consume a greater amount of energy for this reaction to take place. The form of energy that fueled the electrolysis process is electrical energy and through the role of providing a potential difference to the circuit, will electrolysis take place. The equation for electrical power associated with a portion of a circuit is: P=IV. Application of Ohm's law can lead to different forms of the equation. At this point in the course, students should be familiar with how to take voltage measurements using their Photon, therefore, half of the electrical power equation can be solved for. A model circuit diagram of the setup can be found in Figure 5. Once the desired amount of hydrogen and oxygen gas has been stored, students will have a time history of the voltage in the circuit. To get a time history of the current in the circuit, students will need to use their IV curve and fitted function to determine the current. Since electrical power is the time derivative of the electrical energy consumed by the circuit, students will have to take the integral of their electrical power measurements. The integral of your discrete power-time measurements can be taken using the trapezoidal rule.
 
 When the solar panel is connected to the fuel cell as explained in the instructional booklet, the hydrogen and oxygen gas will displace an equal amount of water inside the beakers, causing the water level to rise. After the water inside the hydrogen beaker starts to bubble up, disconnect the solar panel from the fuel cell. The total amount of hydrogen and oxygen gas produced during the process is equal to the difference in the water level before and after electrolysis. Use 0.082kg/m^3 and 1.429kg/m^3 as the densities for hydrogen and oxygen gas, respectively, to determine the mass of each produced. Next, use a periodic table to convert from kg to mols for each gas. Add the two quantities together to determine the net number of mols of product produced from this reaction. Use the energy per mol calculation from earlier and the total number of mols to determine the net energy required for the electrolysis reaction. This calculation will be left for a worksheet exercise during week 1 of this lab.
 
@@ -73,12 +74,12 @@ When the solar panel is connected to the fuel cell as explained in the instructi
    <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/PV_FC_Electro.png">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Circuit diagram for taking the voltage measurements necessary to calculate the electrical power of the circuit during the electrolysis process</b>   
+   <b>Figure 5: Circuit diagram for taking the voltage measurements necessary to calculate the electrical power of the circuit during the electrolysis process</b>   
 </p>
 
 # Fuel Cell: Chemical Energy to Electrical Energy
 
-With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 5. The steps of the fuel cell reaction are: 
+With the stored hydrogen and oxygen gas, the fuel cell can now be used to power motor on the hydrocar. The action that converts the chemical energy stored in the hydrogen and oxygen gas into electrical energy takes place within the fuel cell. A diagram of a fuel cell is shown in Figure 6. The steps of the fuel cell reaction are: 
 1. Hydrogen gas is supplied at the anode of the circuit and reacts with a catalyst at the anode. The reaction between the hydrogen gas and the catalyst separates the hydrogen gas into hydrogen ions and electrons. 
 2. Electrons flow from the anode to the cathode. 
 3. Hydrogen ions flow through the membrane and combine with the oxygen gas and the electrons to create water molecules.
@@ -87,7 +88,7 @@ With the stored hydrogen and oxygen gas, the fuel cell can now be used to power 
    <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/fuelcell.png">                                   
 </p>
 <p align="center">
-   <b>Figure 5: Fuel Cell Process of converting hydrogen and oxygen gas into water</b>   
+   <b>Figure 6: Fuel Cell Process of converting hydrogen and oxygen gas into water</b>   
 </p>
 
 There is reaction that occurs at the anode: H<sub>2</sub>->2e<sup>-</sup>+2H<sup>+</sup>
@@ -99,24 +100,24 @@ The net reaction of the fuel cell is the opposite of the reaction from the elect
 
 # Fuel Cell IV Curve
 
-By this point, you should have hydrogen and oxygen gas in your hydrocar reservoirs. In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, an IV curve will need to be constructed, but for the fuel cell this time. Use the same [HydroCar_IVCurve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/HydroCar_IVCurve.m) code from before. When collecting data for your IV curve, you may run out of hydrogen and oxygen. If this happens, use the battery to refill your hydrogen and oxygen supplies. Instructions for this are found in the hydrocar booklet that came with your kit. Once refilled, continue with collecting data for your fuel cell IV curve. A circuit diagram for how to take these measurements is shown in Figure 6. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
+By this point, you should have hydrogen and oxygen gas in your hydrocar reservoirs. In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, an IV curve will need to be constructed, but for the fuel cell this time. Use the same [HydroCar_IVCurve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/HydroCar_IVCurve.m) code from before. When collecting data for your IV curve, you may run out of hydrogen and oxygen. If this happens, use the battery to refill your hydrogen and oxygen supplies. Instructions for this are found in the hydrocar booklet that came with your kit. Once refilled, continue with collecting data for your fuel cell IV curve. A circuit diagram for how to take these measurements is shown in Figure 7. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
 
 <p align="center">
    <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_fuelcellIV.png">                                   
 </p>
 <p align="center">
-   <b>Figure 6: Circuit diagram for acquiring voltage measurements for the IV curve of the hydrogen fuel cell</b>   
+   <b>Figure 7: Circuit diagram for acquiring voltage measurements for the IV curve of the hydrogen fuel cell</b>   
 </p>
 
 ## Using the Fuel Cell to Power the Motor
 
-With your generated IV curve and equation fit, you are now ready to acquire voltage measurements for the fuel cell when its powering the motor. Assemble the circuit shown in Figure . Make sure you record the amount of hydrogen and oxygen before and after each test as the car may stop before all of the hydrogen has been depleted. It might be helpful to take the voltage measurements while the car is not moving. You can use the battery pack to lift up the front of the car to keep it from running away from you while you take measurements. Once you have your voltage measurements, you can then use your fuel cell IV curve to determine the current for each measured voltage. Then calculate the power and energy using the trapezoidal rule. The energy calculated represents the amount of electrical energy converted from the chemical energy through the use of the fuel cell.
+With your generated IV curve and equation fit, you are now ready to acquire voltage measurements for the fuel cell when its powering the motor. Assemble the circuit shown in Figure 8. Make sure you record the amount of hydrogen and oxygen before and after each test as the car may stop before all of the hydrogen has been depleted. It might be helpful to take the voltage measurements while the car is not moving. You can use the battery pack to lift up the front of the car to keep it from running away from you while you take measurements. Once you have your voltage measurements, you can then use your fuel cell IV curve to determine the current for each measured voltage. Then calculate the power and energy using the trapezoidal rule. The energy calculated represents the amount of electrical energy converted from the chemical energy through the use of the fuel cell.
 
 <p align="center">
    <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/FC_Motor.png">                                   
 </p>
 <p align="center">
-   <b>Figure 6: Circuit diagram for acquiring voltage measurements while the fuel cell is powering the motor</b>   
+   <b>Figure 8: Circuit diagram for acquiring voltage measurements while the fuel cell is powering the motor</b>   
 </p>
 
 
