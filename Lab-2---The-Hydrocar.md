@@ -59,12 +59,12 @@ The fuel cell provided for this lab is responsible for conducting the electrolys
    <b>Figure 4: Electrolysis Process</b>   
 </p>
 
-There is reaction that occurs at the anode: H<sub>2</sub>O->(1/2)O<sub>2</sub>+2H<sup>+</sup>+2e<sup>-</sup>
-<br>and a reaction that occurs at the cathode: 2H<sup>+</sup>+2e<sup>-</sup>->H<sub>2</sub></br>
+There is reaction that occurs at the anode: 2H<sub>2</sub>O->O<sub>2</sub>+4H<sup>+</sup>+4e<sup>-</sup>
+<br>and a reaction that occurs at the cathode: 4H<sup>+</sup>+4e<sup>-</sup>->2H<sub>2</sub></br>
 
-The net reaction from the electrolysis process can be summarized as: H<sub>2</sub>O->H<sub>2</sub>+(1/2)O<sub>2</sub>
+The net reaction from the electrolysis process can be summarized as: 2H<sub>2</sub>O->2H<sub>2</sub>+O<sub>2</sub>
 
-But how can we use this reaction to measure the efficiency of the electrolysis process? Reactions can be divided into two groups, endothermic (require energy) and exothermic (expel energy). From our understanding of how the hydrocar operates, we can hypothesize that the reaction is endothermic because the fuel cell requires energy from the solar cell to operate. To measure the energy required for this reaction, the bond energies associated with the bonds that are broken/created in the reaction. Broken bonds are exothermic and created bonds are endothermic. Bond energies for some common chemical bonds can be found at this [link](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Bond_Energies).
+But how can we use this reaction to measure the efficiency of the electrolysis process? Reactions can be divided into two groups, endothermic (require energy) and exothermic (expel energy). From our understanding of how the hydrocar operates, we can hypothesize that the reaction is endothermic because the fuel cell requires energy from the solar cell to operate. To measure the energy required for this reaction, the bond energies associated with the bonds that are broken/created in the reaction. Broken bonds are exothermic and created bonds are endothermic. Bond energies for some common chemical bonds can be found at this [link](https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Chemical_Bonding/Fundamentals_of_Chemical_Bonding/Bond_Energies). However, make sure you divide your final answer by 2, because the right hand side assumes 2 mols of H<sub>2</sub>0.
 
 # Measuring the Electrical Energy consumed for Electrolysis
 
