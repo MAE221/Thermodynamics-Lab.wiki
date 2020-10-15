@@ -102,9 +102,21 @@ The net reaction of the fuel cell is the opposite of the reaction from the elect
 By this point, you should have hydrogen and oxygen gas in your hydrocar reservoirs. In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, an IV curve will need to be constructed, but for the fuel cell this time. Use the same [HydroCar_IVCurve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/HydroCar_IVCurve.m) code from before. When collecting data for your IV curve, you may run out of hydrogen and oxygen. If this happens, use the battery to refill your hydrogen and oxygen supplies. Instructions for this are found in the hydrocar booklet that came with your kit. Once refilled, continue with collecting data for your fuel cell IV curve. A circuit diagram for how to take these measurements is shown in Figure 6. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
 
 <p align="center">
-   <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_Fuelcell.png">                                   
+   <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/HydroCar_fuelcellIV.png">                                   
 </p>
 <p align="center">
-   <b>Figure 6: Circuit diagram for measuring electrical energy produced by the hydrogen fuel cell</b>   
+   <b>Figure 6: Circuit diagram for acquiring voltage measurements for the IV curve of the hydrogen fuel cell</b>   
 </p>
+
+## Using the Fuel Cell to Power the Motor
+
+With your generated IV curve and equation fit, you are now ready to acquire voltage measurements for the fuel cell when its powering the motor. Assemble the circuit shown in Figure . Make sure you record the amount of hydrogen and oxygen before and after each test as the car may stop before all of the hydrogen has been depleted. It might be helpful to take the voltage measurements while the car is not moving. You can use the battery pack to lift up the front of the car to keep it from running away from you while you take measurements. Once you have your voltage measurements, you can then use your fuel cell IV curve to determine the current for each measured voltage. Then calculate the power and energy using the trapezoidal rule. The energy calculated represents the amount of electrical energy converted from the chemical energy through the use of the fuel cell.
+
+<p align="center">
+   <img width="40%" height="40%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/FC_Motor.png">                                   
+</p>
+<p align="center">
+   <b>Figure 6: Circuit diagram for acquiring voltage measurements while the fuel cell is powering the motor</b>   
+</p>
+
 
