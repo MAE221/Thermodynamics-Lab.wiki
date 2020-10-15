@@ -11,7 +11,7 @@ This 2 week laboratory will analyze the performance of a hydrocar system. Perfor
 
 In your hydrocar kit, there will be a short instructional booklet. Please follow the instructions provided in the booklet to assemble your hydrocar.
 
-# Measuring Parameters of Hydro car
+# Measuring Parameters of the Hydrocar
 
 ## Solar Panels
 
