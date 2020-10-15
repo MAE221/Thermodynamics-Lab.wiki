@@ -97,7 +97,7 @@ The net reaction from the fuel cell process can be summarized as: H<sub>2</sub>+
 
 The net reaction of the fuel cell is the opposite of the reaction from the electrolysis process. Therefore, the same energy/mol calculation that was made from the electrolysis portion can be used but it is now the negative of that calculation because the reaction was reversed.
 
-# Measuring the Electrical Energy produced by the Fuel Cell
+# Fuel Cell IV Curve
 
 By this point, you should have hydrogen and oxygen gas in your hydrocar reservoirs. In the same manner as measuring the electrical energy consumed by the fuel cell during the electrolysis process, the electrical energy that is produced by the fuel cell and delivered to the motor must be measured. Once again, an IV curve will need to be constructed, but for the fuel cell this time. Use the same [HydroCar_IVCurve.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/HydroCar_IVCurve.m) code from before. When collecting data for your IV curve, you may run out of hydrogen and oxygen. If this happens, use the battery to refill your hydrogen and oxygen supplies. Instructions for this are found in the hydrocar booklet that came with your kit. Once refilled, continue with collecting data for your fuel cell IV curve. A circuit diagram for how to take these measurements is shown in Figure 6. Once the time history of electrical power has been obtained, use the trapezoidal integration rule from earlier to determine the amount of energy converted from chemical energy to electrical energy.
 
@@ -108,10 +108,3 @@ By this point, you should have hydrogen and oxygen gas in your hydrocar reservoi
    <b>Figure 6: Circuit diagram for measuring electrical energy produced by the hydrogen fuel cell</b>   
 </p>
 
-## I-V Curves
-
-## Efficiency
-
-## Measuring Lumens
-
-## Other stuff to measure?
