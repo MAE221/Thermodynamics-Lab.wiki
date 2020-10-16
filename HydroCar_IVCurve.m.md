@@ -44,7 +44,6 @@ for i=1:numResistors
    end
    voltInMean(i,1)=mean(voltIn(i,:))
    currentMean(i,1)=voltInMean(i)/resist(i)
-   fprintf('Turn off battery when you change the resistor!\n');
 end
 %% IV Curve and Polyfit
 
@@ -54,14 +53,15 @@ sortedCircArray = circArray(idx,:);   % sort the whole matrix using the sort ind
 voltSort=sortedCircArray(:,2);
 currentSort=sortedCircArray(:,3);
 
-polyCoeff=polyfit(voltSort,currentSort,5);
-voltPolyArray=0:0.1:2.75;
-currentPolyArray=polyval(polyCoeff,voltPolyArray);
-
-f=fit(voltSort,currentSort,'exp2')
-
+f=fit(voltSort,currentSort,'exp2') 
+%Fit function: f=a*exp(b*x)+c*exp(d*x)
+coeffVal_f=coeffvalues(f)
+save('IVcurveParams.mat','sortedCircArray'); %Saving the R, I, V values from test
+save('IVcurve_fitCoeff.mat','coeffVal_f'); %Saving the coefficients of the fitted function
 figure;
+hold on
 plot(f,voltSort,currentSort)
+hold off
 ylabel('Current(A)');
 xlabel('Voltage (V)');
 ```
