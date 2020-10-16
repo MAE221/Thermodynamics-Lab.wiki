@@ -38,8 +38,10 @@ end
 %% Collect data from the Photon
 dT=60; %Time in between data acquisiton (in seconds)
 % loop through each Volume measurement
-fprintf('Voltage data will be acquired at every minute\n');
-fprintf('Be prepared to take current data when a voltage data point is displayed\n');
+fprintf('Voltage data will be acquired at every dT\n');
+%fprintf('Be prepared to take current data when a voltage data point is displayed\n');
+fprintf('Voltage data will be saved to a .mat file named at the end of the script\n');
+fprintf('Make sure you are not overwriting a previous .mat file\n');
 fprintf('Once ready to start taking data, hit Enter\n');
 pause();
 DlgH = figure;
@@ -55,6 +57,6 @@ while (ishandle(H))
    pause(dT);
    i=i+1;
 end
-
+save('voltDat.mat','voltageIn');
 clear g
 ```
