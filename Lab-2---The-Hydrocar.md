@@ -4,6 +4,11 @@
 * Construct I-V curves.
 * Become familiar with using equation fitting in MATLAB
 * Test data acquisition skills.
+# Worksheet
+
+## Week 1
+Please complete the following [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/Lab5-Hydrocar.docx) during the first week (10/19-10/23) of this lab.
+
 # Introduction
 This 2 week laboratory will analyze the performance of a hydrocar system. Performance of each individual subsystem will be carefully investigated to predict the efficiency of the entire hydrocar system. Students will gain a stronger understanding of how photovoltaic (PV) and hydrogen fuel cells work and the underlying processes that affect their efficiency. Students will use their Photons and their data acquisition skills they gained from the previous labs to take measurements and make conclusions on the efficiency of different subsystems. Finally, students will present their findings in a lab report.
 
