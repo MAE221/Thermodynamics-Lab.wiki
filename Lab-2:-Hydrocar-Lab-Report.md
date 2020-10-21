@@ -12,6 +12,12 @@ The abstract serves as a short summary of your lab report. This is the part of t
 
 The purpose of the introduction is to explain the motivation behind conducting the experiment and offer some background information for some of the phenomenon that is expected to occur. This section is also a place to summarize previous research and the shortcomings of those previous studies. However, for the context of this course, your team should focus on summarizing the importance of your experiments and the underlying physics/chemistry that can explain some of the phenomenon that your team observes. Discussing the motivation of your experiment can help persuade your audience why your research is important. Discussing the main scientific concepts of your study introduces your audience to some of the basic concepts they will need to be familiar with to understand your experiments and your results. When discussing the main scientific concepts of your experiment, it is important to include references to external sources, such as journal articles. For these lab reports you should include citations to at least 3 references (Github page doesn't count!).
 
-For example, if your group focused on the efficiency of the solar panel, your introduction should include a discussion on how solar panels work and the industry standard for solar panel efficiency. Or if your group focused on the electrolysis/fuel cell process, your introduction should include a discussion on how a fuel cell works and how to calculate the energy needed/produced for the reaction to occur.
+In the context of this lab, your group can explain the importance of hydrocars and succinctly persuade your audience why hydrocar research deserves more attention. Regarding the scientific concepts discussion, it will depend on the experiments your group conducted. For example, if your group focused on the efficiency of the solar panel, your introduction should include a discussion on how solar panels work and the industry standard for solar panel efficiency. Or if your group focused on the electrolysis/fuel cell process, your introduction should include a discussion on how a fuel cell works and how to calculate the energy needed/produced for the reaction to occur.
 
-# Procedure/Methodology
+# Procedure/Methodology (10%)
+
+# Results (15%)
+
+# Discussion (35%)
+
+# Conclusions (15%)
