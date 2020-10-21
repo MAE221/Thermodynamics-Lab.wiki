@@ -24,4 +24,13 @@ This section is used to showoff your experimental results. This section should b
 
 # Discussion (35%)
 
+The discussion section of your lab report is one of the most important sections. In this section you will discuss the results that were presented in the previous section. There are several elements to this discussion and they are summarized below.
+
+## Error Analysis
+
+
+## Comparison to Past and Expected Results
+
+Unless your research is completely new and has never been done before, it is very likely that a previous research group has conducted similar experiments. It is your job to determine what has been done before and how your results compare to those past results. For example, if your results are leading to completely different conclusions from well-accredited research, you might need to revisit your results and your experiment. Try to compare your results in a quantitative and qualitative way. For example, are your observed trends in your results similar to what was expected in past results? By how much do these trends differ? Can you explain the difference between the trends and why differences may be caused by a different experimental setup? 
+
 # Conclusions (15%)
