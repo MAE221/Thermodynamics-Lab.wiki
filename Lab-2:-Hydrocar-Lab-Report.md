@@ -5,3 +5,13 @@ In this document, your team will present your experimental procedure that was pr
 <b>The lab report will be submitted by a single member of each group. The lab report has a maximum page limit of 5 pages. Please upload the lab report through Gradescope before the start of your next week's lab.</b>
 
 # Abstract (10%)
+
+The abstract serves as a short summary of your lab report. This is the part of the lab report or journal article that is meant to catch a reader's attention to convince them to read the rest of the report or article. The abstract should be no longer than a paragraph and should summarize the main elements of the journal such as the important/unique features of your experimental procedure/methodology and your results and conclusions. By reading the abstract the AI should be able to clearly understand the purpose of your experiments and the main conclusions or takeaways from your experiments.
+
+# Introduction (15%)
+
+The purpose of the introduction is to explain the motivation behind conducting the experiment and offer some background information for some of the phenomenon that is expected to occur. This section is also a place to summarize previous research and the shortcomings of those previous studies. However, for the context of this course, your team should focus on summarizing the importance of your experiments and the underlying physics/chemistry that can explain some of the phenomenon that your team observes. Discussing the motivation of your experiment can help persuade your audience why your research is important. Discussing the main scientific concepts of your study introduces your audience to some of the basic concepts they will need to be familiar with to understand your experiments and your results.
+
+For example, in an ex
+
+# Procedure/Methodology
