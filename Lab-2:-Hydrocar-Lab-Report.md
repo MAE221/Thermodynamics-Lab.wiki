@@ -22,7 +22,7 @@ Abstract should be no longer than a paragraph.
 
 # Procedure/Methodology (15 points)
 
-1. Explanation of general setup (3 points). Walk your audience through how your experiments were conducted and using what types of equipment. This is where figures can be useful.
-2. Limitations of the setup (3 points). Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
-3. Measurement procedure for each performance metric (5 points). How did you actually take measurements and what was measured? For example, to measure electrical power you would need a current and voltage. How did you measure each? Circuit diagrams could also be useful in this section so your audience is aware of how you acquired the necessary electrical characteristics.
-4. Useful figures for understanding setup (4 points). Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
+1. <b>Explanation of general setup (3 points)</b>. Walk your audience through how your experiments were conducted and using what types of equipment. This is where figures can be useful.
+2. <b>Limitations of the setup (3 points)</b>. Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
+3. <b>Measurement procedure for each performance metric (5 points)</b>. How did you actually take measurements and what was measured? For example, to measure electrical power you would need a current and voltage. How did you measure each? Circuit diagrams could also be useful in this section so your audience is aware of how you acquired the necessary electrical characteristics.
+4. <b>Useful figures for understanding setup (4 points)</b>. Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
