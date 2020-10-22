@@ -14,3 +14,8 @@ Abstract should be no longer than a paragraph.
 3. <b>Succinct summary of measurement methods (2 points)</b>
 
 # Introduction (20 points)
+
+1. <b>Explanation of the motivation for experiments (4 points)</b>. Convince your audience why it is worth reading your lab report. Try to connect your experiment to a bigger problem that can be solved and is more easily understood by a wider audience. For example, a study on testing different types of battery materials could be used to help with creating faster-charging electric vehicles.
+2. <b>Explicitly mention the performance metrics that were tested (4 points)</b>.  In week 1, your team proposed some performance metrics you wanted to test with your hydrocar. Make sure you mention them here so that your audience understands the goal of your lab report. You can frame these performance metrics as a question so your audience knows that the goal of your lab report is to answer these questions. 
+3. <b>Scientific background (10 points)</b>. Discuss the underlying scientific concepts that are relevant for the performance metrics that you measuring. For example, of your team is studying the performance of the solar panel, then you should include a discussion of how a solar panel works. You need to cite at 3 different external sources in this section (Github page does not count). 
+4. <b>Citations for at least 3 external references (2 points)</b>
