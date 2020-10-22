@@ -16,7 +16,7 @@ Abstract should be no longer than a paragraph.
 # Introduction (20 points)
 
 1. <b>Explanation of the motivation for experiments (4 points)</b>. Convince your audience why it is worth reading your lab report. Try to connect your experiment to a bigger problem that can be solved and is more easily understood by a wider audience. For example, a study on testing different types of battery materials could be used to help with creating faster-charging electric vehicles.
-2. <b>Explicitly mention the performance metrics that were tested (4 points)</b>.  In week 1, your team proposed some performance metrics you wanted to test with your hydrocar. Make sure you mention them here so that your audience understands the goal of your lab report. You can frame these performance metrics as a question so your audience knows that the goal of your lab report is to answer these questions. 
+2. <b>Explicitly mention the performance metrics that were tested (4 points)</b>.  In week 1, your team proposed some performance metrics you wanted to test with your hydrocar. Make sure you mention them here so that your audience understands the goal of your lab report. You can frame these performance metrics as questions so your audience knows that the goal of your lab report is to answer these questions. 
 3. <b>Scientific background (10 points)</b>. Discuss the underlying scientific concepts that are relevant for the performance metrics that you measuring. For example, of your team is studying the performance of the solar panel, then you should include a discussion of how a solar panel works. You need to cite at 3 different external sources in this section (Github page does not count). 
 4. <b>Citations for at least 3 external references (2 points)</b>
 
@@ -28,4 +28,11 @@ Abstract should be no longer than a paragraph.
 4. <b>Useful figures for understanding setup (4 points)</b>. Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
 
 # Results (25 points)
-Since each group set out to measure different performance metrics, it is a little difficult to narrow down the results 
+Since each group set out to measure different performance metrics, it is a little difficult to narrow down the contents of the results section. However, there will likely be a few elements that overlap across all lab reports. Results can be presented as plots or tables but in some cases its more reasonable to present the data in one form than another. For example, when you calculate the amount of energy or efficiency of a subsystem, a table might be more useful so that all of the information is in one place. In another example, a plot would be more appropriate if you are trying to show the time history of the car's velocity. 
+1. <b>Calculation of the energy needed for the electrolysis/fuel cell reaction and state the type of reaction (5 points)</b>. Your team should already have the answer to this from the worksheet during Week 1 of this lab. 
+2. <b>IV curves and fitting function for the tested subsystems (5 points)</b>. In order to measure the electrical energy input/output of any of your subsystems, you will need an IV curve and a fitting function. In the Procedure/Methodology section, you should have made it clear why you need an IV curve and what purpose it serves. Make sure you write out the fitting function you used.
+3. <b>Calculation of electric energy for the tested subsystems (5 points)</b>. Using your IV curve and time history of voltage, it is possible to measure the electrical energy. Make sure you state how you integrated your time history of electrical power. 
+4. <b>Calculation of other forms of energy (kinetic or light) relevant to performance metric tests (5 points). Some of your performance metrics may include measurements of the car's top speed or the amount of light energy absorbed by the solar panel. Make sure you include those calculations in this section.
+5. <b>Quantify performance metric for each test (5 points)</b>. Here is the chance for you to provide an answer to the questions/performance metrics that were proposed to be measured in the Introduction section. 
+
+# Discussion (15 points)
