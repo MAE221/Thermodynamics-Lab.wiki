@@ -19,3 +19,10 @@ Abstract should be no longer than a paragraph.
 2. <b>Explicitly mention the performance metrics that were tested (4 points)</b>.  In week 1, your team proposed some performance metrics you wanted to test with your hydrocar. Make sure you mention them here so that your audience understands the goal of your lab report. You can frame these performance metrics as a question so your audience knows that the goal of your lab report is to answer these questions. 
 3. <b>Scientific background (10 points)</b>. Discuss the underlying scientific concepts that are relevant for the performance metrics that you measuring. For example, of your team is studying the performance of the solar panel, then you should include a discussion of how a solar panel works. You need to cite at 3 different external sources in this section (Github page does not count). 
 4. <b>Citations for at least 3 external references (2 points)</b>
+
+# Procedure/Methodology (15 points)
+
+1. Explanation of general setup (3 points). Walk your audience through how your experiments were conducted and using what types of equipment. This is where figures can be useful.
+2. Limitations of the setup (3 points). Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
+3. Measurement procedure for each performance metric (5 points). How did you actually take measurements and what was measured? For example, to measure electrical power you would need a current and voltage. How did you measure each? Circuit diagrams could also be useful in this section so your audience is aware of how you acquired the necessary electrical characteristics.
+4. Useful figures for understanding setup (4 points). Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
