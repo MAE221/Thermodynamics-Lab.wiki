@@ -7,11 +7,11 @@ In this document, your team will present your experimental procedure that was pr
 # Abstract (10 points)
 Abstract should be no longer than a paragraph.
 
-## Aim of the lab (5 points)
+1. Aim of the lab (5 points)
 Try to summarize the motivation and the goal of the experiments in a few sentences.
 
-## Succinct summary of main results/conclusions (3 points)
+2. Succinct summary of main results/conclusions (3 points)
 
-## Succinct summary of measurement methods (2 points)
+3. Succinct summary of measurement methods (2 points)
 
 # Introduction (20 points)
