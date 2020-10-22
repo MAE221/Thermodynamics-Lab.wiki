@@ -26,3 +26,6 @@ Abstract should be no longer than a paragraph.
 2. <b>Limitations of the setup (3 points)</b>. Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
 3. <b>Measurement procedure for each performance metric (5 points)</b>. How did you actually take measurements and what was measured? For example, to measure electrical power you would need a current and voltage. How did you measure each? Circuit diagrams could also be useful in this section so your audience is aware of how you acquired the necessary electrical characteristics.
 4. <b>Useful figures for understanding setup (4 points)</b>. Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
+
+# Results (25 points)
+Since each group set out to measure different performance metrics, it is a little difficult to narrow down the results 
