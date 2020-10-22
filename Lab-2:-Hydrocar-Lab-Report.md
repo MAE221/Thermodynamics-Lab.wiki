@@ -9,8 +9,8 @@ Abstract should be no longer than a paragraph.
 
 1. <b>Aim of the lab (5 points)</b>. Try to summarize the motivation and the goal of the experiments in a few sentences.
 
-2. <b>Succinct summary of main results/conclusions</b> (3 points)
+2. <b>Succinct summary of main results/conclusions (3 points)</b>
 
-3. <b>Succinct summary of measurement methods</b> (2 points)
+3. <b>Succinct summary of measurement methods (2 points)</b>
 
 # Introduction (20 points)
