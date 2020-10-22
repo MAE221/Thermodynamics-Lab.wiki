@@ -42,6 +42,6 @@ Since each group set out to measure different performance metrics, it is a littl
 
 # Conclusion (15 points)
 1. Summary of the experiments (3 points)
-2. Statement on the main results (7 points)
-3. Explain how the experiments could be improved (3 points)
-4. Future directions/recommendations for new experiments (2 points)
+2. Statement on the main results (7 points). Try to summarize the main points of your results and discussion. You could also discuss the consequences of your results. For example, your performance metric tests may suggest that the solar panel is very inefficient so more research must be conducted so that it is a more viable renewable energy resource.
+3. Explain how the experiments could be improved (3 points). Throughout the lab report, your team has acknowledged the shortcomings and large sources of error of your experiments, so here is your chance to explain how you think they can be improved. 
+4. Future directions/recommendations for new experiments (2 points). Your team may have gotten some awesome data for conducting your performance metric tests but is there a chance those experiments could be taken a little further to answer any other questions you may have regarding the performance of the car? For example, a test that attempts to measure kinetic energy is a great way to understand the efficiency between fuel cell and motor. But instead of velocity, what if you wanted to study in a future experiment the acceleration of the hydrocar?
