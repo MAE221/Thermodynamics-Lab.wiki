@@ -32,7 +32,16 @@ Since each group set out to measure different performance metrics, it is a littl
 1. <b>Calculation of the energy needed for the electrolysis/fuel cell reaction and state the type of reaction (5 points)</b>. Your team should already have the answer to this from the worksheet during Week 1 of this lab. 
 2. <b>IV curves and fitting function for the tested subsystems (5 points)</b>. In order to measure the electrical energy input/output of any of your subsystems, you will need an IV curve and a fitting function. In the Procedure/Methodology section, you should have made it clear why you need an IV curve and what purpose it serves. Make sure you write out the fitting function you used.
 3. <b>Calculation of electric energy for the tested subsystems (5 points)</b>. Using your IV curve and time history of voltage, it is possible to measure the electrical energy. Make sure you state how you integrated your time history of electrical power. 
-4. <b>Calculation of other forms of energy (kinetic or light) relevant to performance metric tests (5 points). Some of your performance metrics may include measurements of the car's top speed or the amount of light energy absorbed by the solar panel. Make sure you include those calculations in this section.
+4. <b>Calculation of other forms of energy (kinetic or light) relevant to performance metric tests (5 points)</b>. Some of your performance metrics may include measurements of the car's top speed or the amount of light energy absorbed by the solar panel. Make sure you include those calculations in this section.
 5. <b>Quantify performance metric for each test (5 points)</b>. Here is the chance for you to provide an answer to the questions/performance metrics that were proposed to be measured in the Introduction section. 
 
 # Discussion (15 points)
+1. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with past results? You may have introduced some expected performance metrics in your Introduction section and so you would mention them again here. For example, is your solar panel or hydrogen fuel cell more or less efficient than commercially available options? Explain the differences.
+2. <b>Explain the largest sources of error in the experiments (5 points)</b>. In the Introduction section, you have mentioned limitations of your setup. Can you think of any ways that those limitations may have contributed to large errors in your experiments? Attempt to quantify any large sources of error.
+3. <b>Statement on which of the tested subsystems has the greatest impact on hydrocar performance and how it could be improved (5 points)</b>. This purpose of this lab was for your lab group to think about how individual subsystems contribute to the performance of the overall system. Discuss which of the subsystems your team believes had the greatest impact on performance and how you think it could be improved. For example, in your tests you may have noticed that the hydrogen fuel cell had a very low efficiency when separating water into hydrogen and oxygen gas. How do you think the electrolysis process could be improved? Draw upon the scientific concepts discussed in the Introduction during your discussion.
+
+# Conclusion (15 points)
+1. Summary of the experiments (3 points)
+2. Statement on the main results (7 points)
+3. Explain how the experiments could be improved (3 points)
+4. Future directions/recommendations for new experiments (2 points)
