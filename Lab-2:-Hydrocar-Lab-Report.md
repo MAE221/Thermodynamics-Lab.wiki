@@ -4,6 +4,8 @@ In this document, your team will present your experimental procedure that was pr
 
 <b>The lab report will be submitted by a single member of each group. The lab report has a maximum page limit of 5 pages. Please upload the lab report through Gradescope before the start of your next week's lab.</b>
 
+A version of the lab rubric can also be found at this [link](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/Hydrocar_Rubric_Final.docx). In this rubric, it is made clear of what constitutes more points. Use this wiki page to understand the contents that you should have in your lab report and how points are allocated to each element.
+
 # Abstract (10 points)
 Abstract should be no longer than a paragraph.
 
