@@ -16,8 +16,8 @@
 * [Lab 1 Part 4 - PVT Diagrams](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
 * [Lab 2 - The Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
 * [Lab 3 - Project Kit: Thermal Challenge](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
-> * 1.  Option 1: Solar Energy (https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
-> * 2.  Option 2: Calorimeter ()
+* [Project Option 1 - Solar Energy](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+* [Project Option 2: Calorimeter]
 
 
 ## Programs
