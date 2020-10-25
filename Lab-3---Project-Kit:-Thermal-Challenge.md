@@ -1,4 +1,4 @@
-# Solar Oven
+# Design Solar Oven
 ## Introduction
 People around the world are using solar ovens to reduce reliance on firewood and coal. Even if you have electricity, a solar oven can be an effective, energy-saving way to cook your food. If you select this project, you are going to make a lightweight solar oven out of a cardboard box, which would be a portable oven for camping or your backyard.
 
@@ -19,10 +19,9 @@ The procedure of making a solar oven depends on the design you choose. Here, we 
 * Sunglasses (to protect your eyes)
 * ......
 
-## Interactive parts
+## Measurements to consider
 * Use a thermocouple to measure temperature change and calculate the power
 * Estimate of the solar power input using [solar resource data](https://www.nrel.gov/gis/solar.html)
 * Calculate thermal efficiency
-* ......
+* See how well you're able to maintain an elevated temperature in the oven; how well does it work overnight? 
 
-More details will be updated later...
