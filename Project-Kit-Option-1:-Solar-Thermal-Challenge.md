@@ -1,4 +1,4 @@
-# Design Solar Oven
+# Solar Oven
 ## Introduction
 People around the world are using solar ovens to reduce reliance on firewood and coal. Even if you have electricity, a solar oven can be an effective, energy-saving way to cook your food. If you select this project, you are going to make a lightweight solar oven out of a cardboard box, which would be a portable oven for camping or your backyard.
 
