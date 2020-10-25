@@ -28,5 +28,8 @@ Keep a record book (paper or electronic record) with notes, to do lists, sketche
 ## Part 3 – Deliverables
 
 •	Proposal (due October 30)
+
 •	Poster presentation evaluated by panel of judges (Monday November 23 @ 12:30 pm)
+
 •	Group Report (Dean’s Date: Dec 15)
+
