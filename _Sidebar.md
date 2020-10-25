@@ -17,7 +17,7 @@
 * [Lab 2 - The Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
 * [Lab 3 - Project Overview](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
 * [Project Option 1: Calorimeter](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3-Project-Kit:-Calorimeter)
-* [Project Option 2: Solar Energy](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+* [Project Option 2: Solar Energy](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3-Project-Kit:-Thermal-Challenge)
 
 ## Programs
 * [setup_photon.cpp](https://github.com/MAE221/Thermodynamics-Lab/wiki/setup_photon.cpp)
