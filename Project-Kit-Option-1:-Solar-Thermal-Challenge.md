@@ -17,6 +17,7 @@ The procedure of making a solar oven depends on the design you choose. Here, we 
 * Cotton Balls (used for insulation)
 * Duct Tape/Glue
 * Sunglasses (to protect your eyes)
+
 You're free to choose the materials for your design. The above are suggestions. 
 
 ## Measurements to consider
