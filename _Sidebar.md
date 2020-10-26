@@ -6,7 +6,8 @@
 * [Photon-MATLAB Programming Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial)
 * [MATLAB Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Tutorial)
 
-### [Technical Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines)
+### [Technical Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2:-Hydrocar-Lab-Report)
+<!---https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines)--->
 
 ## Labs
 * [Lab 1 Part 1 - Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
