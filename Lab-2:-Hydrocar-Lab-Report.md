@@ -2,7 +2,9 @@
 
 In this document, your team will present your experimental procedure that was proposed during the first week (10/19-10/23) along with your results from the proposed procedure. However, there are other elements to a lab report that are important so that anyone with an engineering/science background can understand the motivation behind your study, the underlying physics of the experiment and its results, along with some of the conclusions your team makes from the results. During lab lecture on 10/26, the structure of an effective lab report was discussed, so I would recommend reviewing your notes and the slides from that lecture in case anything is still a little confusing. But to summarize, an effective lab report can be divided into 5 sections: abstract, introduction, procedure/methodology, results/discussion, and a conclusion. In this wiki page, some the necessary elements of each of these sections will be further explained.
 
-<b>The lab report will be submitted by a single member of each group. The lab report has a maximum page limit of 5 pages. Please upload the lab report through Gradescope before the start of your next week's lab.</b>
+<b>The lab report will be submitted by a single member of each group. The lab report has a maximum page limit of 5 pages (without the Discussion section). Please upload the lab report through Gradescope before the start of your next week's lab.</b>
+
+<b>Each team member will be responsible for writing their own Discussion section. Each individual Discussion has a maximum page limit of 2 pages. Each student should upload their individual Discussion through Gradescope before the start of next week's lab.</b>
 
 A version of the lab rubric can also be found at this [link](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab2/Hydrocar_Rubric_Final.docx). In this rubric, it is made clear of what constitutes more points. Use this wiki page to understand the contents that you should have in your lab report and how points are allocated to each element.
 
@@ -37,6 +39,7 @@ Since each group set out to measure different performance metrics, it is a littl
 5. <b>Quantify performance metric for each test (5 points)</b>. Here is the chance for you to provide an answer to the questions/performance metrics that were proposed to be measured in the Introduction section. 
 
 # Discussion (15 points)
+<b>This section will be done by each team member individually and submitted separately.</b>
 1. <b>Explanation of results (5 points)</b>. In this section, your team should try to make a connection between your observed results and the scientific concepts that were discussed in the Introduction section. Can you use some scientific concepts to explain the trends that you observe? For example, if you are measuring kinetic energy to test one of your performance metrics, you may have observed that your car started to decelerate towards the end of its run. Can you explain this? 
 2. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with past results? You may have introduced some expected performance metrics in your Introduction section and so you would mention them again here. For example, is your solar panel or hydrogen fuel cell more or less efficient than commercially available options? Explain the differences.
 3. <b>Discussion of experimental error (5 points)</b>. In the Introduction section, you have mentioned limitations of your setup. Can you think of any ways that those limitations may have contributed to large errors in your experiments? Attempt to quantify any large sources of error.
