@@ -17,7 +17,7 @@ Choose one of the two themes above.
 
 2.	For solar cooker: Brainstorm some ideas for a solar cooker. Select one concept that you will design.  Determine what you will make, how you will make it, how you will test it, materials needed, and budget estimate. 
 
-Complete the proposal worksheet and upload one proposal for the lab group. Target funding: $25 per person.
+Complete the [proposal worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Thermodynamics%20Lab%20Project%20Proposal.docx) and upload one proposal for the lab group. Target funding: $25 per person.
 
 ## Part 2 – Project execution
 
