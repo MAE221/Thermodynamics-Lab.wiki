@@ -1,7 +1,10 @@
 # MAE 224 Thermo Lab Project
 
 Theme 1: Research using Calorimeter
+
 Theme 2: Design of Solar Cooker
+
+[Reimbursement Instructions](https://drive.google.com/file/d/13fpnYKUst76RjS3E-TOPuU1MH5J0IxEp/view?usp=sharing)
 
 ## Project learning objectives:
 -	To formulate a research question on energy content (Theme 1) or design of a solar cooker (Theme 2)
