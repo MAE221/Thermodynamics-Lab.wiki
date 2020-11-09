@@ -26,3 +26,11 @@ You're free to choose the materials for your design. The above are suggestions.
 * Calculate thermal efficiency
 * See how well you're able to maintain an elevated temperature in the oven; how well does it work overnight? 
 
+
+# Heat Transfer
+## Introduction
+Heat is a form of energy that passes from a body at high temperature to a body at low temperature. Heat transfer studies the generation, use, conversion and exchange of the heat between physical systems.
+Three types of heat transfer:
+* Conduction: Heat is transferred from one material to the other by direct contact
+* Convection: Heat is transferred through a fluid caused by molecular motions
+* Radiation: Energy is radiated or transmitted in the form of electromagnetic waves
