@@ -34,3 +34,10 @@ Three types of heat transfer:
 * Conduction: Heat is transferred from one material to the other by direct contact
 * Convection: Heat is transferred through a fluid caused by molecular motions
 * Radiation: Energy is radiated or transmitted in the form of electromagnetic waves
+<img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/heat_transfer.png" width="400">
+
+## Mathematical models
+### Conduction
+Thermal conduction is the transfer of internal energy by microscopic collisions of particles and movement of electrons within a body. The colliding particles, which include molecules, atoms and electrons, transfer disorganized microscopic kinetic and potential energy, jointly known as internal energy. Conduction takes place in all phases: solid, liquid, and gas. The rate at which energy is conducted as the heat between two bodies depends on the temperature difference (and hence temperature gradient) between the two bodies and the properties of the conductive interface through which the heat is transferred.
+
+The law of heat conduction, also known as Fourier's law, states that the rate of heat transfer through a material is proportional to the negative gradient in the temperature and to the area, at right angles to that gradient, through which the heat flows.
