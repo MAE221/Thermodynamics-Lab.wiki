@@ -58,3 +58,4 @@ The basic relationship for heat transfer by convection is described by Newton's 
 ### Radiation
 Thermal radiation is the emission of electromagnetic waves from all matter that has a temperature greater than absolute zero. Unlike conduction or convection, radiation does not require the presence of a medium to take place. It can occur in the vacuum, such as solar radiation. 
 
+For the radiation to turn into heat, it must strike on a surface. So it is important to study the properties of surfaces. There are three important parameters of a surface, namely absorbtivity, reflectivity and transmissivity.
