@@ -63,5 +63,13 @@ For the radiation to turn into heat, it must strike on a surface. So it is impor
 A black body or blackbody is an idealized physical body that absorbs all incident electromagnetic radiation, regardless of frequency or angle of incidence. The name "black body" is given because it absorbs radiation in all frequencies, not because it only absorbs: a black body can emit black-body radiation. 
 A black body in thermal equilibrium (that is, at a constant temperature) emits electromagnetic black-body radiation. The radiation is emitted according to Planck's law, meaning that it has a spectrum that is determined by the temperature alone, not by the body's shape or composition.
 An ideal black body in thermal equilibrium has two notable properties
-*It is an ideal emitter: at every frequency, it emits as much or more thermal radiative energy as any other body at the same temperature.
-*It is a diffuse emitter: measured per unit area perpendicular to the direction, the energy is radiated isotropically, independent of direction.
+* It is an ideal emitter: at every frequency, it emits as much or more thermal radiative energy as any other body at the same temperature.
+* It is a diffuse emitter: measured per unit area perpendicular to the direction, the energy is radiated isotropically, independent of direction.
+
+An approximate realization of a black surface is a hole in the wall of a large insulated enclosure (an oven, for example). Any light entering the hole is reflected or absorbed at the internal surfaces of the body and is unlikely to re-emerge, making the hole a nearly perfect absorber. When the radiation confined in such an enclosure is in thermal equilibrium, the radiation emitted from the hole will be as great as from any body at that equilibrium temperature.
+
+The radiation energy emitted by a black body is described by Stefan-Boltzmann law (total emissive power) and Planck's law (spectral distribution of emissive power).
+
+
+#### Practical body radiation
+Real materials emit energy at a fraction—called the emissivity—of black-body energy levels. The emissivity is a function of surface properties and direction of radiation, which makes it difficult in the real applications. Assumptions are made, such as diffusive emitter (radiation is uniform in all directions) and grey body (independent of frequency), to simplify real problems. The emissivity is only a function of temperature, and is constant in all directions and all wavelengths.
