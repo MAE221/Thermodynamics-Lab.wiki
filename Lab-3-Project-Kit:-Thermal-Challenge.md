@@ -41,3 +41,20 @@ Three types of heat transfer:
 Thermal conduction is the transfer of internal energy by microscopic collisions of particles and movement of electrons within a body. The colliding particles, which include molecules, atoms and electrons, transfer disorganized microscopic kinetic and potential energy, jointly known as internal energy. Conduction takes place in all phases: solid, liquid, and gas. The rate at which energy is conducted as the heat between two bodies depends on the temperature difference (and hence temperature gradient) between the two bodies and the properties of the conductive interface through which the heat is transferred.
 
 The law of heat conduction, also known as Fourier's law, states that the rate of heat transfer through a material is proportional to the negative gradient in the temperature and to the area, at right angles to that gradient, through which the heat flows.
+
+
+The thermal conductivity, k, is often treated as a constant, though this is not always true. While the thermal conductivity of a material generally varies with temperature, the variation can be small over a significant range of temperatures for some common materials.
+
+### Convection
+Convection is the transfer of heat due to the bulk movement of molecules within fluids (gases and liquids). Convection includes sub-mechanisms of advection (directional bulk-flow transfer of heat), and diffusion (non-directional transfer of energy or mass particles along a concentration gradient).
+Convection cannot take place in most solids because neither bulk current flows nor significant diffusion of matter can take place. Diffusion of heat takes place in rigid solids, but that is called heat conduction. Convection, additionally may take place in soft solids or mixtures where solid particles can move past each other.
+
+There are two major types of convection, namely
+* Natural convection: fluid motion is caused by buoyancy (density), for example, a hot air balloon
+* Forced convection: fluid motion is forced by external force, for example, by fans or by stirring
+
+The basic relationship for heat transfer by convection is described by Newton's law of cooling:
+
+### Radiation
+Thermal radiation is the emission of electromagnetic waves from all matter that has a temperature greater than absolute zero. Unlike conduction or convection, radiation does not require the presence of a medium to take place. It can occur in the vacuum, such as solar radiation. 
+
