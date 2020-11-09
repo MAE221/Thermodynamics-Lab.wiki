@@ -42,7 +42,6 @@ Thermal conduction is the transfer of internal energy by microscopic collisions 
 
 The law of heat conduction, also known as Fourier's law, states that the rate of heat transfer through a material is proportional to the negative gradient in the temperature and to the area, at right angles to that gradient, through which the heat flows.
 
-
 The thermal conductivity, k, is often treated as a constant, though this is not always true. While the thermal conductivity of a material generally varies with temperature, the variation can be small over a significant range of temperatures for some common materials.
 
 ### Convection
@@ -58,4 +57,11 @@ The basic relationship for heat transfer by convection is described by Newton's 
 ### Radiation
 Thermal radiation is the emission of electromagnetic waves from all matter that has a temperature greater than absolute zero. Unlike conduction or convection, radiation does not require the presence of a medium to take place. It can occur in the vacuum, such as solar radiation. 
 
-For the radiation to turn into heat, it must strike on a surface. So it is important to study the properties of surfaces. There are three important parameters of a surface, namely absorbtivity, reflectivity and transmissivity.
+For the radiation to turn into heat, it must strike on a surface. So it is important to study the properties of surfaces. There are three important parameters of a surface, namely absorptivity(<i>α</i>), reflectivity(<i>ρ</i>) and transmissivity(<i>τ</i>). These three parameters represent fraction of incident radiation being absorbed, reflected and transmitted respectively. From energy conservation, it is straightforward to know that <i>α + ρ + τ = </i>1. There are three special cases: (1) <i>α = </i>1, called absolute black body, (2) <i>ρ = </i>1, called absolute white body, and (3)<i>τ = </i>1, called absolute transparent body. Among these three, the black body is more important in theoretical study of thermal radiation.
+
+#### Black body radiation
+A black body or blackbody is an idealized physical body that absorbs all incident electromagnetic radiation, regardless of frequency or angle of incidence. The name "black body" is given because it absorbs radiation in all frequencies, not because it only absorbs: a black body can emit black-body radiation. 
+A black body in thermal equilibrium (that is, at a constant temperature) emits electromagnetic black-body radiation. The radiation is emitted according to Planck's law, meaning that it has a spectrum that is determined by the temperature alone, not by the body's shape or composition.
+An ideal black body in thermal equilibrium has two notable properties
+*It is an ideal emitter: at every frequency, it emits as much or more thermal radiative energy as any other body at the same temperature.
+*It is a diffuse emitter: measured per unit area perpendicular to the direction, the energy is radiated isotropically, independent of direction.
