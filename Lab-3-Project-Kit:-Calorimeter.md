@@ -40,6 +40,22 @@ where <br/>
 
 Many calorimeters use water as the operating fluid because it has a higher specific heat than most other common substances (1 calorie/gram at standard conditions).  Keep in mind that the specific heat of any substance is typically a function of temperature, but we can often approximate it as constant if our range of temperatures is modest.  
 
+## Viewing the Bomb Calorimeter on Campus
+
+1. Setup the [Princeton VPN](https://workcontinuity.princeton.edu/remoteaccess)
+
+2. Install the [Amcrest Chrome app](https://chrome.google.com/webstore/detail/amcrest-web-view/oddndbjhpcpopbebhonolceinkbnheih?hl=en-US)
+
+3. In the Chrome browser, navigate to: [chrome://apps/](chrome://apps/)
+
+4. Launch the “Amcrest Web View” app
+
+5. In Amcrest Web View, enter the remote camera's IP address: [http://cee4.princeton.edu/](http://cee4.princeton.edu/)
+
+6. Login:  User = admin  Password = cee102b4
+
+7. You may have to go into the “Setup” tab to do trial-and-error with the “Mirror” and “Flip” settings to get the right image orientation and pan-tilt-zoom response.  
+
 ## Tips
 
 - Calibrate your temperature instrumentation before taking measurements.  
