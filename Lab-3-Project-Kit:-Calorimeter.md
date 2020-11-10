@@ -40,3 +40,17 @@ where <br/>
 
 Many calorimeters use water as the operating fluid because it has a higher specific heat than most other common substances (1 calorie/gram at standard conditions).  Keep in mind that the specific heat of any substance is typically a function of temperature, but we can often approximate it as constant if our range of temperatures is modest.  
 
+## Tips
+
+- Calibrate your temperature instrumentation before taking measurements.  
+- Dry samples with large surface area are the most flammable.  If you have trouble igniting your sample, try drying it in an oven and pulverizing it.  
+- You don’t need to place your samples on the cork & nail that comes with the calorimeter.  You can use a glass/metal/ceramic dish or make your own stand out of non-flammable materials.  
+- Ensure good ventilation for combustion so that you burn as much of your sample as possible.  
+- You can adjust the temperatures range you expect to measure by use more or less water in your flask.  
+- Repeat experiments several times to get better statistical measurements.  
+
+## Safety
+
+Perform your experiments in a clean environment that is free of flammable materials.  It is recommended to cover your work space with a sheet of aluminum foil to protect your table and make clean-up easier.  Start testing with small samples to prevent large fires, then you can increase the sample size as needed.  
+
+If you burn yourself, practice basic first aid.  Cool the burned area under running water or apply a cold compress to the burned area.  Please be smart about playing with fire!  
