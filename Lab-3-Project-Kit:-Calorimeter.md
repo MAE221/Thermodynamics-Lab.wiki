@@ -58,6 +58,9 @@ For a more detailed overview on the theory of a bomb calorimeter, checkout [this
 
 7. You may have to go into the “Setup” tab to do trial-and-error with the “Mirror” and “Flip” settings to get the right image orientation and pan-tilt-zoom response.  
 
+Here is the calibration data for the bomb calorimeter taken during lab:
+[Tuesday](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/bomb_calibration_Tues.xlsx)
+
 ## Tips
 
 - Calibrate your temperature instrumentation before taking measurements.  
