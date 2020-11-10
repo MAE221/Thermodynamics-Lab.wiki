@@ -40,6 +40,8 @@ where <br/>
 
 Many calorimeters use water as the operating fluid because it has a higher specific heat than most other common substances (1 calorie/gram at standard conditions).  Keep in mind that the specific heat of any substance is typically a function of temperature, but we can often approximate it as constant if our range of temperatures is modest.  
 
+For a more detailed overview on the theory of a bomb calorimeter, checkout [this textbook chapter](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/Chapter%202%20Measurement%20of%20Heat%20of%20Combustion%20using%20a%20Bomb%20Calorimeter.pdf).
+
 ## Viewing the Bomb Calorimeter on Campus
 
 1. Setup the [Princeton VPN](https://workcontinuity.princeton.edu/remoteaccess)
