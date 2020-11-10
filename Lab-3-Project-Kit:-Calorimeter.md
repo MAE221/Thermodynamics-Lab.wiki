@@ -48,6 +48,7 @@ Many calorimeters use water as the operating fluid because it has a higher speci
 - Ensure good ventilation for combustion so that you burn as much of your sample as possible.  
 - You can adjust the temperatures range you expect to measure by use more or less water in your flask.  
 - Repeat experiments several times to get better statistical measurements.  
+- You can consider making modifications to your calorimeter to try and improve the measurements.  
 
 ## Safety
 
