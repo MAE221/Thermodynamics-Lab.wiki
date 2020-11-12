@@ -61,6 +61,9 @@ For a more detailed overview on the theory of a bomb calorimeter, checkout [this
 Here is the calibration data for the bomb calorimeter taken during lab:
 [Tuesday](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/bomb_calibration_Tues.xlsx)
 
+Here is the calibration data for the bomb calorimeter taken during lab:
+[Thursday](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/Thursday%20Cal%20.982g.xlsx)
+
 ## Tips
 
 - Calibrate your temperature instrumentation before taking measurements.  
