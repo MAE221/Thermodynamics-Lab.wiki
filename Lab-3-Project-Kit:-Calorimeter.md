@@ -14,7 +14,7 @@ One simple type of constant pressure calorimeter is the "coffee cup" calorimeter
 
 <p align="center">
   <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/bomb_calorimeter.jpg" width="400"
-alt="pressure_sensor">
+alt="bomb calorimeter">
 </p>
 <p align="center">
   <b>bomb calorimeter</b>
@@ -63,6 +63,20 @@ Here is the calibration data for the bomb calorimeter taken during lab:
 
 Here is the calibration data for the bomb calorimeter taken during lab:
 [Thursday](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/Thursday%20Cal%20.982g.xlsx)
+
+## Thermocouple Circuit
+
+The thermocouple circuit that you used in [Lab 1 Part 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2:-Walkthrough) should be adequate for this project.  However, you will need to edit the MATLAB code from that lab to continuously record temperatures.  Even though we only need the initial and maximum temperatures, it will be helpful to have the full time history in order to properly identify the peak temperature.  Remember to reference the [MATLAB Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Tutorial) for help with editing the code.  
+
+If you are experiencing issues with your Photon or thermocouple, try using this circuit instead: 
+
+<p align="center">
+  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/thermocouple_circuit.png" width="800"
+alt="thermocouple circuit">
+</p>
+<p align="center">
+  <b>Thermocouple Circuit</b>
+</p>
 
 ## Tips
 
