@@ -77,6 +77,8 @@ If you are experiencing issues with your Photon or thermocouple, try using this 
   <b>Thermocouple Circuit</b>
 </p>
 
+NOTE: Gain will be 1000. Please adjust your code to take this into account. 
+
 ## Tips
 
 - Calibrate your temperature instrumentation before taking measurements.  
