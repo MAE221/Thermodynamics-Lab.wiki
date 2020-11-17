@@ -71,8 +71,7 @@ The thermocouple circuit that you used in [Lab 1 Part 2](https://github.com/MAE2
 If you are experiencing issues with your Photon or thermocouple, try using this circuit instead: 
 
 <p align="center">
-  <img src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab3/thermocouple_circuit.png" width="800"
-alt="thermocouple circuit">
+  <img src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/Final%20Project_schem.png">
 </p>
 <p align="center">
   <b>Thermocouple Circuit</b>
