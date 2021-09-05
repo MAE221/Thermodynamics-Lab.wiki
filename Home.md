@@ -40,55 +40,36 @@ Video presentation on how to write a lab report including critique of sample stu
 Guidelines for writing a lab report (similar to video). You will be writing 2 -3 such reports this semester. Lab-specific instructions will be posted with each lab. In addition, there are short completion based assignments that ensure you're on the right track towards completing the lab report. 
 
 ***
-# Lab Kits
-## Lab Kit 1 Fundamentals
+# Labs
+## Lab Fundamentals
 
 This multi-week lab covers fundamentals and will culminate in an experiment to study the Pressure-Volume-Temperature (PVT) characteristics of an ideal gas. 
 
-[Lab 1 Part 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
+[Lab 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
 <p align="left">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Lab1.png" alt="Breadboard">
 </p>
 
 In this lab, you will become familiar with various electronics equipment, understand series and parallel circuits, resistors, measuring voltage and current. You will use both a multimeter as well as your Photon. 
 
-[Lab 1 Part 2 Temperature Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
+[Lab 2 Temperature Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
 <p align="left">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/Lab2.png" alt="Thermocouple">
 </p>
 
 In this lab, you will become familiar with a temperature measurement sensor (Type T Thermocouple). You will record thermocouple measurements using your Photon and compare with measurements made using a dial thermometer. 
 
-[Lab 1 Part 3 Pressure Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
+[Lab 3 Pressure Measurement](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
 <p align="left">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part3/Lab3.png" alt="Pressure lungs">
 </p>
 
 In this lab, you will use a pressure sensor to measure the Maximum Inspiratory Pressure (MIP) and Maximum Expiratory Pressure (MEP) you can achieve with you lungs and record pressures using your Photon
 
-[Lab 1 Part 4 Pressure-Volume-Temperature (PVT) Relationship ](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
+[Lab 4 Pressure-Volume-Temperature (PVT) Relationship ](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
 <p align="left">
   <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/Lab4.png" alt="Syringe">
 </p>
 
 In this lab, you will measure pressure, volume, and temperature to study the PVT characteristics of an ideal gas.
 
-
-## Lab Kit 2 Application: Energy Conversion Device
-
-[Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
-<p align="left">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab2/hydrocar.png" alt="Hydrocar">
-</p>
-
-In this lab, you will study the concepts of energy conversion and efficiency as  they apply to a solar-powered hydrogen fuel cell car. 
-
-
-## Lab Kit 3 Lab Project
-
-[Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
-<p align="left">
-  <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
-</p>
-
-This will be an opportunity to use your creativity and select from one of two projects to pursue as your final lab project.
