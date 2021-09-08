@@ -1,6 +1,6 @@
 ```
 %{
-See this site for info on how to connect to 
+See this site for info on how to connect to
 serial pots in matlab:
 https://www.mathworks.com/help/matlab/ref/serialport.html
 
@@ -14,7 +14,7 @@ classdef Photon < IP_Photon
     
     % Gets properties of Photon (name, access token, and port)
     properties (SetAccess = protected, GetAccess = private)
-        port; 
+        port;
         p_serial;
         p_cleaner;
     end
@@ -36,13 +36,13 @@ classdef Photon < IP_Photon
         f_GETPIN = 10;
         f_DISCONNECT = 11;
     end
-
+    
     methods
         
         % Creates Photon object
         function obj = Photon(name, accesstoken, port)
             obj = obj@IP_Photon(name, accesstoken);
-
+            
             % If port isn't given, turn off usb functionality
             if nargin == 2
                 port = '';
@@ -50,8 +50,8 @@ classdef Photon < IP_Photon
             if strcmp(strtrim(port), '')
                 % tell the student usb functionality is off
                 warning(strcat('No port was given when creating this photon object; ',...
-                'MATLAB will not be able to communicate with your photon through usb.'));
-
+                    'MATLAB will not be able to communicate with your photon through usb.'));
+                
                 % set the port to 'NOPORT' so MATLAB knows not to use usb
                 obj.port = 'NOPORT';
             elseif nargin == 3
@@ -67,7 +67,7 @@ classdef Photon < IP_Photon
                         end
                     end
                 end
-
+                
                 % make sure the photon is connected to a valid prot
                 obj.serial_reconnect()
                 
@@ -84,7 +84,7 @@ classdef Photon < IP_Photon
                 w = warning('off', 'instrument:stopasync:invalid'); % suppresses a warning that keeps coming up
                 stopasync(p);
                 warning(w); % turns the warning back on
-
+                
                 % fully close the port
                 fclose(p);
                 delete(p);
@@ -114,7 +114,7 @@ classdef Photon < IP_Photon
             resp = obj.isConnected();
             resp = obj.isConnected();
         end
-
+        
         % Disconnect from wifi, Returns true if able, false otherwise
         function resp = disconnect(obj)
             if obj.isConnected() & ~strcmp(obj.port, 'NOPORT')
@@ -125,8 +125,8 @@ classdef Photon < IP_Photon
             end
             resp = ~obj.isConnected();
         end
-
-        %{ 
+        
+        %{
             Returns true if the photon is connected to the cloud,
             false otherwise.
 
@@ -136,19 +136,19 @@ classdef Photon < IP_Photon
             % set resp to true by default, that way, if the photon is not connected by
             % usb, isConnected tells the other methods to use the cloud
             resp = true;
-
+            
             % Check if connected
             if ~strcmp(obj.port, 'NOPORT')
                 % Make sure it is valid
                 if ~Photon.valid(obj.p_serial)
                     obj.serial_reconnect();
                 end
-
+                
                 % Clear the serial in
                 if obj.p_serial.BytesAvailable
                     fread(obj.p_serial, obj.p_serial.BytesAvailable, "uint8");
                 end
-
+                
                 % ask the photon if it is connected to wifi
                 fwrite(obj.p_serial, obj.f_ISCONNECTED, "uint8");
                 if ~fread(obj.p_serial, 1, "uint8")
@@ -157,12 +157,12 @@ classdef Photon < IP_Photon
                 end
             end
         end
-
+        
         %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
         %{
-            The following functions are implmented for both usb and the cloud. 
+            The following functions are implmented for both usb and the cloud.
             Each one follows the following general process:
-            - checks if the object is connected to the internet w/ 
+            - checks if the object is connected to the internet w/
               obj.isConnected(). If so, it calls the internet version
             - else:
                 - sends a byte from the list of constants on lines 32 to 42
@@ -173,7 +173,7 @@ classdef Photon < IP_Photon
             (now IP_Photon).
         %}
         %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+        
         % Returns the pin mode (input or output) of pin and prints its mode
         function feedback = getPinMode(obj,pin)
             if obj.isConnected()
@@ -181,9 +181,9 @@ classdef Photon < IP_Photon
             else
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_GETPINMODE, double(pin)], "uint8");
-
+                
                 % Get & use the response
-                feedback = fread(obj.p_serial, 1, "uint8"); 
+                feedback = fread(obj.p_serial, 1, "uint8");
                 if feedback == 1
                     fprintf('INPUT\n')
                 else
@@ -191,7 +191,7 @@ classdef Photon < IP_Photon
                 end
             end
         end
-
+        
         %setInput pin
         function feedback = setInput(obj,pin)
             if obj.isConnected()
@@ -199,7 +199,7 @@ classdef Photon < IP_Photon
             else
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_SETINPUT, double(pin)], "uint8");
-
+                
                 % Get & use the response
                 feedback = fread(obj.p_serial, 1, "uint8");
             end
@@ -212,7 +212,7 @@ classdef Photon < IP_Photon
             else
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_SETOUTPUT, double(pin)], "int8");
-
+                
                 % Get & use the response
                 feedback = fread(obj.p_serial, 1, "int8");
             end
@@ -225,10 +225,10 @@ classdef Photon < IP_Photon
             else
                 % Make sure its an input pin
                 obj.setInput(pin);
-
+                
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_ANALOGREAD, double(pin)], "uint8");
-
+                
                 % Get & use the response
                 feedback = fread(obj.p_serial, 1, "uint16"); %Read in as bit value
                 feedback = feedback .* 3.33 ./ 2^12; %Convert from 12 bit value
@@ -242,14 +242,14 @@ classdef Photon < IP_Photon
             else
                 % Make sure its an input pin
                 obj.setInput(pin);
-
+                
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_DIGITALREAD, double(pin)], "uint8");
-
+                
                 % Get & use the response
                 feedback = fread(obj.p_serial, 1, "uint8");
             end
-
+            
             feedback = (feedback ~= 0) * 1
         end
         
@@ -258,25 +258,45 @@ classdef Photon < IP_Photon
             if obj.isConnected()
                 feedback = analogWrite@IP_Photon(obj, pin, value);
             else
-                if value<0.0 || value>3.33
-                    warning('Analog voltage set outside range (0 to 3.33 V)!')
+                if strcmp('A3', pin) || strcmp ('A6', pin)
+                    if value<0.0 || value>3.33
+                        warning('Analog voltage set outside range (0 to 3.33 V)!')
+                    else
+                        value = round(value .* 4095./3.33); %Convert to 8 bit value
+                        
+                        % Make sure its an output pin
+                        obj.setOutput(pin);
+                        
+                        % Send the command and arg to the photon
+                        fwrite(obj.p_serial, [obj.f_ANALOGWRITE, double(strcat(pin,',',int2str(value)))], "uint8");
+                        
+                        % Get & use the response
+                        feedback = fread(obj.p_serial, 1, "uint8"); %Read in as bit value
+                        if (obj.p_serial.BytesAvailable)
+                            feedback = bitshift(feedback, 8) + fread(obj.p_serial, 1, "uint8");
+                        end
+                    end
                 else
-                    value = round(value .* 255./3.33); %Convert to 8 bit value
-
-                    % Make sure its an output pin
-                    obj.setOutput(pin);
-
-                    % Send the command and arg to the photon
-                    fwrite(obj.p_serial, [obj.f_ANALOGWRITE, double(strcat(pin,',',int2str(value)))], "uint8");
-
-                    % Get & use the response
-                    feedback = fread(obj.p_serial, 1, "uint8"); %Read in as bit value
-                    if (obj.p_serial.BytesAvailable)
-                        feedback = bitshift(feedback, 8) + fread(obj.p_serial, 1, "uint8");
+                    if value<0.0 || value>3.33
+                        warning('Analog voltage set outside range (0 to 3.33 V)!')
+                    else
+                        value = round(value .* 255./3.33); %Convert to 8 bit value
+                        
+                        % Make sure its an output pin
+                        obj.setOutput(pin);
+                        
+                        % Send the command and arg to the photon
+                        fwrite(obj.p_serial, [obj.f_ANALOGWRITE, double(strcat(pin,',',int2str(value)))], "uint8");
+                        
+                        % Get & use the response
+                        feedback = fread(obj.p_serial, 1, "uint8"); %Read in as bit value
+                        if (obj.p_serial.BytesAvailable)
+                            feedback = bitshift(feedback, 8) + fread(obj.p_serial, 1, "uint8");
+                        end
                     end
                 end
             end
-
+            
             feedback = feedback .* 3.33 ./ 255; % convert from 12 bit value
         end
         
@@ -287,15 +307,15 @@ classdef Photon < IP_Photon
             else
                 % Make sure its an output pin
                 obj.setOutput(pin);
-
+                
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_DIGITALWRITE, double(strcat(pin,',',int2str(value)))], "uint8");
-
+                
                 % get & use the response
                 feedback = fread(obj.p_serial, 1, "uint8");
             end
         end
-
+        
         %Returns the number that corresponds to pin. (ex: D7=7, A7=17)
         function feedback = getPin(obj,pin)
             if obj.isConnected()
@@ -303,15 +323,15 @@ classdef Photon < IP_Photon
             else
                 % Send the command and arg to the photon
                 fwrite(obj.p_serial, [obj.f_GETPIN, double(pin)], "uint8");
-
+                
                 % Get & use the response
                 feedback = fread(obj.p_serial, 1, "uint8");
             end
         end
-
+        
         %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
         %{
-            Check IP_Photon for unimplemented methods. Each of those may be used 
+            Check IP_Photon for unimplemented methods. Each of those may be used
             with the cloud but not without.
         %}
         %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -334,12 +354,12 @@ classdef Photon < IP_Photon
                 if ismember(obj.p_serial, ports)
                     val = Photon.valid(obj.p_serial);
                 end
-
+                
                 % if no valid port exists, create a new one
                 if ~val
                     % Delete any invalid connections to the port
                     instrreset;
-
+                    
                     % Reopen the port
                     obj.p_serial = serial(obj.port);
                     obj.p_serial.BaudRate = 9600;
@@ -348,7 +368,7 @@ classdef Photon < IP_Photon
             end
         end
     end
-
+    
     methods (Static)
         % Returns true if p is a valid serial port, false otherwise
         % NOTE: this is used rather than isvalid(p) because in testing
