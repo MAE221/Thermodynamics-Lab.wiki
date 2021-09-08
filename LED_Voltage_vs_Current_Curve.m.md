@@ -71,8 +71,6 @@ if voltagesOut(end) <= endVoltage
     end
 end
 
-g.connect;
-
 %%
 
 disp("Data acquisition complete. Creating figures...");
