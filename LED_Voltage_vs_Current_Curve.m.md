@@ -9,7 +9,8 @@ atoken = 'ACCESS_TOKEN';
 %Enter the serial port for your Photon. If you have trouble finding the port or connecting to the serial, leave this blank.
 port = 'PORT';
 
-% Enter the input and output ports for your device. NOTE: A3-A5 are the only analog ports which can output a signal.
+% Enter the input and output ports for your device. NOTE: A3 and A6 are the only analog ports that can output a DAC analog signal. 
+% A4 and A5 output a PWM analog signal. Ask Mike why this matters. 
 outputPin = 'ANALOG_OUTPUT';
 inputPin = 'ANALOG_INPUT';
 
