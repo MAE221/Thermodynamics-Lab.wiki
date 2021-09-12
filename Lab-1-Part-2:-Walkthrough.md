@@ -22,8 +22,7 @@ You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/b
 2. Fill the ice container with water. This will serve as the ice bath for the experiment. You can leave the ice bath container in your fridge to keep it cold
 3. Select a container that can be used for boiling water, such as a cooking pot, and fill it with water
 4. Start the process of boiling the water, such as using a stove. You will not need the boiled water yet
-## Thermocouple Type T Wire Setup
-Skip steps 1-6 since we have made the thermocouples for you for this lab.
+## Thermocouple Type T Wire Setup (You may skip this setup since we have made the thermocouples for you in this lab)
 1. Take a sharp knife and cut down the middle of about 1 inch of brown wire shielding on the thermocouple wire. Do this for both ends. There might be a small groove that runs down the center of the thermocouple wire and this can help you guide the knife when you make your cut.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/strippedTwire.jpg">                                   
