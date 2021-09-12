@@ -19,6 +19,13 @@ port = 'PORT';
 
 g = Photon(name, atoken, port);
 
+% Enter true if you are using a serial connection and false if you are using a cloud connection. If you having issues, just put false.
+isUsingSerial = true;
+
+if isUsingSerial
+    g.disconnect;
+end
+
 %% OUR CODE
 
 numTestTemps=3; %Number of tested temperatures
@@ -38,7 +45,7 @@ for I=1:numTestTemps
 end
 
 %%
-resistor=675;
+resistor=670;
 gain=(1+100e3/resistor);
 tempVoltsAvg=mean(tempVolts,1); %Taking the average of all the rows in the same column
 tempVoltsCorr=tempVoltsAvg/gain; %Correcting the raw voltage for the gain of the system
