@@ -18,13 +18,12 @@ You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/b
 
 # Procedure
 ## Preliminary Setup
-1. Select a container (such as a drinking glass) and fill it with ice
-2. Fill the ice container with water. This will serve as the ice bath for the experiment. You can leave the ice bath container in your fridge to keep it cold
-3. Select a container that can be used for boiling water, such as a cooking pot, and fill it with water
-4. Start the process of boiling the water, such as using a stove. You will not need the boiled water yet
+1. Fill your ice container with ice and water. This will serve as the ice bath for the experiment
+2. Fill the 500mL Beaker to about 250mL
+3. Start the process of boiling the water using your hot plate
 
 ## Thermocouple Type T Wire Setup 
-(You should skip this setup since we have made the thermocouples for you in this lab)
+(You should skip this setup since we have made the thermocouples for you in this lab, <b> BUT PLEASE READ THROUGH IT SO YOU UNDERSTAND HOW THIS WAS DONE)
 1. Take a sharp knife and cut down the middle of about 1 inch of brown wire shielding on the thermocouple wire. Do this for both ends. There might be a small groove that runs down the center of the thermocouple wire and this can help you guide the knife when you make your cut.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/strippedTwire.jpg">                                   
@@ -111,7 +110,7 @@ You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/b
 </p>
 
 2. Plug in your Photon and turn on your multimeter to the 20V setting. At this point, there should be a reading on your multimeter. This value should be around 0.13V. Record the voltage. If the voltages are slightly off, double check the twisted leads of the active and cold junctions. Try to get as many twists in as possible to ensure that the leads of the red and blue wires are touching
-3. Try submerging your active junction in the ice bath with the cold junction. The multimeter should be reading 0V. Record the voltage.
+3. Try submerging your active junction in the ice bath with the cold junction. The multimeter should be reading 0V. If it does not, call your lab AI over. Record the voltage.
 4. Once you have your boiling water ready, submerge the active junction in the boiling water. The voltmeter should be reading around 0.6V, but may be less if your water wasn't completely boiling. Record the voltage.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/activeHot.jpg">                                   
