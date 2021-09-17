@@ -55,10 +55,10 @@ You can find the worksheet [here](https://github.com/MAE221/Thermodynamics-Lab/b
 
 
 
-## Photon Circuit Setup
-1. Insert the Photon on your breadboard. Make sure your Photon is not being powered: you should never change/build your circuit when it is powered.
-2. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
-3. Use the following circuit drawing (Figure 4) and pin-out diagram (Figure 5) to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623. Be aware that pin 1 corresponds to the corner of the chip that has the small circular indent (Figure 6). Take note that pins 3,4,5 are all connected to ground. Remember, you can always double check your resistor's value using the resistance measurement settings on your multimeter. You want to ensure that you have the correct value as that will effect the gain of your circuit. Record that value. Do not worry about making any connections to your thermocouple wire. Those will be handled in a future step.
+## Circuit Setup
+1. Insert the AD623 onto the breadboard. Make sure the AD623 straddles the central channel on your breadboard (all pins need to be isolated from one another)
+2. Turn on the bipolar power supply on the bench and set the ground for each side. Set one side to output +5V and one side to output -5V. 
+3. Use the following circuit drawing (Figure 4) and pin-out diagram (Figure 5) to build the circuit. Use the Vin pin on your Photon to supply the 5V needed for the AD623. Be aware that pin 1 corresponds to the corner of the chip that has the small circular indent (Figure 6). Take note that pins 3 and 5 are connected to ground. Remember, you can always double check your resistor's value using the resistance measurement settings on your multimeter. You want to ensure that you have the correct value as that will effect the gain of your circuit. Record that value. Do not worry about making any connections to your thermocouple wire. Those will be handled in a future step.
 <p align="center">
    <img width="65%" height="65%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/Lab2Circuit.png">                                   
 </p>
