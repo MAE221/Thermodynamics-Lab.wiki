@@ -51,7 +51,7 @@ Immerse one of the twisted junctions in a cup of ice water. This will be your CJ
 Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and their function. Use your clip to clip patch cables to connect one blue wire to pin 2 and the other blue wire to pin 3.
 
 <p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/circuit.PNG">                                   
+   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/Final%20Project_schem.png">                                   
 </p>
 <p align="center">
    <b>Figure 3</b>   
