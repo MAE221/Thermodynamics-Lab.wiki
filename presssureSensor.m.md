@@ -12,8 +12,8 @@ port = 'Port';
 % Change it to the analog pin connected to the sensor output (A0 to A5)
 read_pin = 'A5';      
 % change the value here to the resistance you are using.
-Resistance_1 = 1000;
-Resistance_2 = 1000;
+Resistance_1 = 10000;
+Resistance_2 = 10000;
 
 
 vIn = 4.8;
@@ -21,6 +21,14 @@ pMax = 34473.8;
 pMin = -34473.8;
 
 g = Photon(name, atoken, port);
+
+% Enter true if you are using a serial connection and false if you are using a cloud connection. If you having issues, just put false.
+isUsingSerial = true;
+
+if isUsingSerial
+    g.disconnect;
+end
+
 
 Pressure_atmosphere = 101325; %Pa, or 14.696 psi
 
