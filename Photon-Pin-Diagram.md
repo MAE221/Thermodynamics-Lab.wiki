@@ -5,7 +5,8 @@ Here is the pin diagram for the Particle Photon.
 </p>
 
 Things to note:
-* Only pin A3-A5 can write an analog signal.
+* Only pin A3 and A6 can write a direct analog signal.
+* Only pin A4 and A5 can write a PWM analog signal. 
 * Pins A0-A5 can read an analog signal. 
 * All digital pins can write and read digital signals.
 
