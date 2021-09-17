@@ -155,7 +155,7 @@ This [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Pa
 The relation between resistance and temperature is detailed in this [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/TempResistanceCurvesGuide.pdf), but this function is already provided for you in the MATLAB script. 
 
 <p align="center">
-  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/temperature_circuit.png" alt="temperature_circuit">
+  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/temperature_circuit1.png" alt="temperature_circuit">
 </p>
 <p align="center">
   <b>Figure 2: Temperature Measurement Circuit</b>
