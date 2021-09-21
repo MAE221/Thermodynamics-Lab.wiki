@@ -1,4 +1,11 @@
 ```
+% To use this program, you will fill in the port and inputPin variables and
+% hit run. Your first data point will be at freezing so make sure your
+% active junction is submerged in your ice cup. Once the code pauses, take
+% out the active junction and leave it in the air for a few minutes before
+% restarting the program. After this data point, take data from boiling
+% water. 
+
 clear all
 close all
 clc
@@ -11,13 +18,15 @@ name = 'NAME';
 
 atoken = 'TOKEN';
 
-% Enter the port your Photon is connected to. If you have trouble with
-% this, leave it blank and the Photon will connect via the Cloud (though
-% much slower than the port)
-
 port = 'PORT';
 
+inputPin = 'PIN';
+
 g = Photon(name, atoken, port);
+
+resistorGain=100;
+resistor1VoltageDivider = 1000;
+resistor2VoltageDivider = 2000;
 
 % Enter true if you are using a serial connection and false if you are using a cloud connection. If you having issues, just put false.
 isUsingSerial = true;
@@ -29,13 +38,13 @@ end
 %% OUR CODE
 
 numTestTemps=3; %Number of tested temperatures
-numTests=10; %Number of tests per temperature
+numTests=50; %Number of tests per temperature
 tempVolts=zeros(numTests,numTestTemps); %initializing the matrix
 
 for I=1:numTestTemps
     for i=1:numTests
         disp('Taking voltage measurements');
-        tempVolts(i,I)=g.analogRead('A4');
+        tempVolts(i,I)=g.analogRead(inputPin);
         %Output will be formatted as a matrix. You can look at the values
         %in the Matlab Workspace. Each column is for a different
         %temperature case and each row represents a different measurement 
@@ -45,11 +54,13 @@ for I=1:numTestTemps
 end
 
 %%
-resistor=670;
-gain=(1+100e3/resistor);
+
+gain=(1+100e3/resistorGain);
 tempVoltsAvg=mean(tempVolts,1); %Taking the average of all the rows in the same column
+voltageDividerCoeff = (resistor1VoltageDivider + resistor2VoltageDivider) / resistor2VoltageDivider;
+tempVoltsAvg = tempVoltsAvg * voltageDividerCoeff;
+
 tempVoltsCorr=tempVoltsAvg/gain; %Correcting the raw voltage for the gain of the system
-dialTemps=([0,0,0]-32)*(5/9); %fahrenheit to celsius
 %Useful place to store dial temp information
 tempPhoton=zeros(1,numTestTemps);%Initializing matrix
 for I=1:numTestTemps
