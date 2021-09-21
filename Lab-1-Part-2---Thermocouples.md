@@ -36,7 +36,7 @@ This situation can be remedied in one of two ways. One way is to use an electron
    <b>Figure 2</b>   
 </p>
 
-Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for this experients aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
+Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for these experiments aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
 
 ## Setting up the Type T Thermocouple Wire
  
@@ -72,15 +72,19 @@ https://render.githubusercontent.com/render/math?math=V_{out} = (1 %2B \frac{100
   <b>Equation 1</b>
 </p>
 
+**NOTE**: Please hook up the resistor using wires and wire clips instead of just plugging the resistor into the board. We have noticed that the resistor sometimes doesn't make good contact with the breadboard resulting in sporadic voltages.
+
+**NOTE**: Please follow Mike's instructions as to how the power supply will be hooked up to the circuit. Basically, you don't want to be current limited and you want to set both channels of the supply to 5 Volts. For the negative supply, you will be using a metal jumper to connect the ground and positive together. For the positive supply, you will be using a metal jumper to connect the ground and negative together. PLEASE TALK WITH MIKE OR YOUR TA TO CONFIRM YOU HAVE CONFIGURED YOUR CIRCUIT PROPERLY BEFORE TURNING ANYTHING ON!
+
 **NOTE**: On the chip, you will see a dot in one corner. The pin closest to the dot is pin 1.
 
 **NOTE**: Polarity matters so the blue wire coming from the ice bath (CJC) connects to pin 2. The blue wire coming from the active junction connects to pin 3.
 
 ## Testing the Thermocouple Circuit
 
-Connect your multimeter red clip lead to pin 6 and black to ground from your power supply using the banana plug to clip wire you were provided. You should read about ~0.13V depending on the temperature of the room. Now immerse the active junction in the ice water along with the CJC. You should read ~0V.
+Connect your multimeter red clip lead to pin 6 and black to ground from your power supply using the banana plug to clip wire you were provided. You should read about ~0.87V depending on the temperature of the room. Now immerse the active junction in the ice water along with the CJC. You should read ~0V.
 
-Boil a cup of water either on the stove or in a microwave. Immerse the active junction in the boiling water. You should read ~0.6V. Divide these voltages by the gain (calculated from Equation 1) and compare your results to the [table for a type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf).
+Boil a cup of water either on the stove or in a microwave. Immerse the active junction in the boiling water. You should read ~4.3V. Divide these voltages by the gain (calculated from Equation 1) and compare your results to the [table for a type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf).
 
 ## Use Your Photon to Make a Thermometer
 
