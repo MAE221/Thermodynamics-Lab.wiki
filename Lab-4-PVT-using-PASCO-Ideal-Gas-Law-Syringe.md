@@ -119,7 +119,10 @@ This is a good approximation for most gases under moderate pressure and temperat
 Your kit contains a 60 mL syringe. The bottom of the syringe is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature) and a pressure sensor. You will be using a 0-700 kPa (0-101.5 psi) sensor shown in Figure 1.
 
 <p align="center">
-  <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/pressure_sensor.png" alt="pressure_sensor">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Sensor.png">
+</p>
+<p align="center">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/sensor_diagram.png">
 </p>
 <p align="center">
   <b>Figure 1 MPX 5700AP Pressure Sensor</b>
