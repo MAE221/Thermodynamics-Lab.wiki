@@ -184,7 +184,7 @@ Remember to connect the +5 and GND of both dividers as shown in Figure 2.
 # The PVT Apparatus
 
 <p align="center">
-  <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PASCOplunger_cropped.png" alt="PVT_apparatus">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PASCOplunger_cropped.png" alt="PVT_apparatus">
 </p>
 <p align="center">
   <b>Figure 3: PVT Apparatus</b>
