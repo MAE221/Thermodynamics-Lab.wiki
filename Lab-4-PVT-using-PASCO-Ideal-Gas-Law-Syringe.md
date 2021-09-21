@@ -122,7 +122,7 @@ Your kit contains a 60 mL syringe. The bottom of the syringe is instrumented wit
   <img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Sensor.png">
 </p>
 <p align="center">
-  <img width="60%" height="60%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/sensor_diagram.png">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/sensor_diagram.png">
 </p>
 <p align="center">
   <b>Figure 1 MPX 5700AP Pressure Sensor</b>
