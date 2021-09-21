@@ -6,13 +6,12 @@
 
 # Materials
 
-* Breadboards (x2 recommended)
+* Breadboard
 * Photon
-* 150 mL syringe with thermistor
-* 015PDAA5 pressure sensor
-* ICL7660 voltage convertor
+* PASCO Ideal gas law syringe with thermistor and pressure transducer
+* MPX 5700AP pressure sensor
+* +5/-5 V power supply
 * AD623 operational amplifier
-* 10 uF capacitors (x2)
 * 10 kΩ resistors (x3)
 * 4.7 kΩ resistor (or similar value)
 * wires
@@ -117,41 +116,33 @@ This is a good approximation for most gases under moderate pressure and temperat
 
 # Setting up the Electronics for the PVT Apparatus
 
-Your kit contains a 150 mL syringe and a cap. The combined volume is approximately 180 mL. 
-The cap is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature). 
-The pipe fitting connects to a pressure sensor. 
-You will be using a +/- 15 psi sensor shown in Figure 1.
+Your kit contains a 60 mL syringe. The bottom of the syringe is instrumented with a thermistor (which is simply a resistor that changes resistance proportional to temperature) and a pressure sensor. You will be using a 0-700 kPa (0-101.5 psi) sensor shown in Figure 1.
 
 <p align="center">
   <img width="80%" height="80%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part4/pressure_sensor.png" alt="pressure_sensor">
 </p>
 <p align="center">
-  <b>Figure 1</b>
+  <b>Figure 1 MPX 5700AP Pressure Sensor</b>
 </p>
 
 # Measuring Pressure
 
-Construct a circuit using the [ASDXRRX015PDAA5](http://www.farnell.com/datasheets/1765461.pdf) pressure sensor, following the analog output in Figure 1. 
+Construct a circuit using the [MPX5700AP](https://www.meditronik.com.pl/doc/b0-b9999/mpx5700.pdf) pressure sensor, following the analog output in Figure 1. 
 Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. 
 Pin 3 is the output of the pressure sensor and connects to analog input A0 on the Photon.  
 
-Move the plunger of the syringe to the 150mL position. 
-Use the 1/16" inner-diameter tube to connect the top port (port 1) of the pressure sensor to the cap on the syringe. 
-
 As noted in the datasheet, this pressure sensor has the same transfer function as the one from [Lab 1 Part 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers) (see Equation 2). 
-However, the pressure range for this sensor is ±15 psi and the accuracy is ±2%. 
+However, the pressure range for this sensor is 0-700 kPa (0-101.5 psi) and the accuracy is ±2.5%. 
 
 # Measuring Temperature
 
 Construct the circuit in Figure 2. 
-This circuit has 3 parts. 
-Part 1 is changing the single voltage supply from the Photon to a dual supply using the [ICL7660](https://datasheets.maximintegrated.com/en/ds/ICL7660-MAX1044.pdf). 
-Part 2 is wiring the amplifier using the [AD623](https://www.analog.com/media/en/technical-documentation/data-sheets/ad623.pdf), which is the same op-amp we used in [Lab 1 Part 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples). 
-Part 3 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
+This circuit has 2 parts. 
+Part 1 is wiring the amplifier using the [AD623](https://www.analog.com/media/en/technical-documentation/data-sheets/ad623.pdf), which is the same op-amp we used in [Lab 1 Part 2](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples). 
+Part 2 is using the thermistor embedded in the cap in a voltage divider on pin 2 of the amplifier and a reference voltage divider on pin 3. 
 
 A thermistor is simply a resistor whose resistance is dependent on temperature (more dependent than standard resistors). 
-The thermistor we are using is RL0503-5820-97-MS. 
-This [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/NTC_Type_MS_Datasheet.pdf) states the accuracy is ±1C at 25C, and we can assume this accuracy for the range of temperatures we will be measuring. 
+The thermistor we are using is PS-2125. The accuracy is ±0.5C and we can assume this accuracy for the range of temperatures we will be measuring. 
 The relation between resistance and temperature is detailed in this [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/TempResistanceCurvesGuide.pdf), but this function is already provided for you in the MATLAB script. 
 
 <p align="center">
@@ -163,21 +154,9 @@ The relation between resistance and temperature is detailed in this [datasheet](
 
 ## Notes on constructing the circuit
 
-You may want to use one breadboard for the Photon and pressure sensor and the other for the circuit in Figure 2. 
-The breadboards should snap together. 
-
 ### Part 1
 
-C1 and C2  are electrolytic capacitors so polarization is important. 
-Notice that C1 positive leg (longer) connects to pin 2 and the negative leg (shorter) connects to pin 4. 
-C2 positive leg (longer) connects to GND and the negative leg (shorter) connects to pin 5. 
-The negative/GND leg of the capacitor has the light color strip. 
-
-The +/- 5 volt output are pins 8 and 5 respectively. 
-
-### Part 2
-
-Connect the + and - output of the ICL7660 pins 8 and 5 to the + and – input pins 7 and 4 on the AD623. 
+Connect the + and - output of the Power Supply to the + and – input pins 7 and 4 on the AD623. 
 This is the power for the amplifier. 
 
 Rg is the gain resistor 4.7kΩ (yellow-pink-red). 
@@ -189,7 +168,7 @@ Pin 6 is the amplified output that connects to the analog input AI1 of the Photo
 
 Pins 2 and 3 are the signals to be compared and the difference amplified. 
 
-### Part 3
+### Part 2
 
 Construct 2 voltage dividers. 
 The first divider will be the thermistor as R1 and a 10kΩ resistor as R2 (brown-black-orange). 
@@ -215,17 +194,16 @@ At this point you should have the thermistor connected to the temperature measur
 Edit [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m) to record the increase in pressure and temperature with your Photon. 
 If you need help with coding in MATLAB, refer to the [MATLAB Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Tutorial). 
 
-Take at least 4 measurements over a range of volumes (we recommend 180, 160, 140, 120 mL). 
-Note that the cap adds 30 mL to the reading on the syringe. 
-The uncertainty in the volume measurement is half of the smallest increment marking (±2.5 mL). 
+Take at least 4 measurements over a range of volumes (we recommend 60, 50, 40, 30 mL). 
+The uncertainty in the volume measurement is half of the smallest increment marking (±0.5 mL). 
 This is the data you need to complete the [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx). 
 
 If you need help with the uncertainty calculations, you can reference the error analysis section of the [Technical Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines). 
 
 ### Tip
 
-Make sure the cap is pressed firmly on the syringe, and hold the cap in one hand while compressing the plunger. 
-If the cap pops off just reinstall it firmly on the syringe. 
+Hold the base of the syringe firmly against the table, and slap the	 plunger	all the	way down as quickly as possible	using the palm of your hand. Hold the plunger fully compressed until the pressure and	temperature readings stabilize (less than 30 seconds).
+
 To readjust the plunger disconnect the tube from the pressure sensor first, then reconnect it for your next data point. 
 
 <p align="center">
@@ -233,11 +211,4 @@ To readjust the plunger disconnect the tube from the pressure sensor first, then
 </p>
 <p align="center">
   <b>Figure 4: PVT Circuit (1)</b>
-</p>
-
-<p align="center">
-  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab1Part4_circuit_2.jpg" alt="PVT_circuit_2">
-</p>
-<p align="center">
-  <b>Figure 5: PVT Circuit (2)</b>
 </p>
