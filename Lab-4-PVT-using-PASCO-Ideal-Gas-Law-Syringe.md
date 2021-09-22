@@ -210,7 +210,7 @@ Hold the base of the syringe firmly against the table, and slap the	 plunger	all
 To readjust the plunger disconnect the tube from the pressure sensor first, then reconnect it for your next data point. 
 
 <p align="center">
-  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab1Part4_circuit_1.jpg" alt="PVT_circuit_1">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4_Circuit.jpg" alt="PVT_circuit_1">
 </p>
 <p align="center">
   <b>Figure 4: PVT Circuit (1)</b>
