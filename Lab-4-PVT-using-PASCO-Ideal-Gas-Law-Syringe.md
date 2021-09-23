@@ -131,8 +131,8 @@ Your kit contains a 60 mL syringe. The bottom of the syringe is instrumented wit
 # Measuring Pressure
 
 Construct a circuit using the [MPX5700AP](https://www.meditronik.com.pl/doc/b0-b9999/mpx5700.pdf) pressure sensor, following the analog output in Figure 1. 
-Pin 2 of the sensor connects to the +5V from your Photon, and Pin 4 of the sensor connects to the GND on the Photon. 
-Pin 3 is the output of the pressure sensor and connects to analog input A0 on the Photon.  
+Pin 3 of the sensor connects to the +5V from your power supply, and Pin 2 of the sensor connects to the GND on the Photon. 
+Pin 1 is the output of the pressure sensor and connects to analog input A0 on the Photon.  
 
 As noted in the datasheet, this pressure sensor has the same transfer function as the one from [Lab 1 Part 3](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers) (see Equation 2). 
 However, the pressure range for this sensor is 0-700 kPa (0-101.5 psi) and the accuracy is ±2.5%. 
