@@ -192,7 +192,7 @@ Remember to connect the +5 and GND of both dividers as shown in Figure 2.
 
 # The Experiment
 
-At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor, as shown in Figures 4 and 5.
+At this point you should have the thermistor connected to the temperature measurement electronics and the pressure tube connected to the sensor, as shown in Figure 4.
 
 Edit [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m) to record the increase in pressure and temperature with your Photon. 
 If you need help with coding in MATLAB, refer to the [MATLAB Tutorial](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Tutorial). 
