@@ -208,7 +208,7 @@ If you need help with the uncertainty calculations, you can reference the error 
 Set the initial volume in the syringe to 60mL. Push the plunger down to 50mL and wait a few seconds before recording the data using the matlab code.  Without disconnecting the tube to the pressure sensor, from the 50mL mark press the plunger to 40mL and repeat for 40mL to 30mL.
 
 <p align="center">
-  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4_Circuit.jpg" alt="PVT_circuit_1">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4_CircuitNew.jpg alt="PVT_circuit_1">
 </p>
 <p align="center">
   <b>Figure 4: PVT Circuit </b>
