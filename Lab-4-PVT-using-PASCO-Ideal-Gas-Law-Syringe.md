@@ -149,7 +149,7 @@ The thermistor we are using is PS-2125. The accuracy is ±0.5C and we can assume
 The relation between resistance and temperature is detailed in this [datasheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/TempResistanceCurvesGuide.pdf), but this function is already provided for you in the MATLAB script. 
 
 <p align="center">
-  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/CircuitNew.png" alt="temperature_circuit">
+  <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/CircuitNew.PNG" alt="temperature_circuit">
 </p>
 <p align="center">
   <b>Figure 2: Temperature Measurement Circuit</b>
