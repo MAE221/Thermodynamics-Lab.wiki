@@ -205,9 +205,7 @@ If you need help with the uncertainty calculations, you can reference the error 
 
 ### Tip
 
-Hold the base of the syringe firmly against the table, and slap the	 plunger	all the	way down as quickly as possible	using the palm of your hand. Hold the plunger fully compressed until the pressure and	temperature readings stabilize (less than 30 seconds).
-
-To readjust the plunger disconnect the tube from the pressure sensor first, then reconnect it for your next data point. 
+Set the initial volume in the syringe to 60mL. Push the plunger down to 50mL and wait a few seconds before recording the data using the matlab code.  Without disconnecting the tube to the pressure sensor, from the 50mL mark press the plunger to 40mL and repeat for 40mL to 30mL.
 
 <p align="center">
   <img width="80%" height="80%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4_Circuit.jpg" alt="PVT_circuit_1">
