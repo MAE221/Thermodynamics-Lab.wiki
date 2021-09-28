@@ -11,6 +11,10 @@
 
 Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in Figure 1. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats. 
 
+<p align="center">
+   <img width="65%" height="65%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/HeatPumpCycle.PNG">                                   
+</p>
+
 ## Materials:
 * A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. 
 * An electric meter measures the Watts consumed by the motor driving the compressor. 
@@ -27,7 +31,7 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 * Adjust the throttle valve to the next mass flow rate. Wait 15 minutes for equilibrium. Repeat measurements. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis: 
-* For each test case: plot the four states on a P-h diagram, calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? 
+* For each test case: plot the four states on a [P-h diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/ph.PNG), calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? 
 * Perform an error analysis. 
 * Compare wattage measured in the motor to the power required by the compressor (based on measured states). How do they compare? 
 * Discuss results. 
