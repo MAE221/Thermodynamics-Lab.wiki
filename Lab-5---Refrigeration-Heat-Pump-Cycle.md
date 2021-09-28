@@ -19,3 +19,9 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 * ....
 * ....
 * ....
+
+# Procedure:
+* Connect T1, T2, T3, and T4 thermocouples to VI channel 0, 1, 2, and 3. 
+* Adjust the throttle valve to the desired mass flow rate. Wait 15 minutes to reach thermal equilibrium 
+* Run the VI to capture the temperatures. Record the pressures from the pressure gages. Record the mass flow rate and the wattage on the motor. 
+* Adjust the throttle valve to the next mass flow rate. Wait 15 minutes for equilibrium. Repeat measurements. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
