@@ -2,7 +2,7 @@
 
 * Understand the relationship between Pressure, Volume and Temperature for ideal gases
 * Record and plot PVT data using your Photon (template MATLAB script: [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m))
-* Complete this [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx)
+* Complete this [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4new.docx)
 
 # Materials
 
@@ -199,7 +199,7 @@ If you need help with coding in MATLAB, refer to the [MATLAB Tutorial](https://g
 
 Take at least 4 measurements over a range of volumes (we recommend 60, 50, 40, 30 mL). 
 The uncertainty in the volume measurement is half of the smallest increment marking (±0.5 mL). 
-This is the data you need to complete the [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4.docx). 
+This is the data you need to complete the [worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/Lab4new.docx). 
 
 If you need help with the uncertainty calculations, you can reference the error analysis section of the [Technical Report Guidelines](https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines). 
 
