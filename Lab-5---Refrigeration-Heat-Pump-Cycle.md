@@ -22,10 +22,10 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 * Photon
 
 ## Thermistor colors:
-*T1: blue
-*T2: brown
-*T3: orange
-*T4: green
+* T1: blue
+* T2: brown
+* T3: orange
+* T4: green
 
 ## Procedure:
 * Connect T1, T2, T3, and T4 thermocouples to VI pins A0, A1, A2, and A7, respectively. A7 is labeled 'WKP' on the Photon. 
