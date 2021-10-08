@@ -20,9 +20,6 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 * An electric meter measures the Watts consumed by the motor driving the compressor. 
 * Breadboard
 * Photon
-* ....
-* ....
-* ....
 
 ## Procedure:
 * Connect T1, T2, T3, and T4 thermocouples to VI channel 0, 1, 2, and 3. 
