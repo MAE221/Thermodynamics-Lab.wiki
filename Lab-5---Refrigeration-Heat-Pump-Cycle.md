@@ -28,7 +28,7 @@ There are four thermistors located at different points on the heat pump. The col
 * T3, after the condenser: orange
 * T4, after the expansion valve: green
 
-The built-in thermistor circuits will be powered by the photon 3.3V power supply. Connect the thermistor voltage in to the photon '3V3' port, and the thermistor ground to photon ground. Connect the four thermistor outputs (large red cables) to pins A0, A1, A2, and A7, respectively. Pin A7 is labeled 'WKP' on the photon.
+The built-in thermistor circuits will be powered by the photon 3.3V power supply. Connect the thermistor array to the photon '3V3' port and the photon ground. Connect the four thermistor outputs (large red cables) to pins A0, A1, A2, and A7, respectively. Pin A7 is labeled 'WKP' on the photon.
 
 ## Procedure: 
 * Adjust the throttle valve to a desired mass flow rate, keeping it between 2 and 6 kg/h.
