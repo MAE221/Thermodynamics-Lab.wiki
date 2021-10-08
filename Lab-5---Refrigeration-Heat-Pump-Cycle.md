@@ -21,8 +21,14 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 * Breadboard
 * Photon
 
+## Thermistor colors:
+*T1: blue
+*T2: brown
+*T3: orange
+*T4: green
+
 ## Procedure:
-* Connect T1, T2, T3, and T4 thermocouples to VI pins A0, A1, A2, and A7 (A7 is labeled 'WKP' on the Photon). 
+* Connect T1, T2, T3, and T4 thermocouples to VI pins A0, A1, A2, and A7, respectively. A7 is labeled 'WKP' on the Photon. 
 * Adjust the throttle valve to a desired mass flow rate, keeping it between 2 and 6 kg/h.
 * Run the MATLAB script to capture the temperatures. Wait until the plotted temperature lines flatten out, indicating that the system has reached thermal equilibrium. Close the plot, and read final temperatures from the command line. At the same time, record the pressures from the pressure gauges. Record the mass flow rate and the wattage on the motor. 
 * Adjust the throttle valve to the next mass flow rate. Repeat measurements, waiting for equilibrium. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
