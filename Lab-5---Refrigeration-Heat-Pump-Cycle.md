@@ -22,10 +22,10 @@ Refrigeration and heat pump cycles are used to provide cooling or heating. In th
 * Photon
 
 ## Procedure:
-* Connect T1, T2, T3, and T4 thermocouples to VI channel 0, 1, 2, and 7 (7 is labeled 'WFP' on the Photon). 
-* Adjust the throttle valve to a desired mass flow rate, keeping it between 2 and 6. Wait 15 minutes to reach thermal equilibrium. 
-* Run the VI to capture the temperatures. Record the pressures from the pressure gauges. Record the mass flow rate and the wattage on the motor. 
-* Adjust the throttle valve to the next mass flow rate. Wait 15 minutes for equilibrium. Repeat measurements. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
+* Connect T1, T2, T3, and T4 thermocouples to VI pins A0, A1, A2, and A7 (A7 is labeled 'WKP' on the Photon). 
+* Adjust the throttle valve to a desired mass flow rate, keeping it between 2 and 6 kg/h.
+* Run the MATLAB script to capture the temperatures. Wait until the plotted temperature lines flatten out, indicating that the system has reached thermal equilibrium. Close the plot, and read final temperatures from the command line. At the same time, record the pressures from the pressure gauges. Record the mass flow rate and the wattage on the motor. 
+* Adjust the throttle valve to the next mass flow rate. Repeat measurements, waiting for equilibrium. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis: 
 * For each test case: plot the four states on a [P-h diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/ph.PNG), calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? 
