@@ -45,6 +45,7 @@ and
 https://render.githubusercontent.com/render/math?math=Q_{out}=\int^3_2mTds=m(h_3-h_2)">
 </p>
 Where m is the mass flow rate of R-134a through the heat pump system. It should be noted that the latter equality in each equation only holds in the case of a constant-pressure transition, which occurs in both the condenser and the vaporizer for our system.
+In many cases, a heat pump can have a COP greater than 1. This is possible because the pump does not just convert work into heat, but also moves heat from one environment to another. It is perfectly possible for the amount of heat moved to be greater than the amount of work put in.
 
 
 ## Materials:
