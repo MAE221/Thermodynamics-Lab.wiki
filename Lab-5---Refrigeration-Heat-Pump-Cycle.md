@@ -23,8 +23,28 @@ In this lab, we will measure the performance of a heat pump based on the vapor-c
 </p>
 
 ## Heat Pump Performance
-For a heat engine, efficiency is defined at the ratio of useful work produced to heat energy used. Because heat pumps do more than just convert energy, we instead use the coefficient of performance (COP) as a measure of how well a heat pump does its job. If Q<sub>in</sub> is the heat transferred into the system from the cold sink by the heat pump, and Q<sub>out</sub> is the heat transferred from the system to the warm sink, then W<sub>cycle</sub> = Q<sub>out</sub> - Q<sub>in</sub> is the total work put into the system (in this case by our compressor). 
+For a heat engine, efficiency is defined at the ratio of useful work produced to heat energy used. Because heat pumps do more than just convert energy, we instead use the coefficient of performance (COP) as a measure of how well a heat pump does its job. If Q<sub>in</sub> is the heat transferred into the system from the cold reservoir by the heat pump, and Q<sub>out</sub> is the heat transferred from the system to the warm reservoir, then W<sub>cycle</sub> = Q<sub>out</sub> - Q<sub>in</sub> is the total work put into the system (in this case by our compressor). If the heat pump is acting in its normal mode (i.e. its purpose is to heat the hot reservoir), then we define the COP to be the amount of heat added to the hot reservoir per unit of input work:
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=COP_{HP}=\frac{Q_{out}}{W_{cycle}}=\frac{Q_{out}}{Q_{out}-Q_{in}}">
+</p>
+If the heat pump is acting as a refrigerator (i.e. its purpose is to cool the cold reservoir), then we define the COP to be the amount of heat removed from the cold reservoir per unit of input work:
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=COP_R=\frac{Q_{in}}{W_{cycle}}=\frac{Q_{in}}{Q_{out}-Q_{in}}">
+</p>
 
+Q<sub>in</sub> and Q<sub>out</sub> can be calculated based on observed changes in working fluid temperature, entropy, pressure, and enthalpy between different points in the thermodynamic cycle:
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=Q_{in}=\int^1_4mTds=m(h_1-h_4)">
+</p>
+and
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math=Q_{out}=\int^3_2mTds=m(h_3-h_2)">
+</p>
+Where m is the mass flow rate of R-134a through the heat pump system. It should be noted that the latter equality in each equation only holds in the case of a constant-pressure transition, which occurs in both the condenser and the vaporizer for our system.
 
 
 ## Materials:
