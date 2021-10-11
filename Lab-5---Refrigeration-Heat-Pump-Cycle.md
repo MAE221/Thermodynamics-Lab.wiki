@@ -2,7 +2,7 @@
 
 ## Objectives:
 * To measure the coefficient of	performance of a refrigeration/heat pump cycle
-* To plot the state points and the cycle on a Pressure-Enthalpy	diagram
+* To plot the state points and the cycle on Pressure-Enthalpy and Temperature-Entropy diagrams
 * To determine the effect of refrigerant mass flow rate on coefficient of performance
 * Measure the electric consumption of the compressor motor and compare that with the power consumed by the compressor.
 
