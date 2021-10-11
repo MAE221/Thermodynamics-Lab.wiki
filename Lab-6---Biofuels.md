@@ -11,7 +11,7 @@ Heat of combustion depends on the thermodynamic process and the final combustion
 
 <p align="center">
   <img width="25%" height="25%" src="
-mathit{\Delta}Q = Q_R - Q_P = U_P - U_R = mathit{\Delta}U_{P-R}">
+https://render.githubusercontent.com/render/math?math={\Delta}Q = Q_R - Q_P = U_P - U_R = {\Delta}U_{P-R}">
 </p>
 <p align="center">
   <b>Equation 1</b>
