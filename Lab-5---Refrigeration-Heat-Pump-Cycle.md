@@ -19,7 +19,7 @@ When a system at a given initial state goes through a sequence of thermodynamic 
 In this lab, we will measure the performance of a heat pump based on the vapor-compression refrigeration cycle shown in Figure 1. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats. 
 
 <p align="center">
-   <img width="65%" height="65%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/HeatPumpCycle.PNG">                                   
+   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/HeatPumpCycle.PNG">                                   
 </p>
 
 ## Materials:
