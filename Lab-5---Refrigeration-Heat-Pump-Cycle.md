@@ -22,7 +22,7 @@ In this lab, we will measure the performance of a heat pump based on the vapor-c
    <img width="95%" height="95%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab_5_Heatpump/HeatPumpCycle.PNG">                                   
 </p>
 
-## Power Use and Coefficient of Performance
+## Heat Pump Performance
 For a heat engine, efficiency is defined at the ratio of useful work produced to heat energy used. Because heat pumps do more than just convert energy, we instead use the coefficient of performance (COP) as a measure of how well a heat pump does its job. 
 ## Materials:
 * A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. 
