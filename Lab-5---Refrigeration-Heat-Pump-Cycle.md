@@ -23,7 +23,10 @@ In this lab, we will measure the performance of a heat pump based on the vapor-c
 </p>
 
 ## Heat Pump Performance
-For a heat engine, efficiency is defined at the ratio of useful work produced to heat energy used. Because heat pumps do more than just convert energy, we instead use the coefficient of performance (COP) as a measure of how well a heat pump does its job. 
+For a heat engine, efficiency is defined at the ratio of useful work produced to heat energy used. Because heat pumps do more than just convert energy, we instead use the coefficient of performance (COP) as a measure of how well a heat pump does its job. If Q<sub>in</sub> is the heat transferred into the system from the cold sink by the heat pump, and Q<sub>out</sub> is the heat transferred from the system to the warm sink, then W<sub>cycle</sub> = Q<sub>out</sub> - Q<sub>in</sub> is the total work put into the system (in this case by our compressor). 
+
+
+
 ## Materials:
 * A refrigeration/heat pump apparatus instrumented to measure temperatures and pressures of the cycle. Throttle allows adjustment of mass flow rate of refrigerant. 
 * An electric meter measures the Watts consumed by the motor driving the compressor. 
