@@ -19,7 +19,7 @@ When a system at a given initial state goes through a sequence of thermodynamic 
 In this lab, we will measure the performance of a heat pump based on the vapor-compression refrigeration cycle shown in Figure 1. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats. 
 
 <p align="center">
-   <img width="95%" height="95%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/HeatPumpCycle.PNG">                                   
+   <img width="95%" height="95%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab_5_Heatpump/HeatPumpCycle.PNG">                                   
 </p>
 
 ## Materials:
@@ -35,15 +35,18 @@ There are four thermistors located at different points on the heat pump. The col
 * T3, after the condenser: orange
 * T4, after the expansion valve: green
 
-The built-in thermistor circuits will be powered by the photon 3.3V power supply. Connect the thermistor array to the photon '3V3' port and the photon ground. Connect the four thermistor outputs (large red cables) to pins A0, A1, A2, and A7, respectively. Pin A7 is labeled 'WKP' on the photon.
+The built-in thermistor circuits will be powered by the photon 3.3V power supply. Connect the thermistor array to the photon '3V3' port and the photon ground. Connect the four thermistor outputs for pins T1, T2, T3, and T4 (large red cables) to pins A0, A1, A2, and A7, respectively. Pin A7 is labeled 'WKP' on the photon.
 
-## Procedure: 
-* Adjust the throttle valve to a desired mass flow rate, keeping it between 2 and 6 kg/h.
+## Procedure:
+Measure key heat pump parameters at three different mass flow rates, following the descriptions given below. Note that every time there is a change to the mass flow rate, the system will take time to reach a new thermal equilibrium. Take care to only take new measurements once you are satisfied that the system has reached this state. 
+ 
+For each measurement:
+* Adjust the throttle valve to the desired mass flow rate, keeping it between 2 and 6 kg/h.
 * Run the MATLAB script to capture the temperatures. Wait until the plotted temperature lines flatten out, indicating that the system has reached thermal equilibrium. Close the plot, and read final temperatures from the command line. At the same time, record the pressures from the pressure gauges. Record the mass flow rate and the wattage on the motor. 
 * Adjust the throttle valve to the next mass flow rate. Repeat measurements, waiting for equilibrium. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis: 
-* For each test case: plot the four states on a [P-h diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/ph.PNG), calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? 
+* For each test case: plot the four states on a [P-h diagram](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_5_Heatpump/ph.PNG), calculate the refrigerator coefficient of performance and the heat pump coefficient of performance. How does it vary with mass flow rate? 
 * Perform an error analysis. 
 * Compare wattage measured in the motor to the power required by the compressor (based on measured states). How do they compare? 
 * Discuss results. 
