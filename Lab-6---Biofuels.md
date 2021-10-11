@@ -55,7 +55,7 @@ where a is the __stoichiometric coefficient__, which means one mole fuel needs a
 
 If we can measure the combustion heat release Q, the __heat of combustion__ (q) can be simply calculated by
 <p align="center">
-  <img width="30%" height="30%" src="
+  <img width="10%" height="10%" src="
 https://render.githubusercontent.com/render/math?math=q = Q/m">
 </p>
 <p align="center">
