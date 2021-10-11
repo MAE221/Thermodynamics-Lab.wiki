@@ -9,7 +9,7 @@
 
 ## Introduction
 
-Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, students will take measurements of fluid properties at various points throughout a heat pump cycle. They will plot results and use them to calculate important heat pump properties, including power usage and coefficient of performance (COP). Students will present their findings in a lab report. 
+Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, students will take measurements of fluid properties at various points throughout a heat pump cycle. They will plot results and use them to calculate important heat pump properties, including power usage and coefficient of performance (COP). [Students will present their findings in a lab report.](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5-Refrigeration-Heat-Pump-Cycle-Report) 
 
 
 
