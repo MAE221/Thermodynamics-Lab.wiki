@@ -38,3 +38,26 @@ https://render.githubusercontent.com/render/math?math={\Delta}H_{P-R} - {\Delta}
 </p>
 
 Here n is the total mole number, T is the gas temperature, and R is the gas constant. 
+
+## Heat of combustion of hydrocarbon fuels
+
+Let us consider the constant volume combustion of one mole of hydrocarbon fuel in oxygen. The ideal chemical reaction (completely burned) can be written as
+
+<p align="center">
+  <img width="30%" height="30%" src="
+https://render.githubusercontent.com/render/math?math=Hydrocarbon fuel + aO_2 {\rightarrow} Products + Q">
+</p>
+<p align="center">
+  <b>Equation 4</b>
+</p>
+
+where a is the __stoichiometric coefficient__, which means one mole fuel needs a mole oxygen to burn completely.
+
+If we can measure the combustion heat release Q, the __heat of combustion__ (q) can be simply calculated by
+<p align="center">
+  <img width="30%" height="30%" src="
+https://render.githubusercontent.com/render/math?math=q = Q/m">
+</p>
+<p align="center">
+  <b>Equation 5</b>
+</p>
