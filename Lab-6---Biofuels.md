@@ -44,7 +44,7 @@ Here n is the total mole number, T is the gas temperature, and R is the gas cons
 Let us consider the constant volume combustion of one mole of hydrocarbon fuel in oxygen. The ideal chemical reaction (completely burned) can be written as
 
 <p align="center">
-  <img width="30%" height="30%" <img src="https://latex.codecogs.com/svg.image?Hydrocarbon&space;fuel&space;&plus;&space;aO_2&space;{\rightarrow}&space;Products&space;&plus;&space;Q" title="Hydrocarbon + aO_2 {\rightarrow} Products + Q" />
+<img src="https://latex.codecogs.com/svg.image?Hydrocarbon&space;fuel&space;&plus;&space;aO_2&space;{\rightarrow}&space;Products&space;&plus;&space;Q" title="Hydrocarbon + aO_2 {\rightarrow} Products + Q" />
 <p align="center">
   <b>Equation 4</b>
 </p>
@@ -59,3 +59,15 @@ https://render.githubusercontent.com/render/math?math=q = Q/m">
 <p align="center">
   <b>Equation 5</b>
 </p>
+
+where m is the mass of fuel. Therefore, the question becomes how to ensure the complete combustion and how to measure the combustion heat release Q.
+
+To ensure a *complete combustion of fuel*, the amount oxygen __must__ be larger than the oxygen required for complete oxidization of fuel. For example, for methane (CH4) combustion in oxygen, the combustion reaction in Eq. 4 becomes
+<p align="center">
+  <img src="https://latex.codecogs.com/svg.image?CH_4&space;&plus;&space;2O_2&space;{\rightarrow}&space;CO_2&space;&plus;&space;2H_2O" title="CH_4 + 2O_2 {\rightarrow} CO_2 + 2H_2O" />
+</p>
+<p align="center">
+  <b>Equation 5</b>
+</p>
+
+Therefore, one mole CH4 needs two moles of oxygen to completely consume CH4 and form CO2 and H2O. The mass conservation is rewritten as
