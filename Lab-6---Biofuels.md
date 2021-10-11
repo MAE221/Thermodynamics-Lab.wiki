@@ -30,7 +30,7 @@ https://render.githubusercontent.com/render/math?math={\Delta}Q = Q_R - Q_P = H_
 Here H is the total enthalpy, H = U + pV, P is the pressure, and V is the total volume.  Therefore, from above definition, the difference in the heat of combustion between the constant pressure and the constant volume combustion is 
 
 <p align="center">
-  <img width="25%" height="25%" src="
+  <img width="30%" height="30%" src="
 https://render.githubusercontent.com/render/math?math={\Delta}H_{P-R} - {\Delta}U_{P-R} = p(V_P - V_R) = (n_P - n_R)RT">
 </p>
 <p align="center">
