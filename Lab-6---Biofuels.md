@@ -44,9 +44,7 @@ Here n is the total mole number, T is the gas temperature, and R is the gas cons
 Let us consider the constant volume combustion of one mole of hydrocarbon fuel in oxygen. The ideal chemical reaction (completely burned) can be written as
 
 <p align="center">
-  <img width="30%" height="30%" src="
-https://render.githubusercontent.com/render/math?math=Hydrocarbon fuel + aO_2 {\rightarrow} Products + Q">
-</p>
+  <img width="30%" height="30%" <img src="https://latex.codecogs.com/svg.image?Hydrocarbon&space;fuel&space;&plus;&space;aO_2&space;{\rightarrow}&space;Products&space;&plus;&space;Q" title="Hydrocarbon + aO_2 {\rightarrow} Products + Q" />
 <p align="center">
   <b>Equation 4</b>
 </p>
