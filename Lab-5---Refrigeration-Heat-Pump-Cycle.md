@@ -9,7 +9,14 @@
 
 ## Introduction
 
-Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, we will measure the performance of the vapor-compression refrigeration cycle shown in Figure 1. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats. 
+Refrigeration and heat pump cycles are used to provide cooling or heating. In this lab, students will take measurements of fluid properties at various points throughout a heat pump cycle. They will plot results and use them to calculate important heat pump properties, including power usage and coefficient of performance (COP). Students will present their findings in a lab report. 
+
+
+
+## Heat Pumps:
+When a system at a given initial state goes through a sequence of thermodynamic processes and finally returns to the initial state, the system has executed a **thermodynamic cycle**. A **heat engine** is a device which uses a thermodynamic cycle to convert the natural flow of heat energy from a hot reservoir to a cold reservoir into useful work. Most energy conversion systems used in today's society, including internal combustion engines, jet engines, and thermal power plants (coal, gas, nuclear, biomass, and geothermal) are examples of heat engines. Conversely, a **heat pump** takes work as input and uses this work to move heat "upstream" from a cold reservoir to a hot reservoir. Air conditioners, refrigerators, and ground- or air-source heat pumps are all examples of such a system. 
+
+In this lab, we will measure the performance of a heat pump based on the vapor-compression refrigeration cycle shown in Figure 1. The cycle consists of a compressor, condenser, throttle, and evaporator. In this experiment, R-134a is used as the working fluid. A compressor raises the pressure of the vapor and hence its temperature. The vapor then passes through a condenser where it releases heat to the surroundings and condenses (the heat rejected in the condenser is a measure of the performance of a heat pump). The liquid leaving the condenser is throttled to the lower pressure and then passes through the evaporator where it is heated to form a vapor (the heat absorbed in the evaporator is a measure of the performance of a refrigerator). The vapor at the exit of the evaporator enters the compressor and the cycle repeats. 
 
 <p align="center">
    <img width="65%" height="65%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/HeatPumpCycle.PNG">                                   
