@@ -34,5 +34,7 @@ Here H is the total enthalpy, H = U + pV, P is the pressure, and V is the total 
 https://render.githubusercontent.com/render/math?math={\Delta}H_{P-R} - {\Delta}U_{P-R} = p(V_P - V_R) = (n_P - n_R)RT">
 </p>
 <p align="center">
-  <b>Equation 2</b>
+  <b>Equation 3</b>
 </p>
+
+Here n is the total mole number, T is the gas temperature, and R is the gas constant. 
