@@ -67,7 +67,34 @@ To ensure a *complete combustion of fuel*, the amount oxygen __must__ be larger 
   <img src="https://latex.codecogs.com/svg.image?CH_4&space;&plus;&space;2O_2&space;{\rightarrow}&space;CO_2&space;&plus;&space;2H_2O" title="CH_4 + 2O_2 {\rightarrow} CO_2 + 2H_2O" />
 </p>
 <p align="center">
-  <b>Equation 5</b>
+  <b>Equation 6</b>
 </p>
 
-Therefore, one mole CH4 needs two moles of oxygen to completely consume CH4 and form CO2 and H2O. The mass conservation is rewritten as
+Therefore, one mole CH4 needs two moles of oxygen to completely consume CH4 and form CO2 and H2O. The __stoichiometric fuel/oxygen ratio__ can therefore be given by
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?(F/A)_s&space;=&space;\frac{m_{fuel}}{m_{air}}&space;=&space;\frac{16}{64}&space;" title="(F/A)_s = \frac{m_{fuel}}{m_{air}} = \frac{16}{64} " />
+</p>
+<p align="center">
+  <b>Equation 7</b>
+</p>
+
+In *fuel lean* and *fuel rich* cases, the *fuel/air ratio* (__FAR__) are respectively less and larger than the stoichiometric FAR. As such, it is convenient to use the ratio of actual FAR to the stoichiometric FAR to determine whether the mixture is fuel rich or fuel lean. This ratio is termed the __*mixture equivalence ratio*__,<img src="https://latex.codecogs.com/svg.image?\phi&space;" title="\phi " />, and is defined as
+
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?\phi&space;=&space;\frac{FAR}{FAR_{stoich}}&space;" title="\phi = \frac{FAR}{FAR_{stoich}} " />
+</p>
+<p align="center">
+  <b>Equation 8</b>
+</p>
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?\phi&space;>&space;1&space;" title="\phi > 1 " />, Fuel rich
+</p>
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?\phi&space;=&space;1&space;" title="\phi = 1 " />, Stoichiometric
+</p>
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?\phi&space;<&space;1&space;" title="\phi < 1 " />, Fuel lean
+</p>
