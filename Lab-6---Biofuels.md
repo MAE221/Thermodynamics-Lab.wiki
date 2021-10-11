@@ -16,3 +16,23 @@ https://render.githubusercontent.com/render/math?math={\Delta}Q = Q_R - Q_P = U_
 <p align="center">
   <b>Equation 1</b>
 </p>
+
+Here Q is the total heat and U the total internal energy, and R and p indicate the initial reactants and the final products respectively. Similarly, for __constant pressure combustion__ with the __same__ initial and final temperatures, the change of enthalpy will be converted to thermal energy: *the heat of combustion at constant pressure*
+
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math={\Delta}Q = Q_R - Q_P = H_P - H_R = {\Delta}H_{P-R}">
+</p>
+<p align="center">
+  <b>Equation 2</b>
+</p>
+
+Here H is the total enthalpy, H = U + pV, P is the pressure, and V is the total volume.  Therefore, from above definition, the difference in the heat of combustion between the constant pressure and the constant volume combustion is 
+
+<p align="center">
+  <img width="25%" height="25%" src="
+https://render.githubusercontent.com/render/math?math={\Delta}H_{P-R} - {\Delta}U_{P-R} = p(V_P - V_R) = (n_P - n_R)RT">
+</p>
+<p align="center">
+  <b>Equation 2</b>
+</p>
