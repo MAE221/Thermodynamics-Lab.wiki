@@ -49,9 +49,8 @@ Let us consider the constant volume combustion of one mole of hydrocarbon fuel i
   <b>Equation 4</b>
 </p>
 
-where a is the __stoichiometric coefficient__, which means one mole fuel needs a mole oxygen to burn completely.
+where a is the __stoichiometric coefficient__, which means one mole fuel needs a mole oxygen to burn completely. If we can measure the combustion heat release Q, the __heat of combustion__ (q) can be simply calculated by
 
-If we can measure the combustion heat release Q, the __heat of combustion__ (q) can be simply calculated by
 <p align="center">
   <img width="10%" height="10%" src="
 https://render.githubusercontent.com/render/math?math=q = Q/m">
@@ -60,9 +59,8 @@ https://render.githubusercontent.com/render/math?math=q = Q/m">
   <b>Equation 5</b>
 </p>
 
-where m is the mass of fuel. Therefore, the question becomes how to ensure the complete combustion and how to measure the combustion heat release Q.
+where m is the mass of fuel. Therefore, the question becomes how to ensure the complete combustion and how to measure the combustion heat release Q. To ensure a *complete combustion of fuel*, the amount oxygen __must__ be larger than the oxygen required for complete oxidization of fuel. For example, for methane (CH4) combustion in oxygen, the combustion reaction in Eq. 4 becomes
 
-To ensure a *complete combustion of fuel*, the amount oxygen __must__ be larger than the oxygen required for complete oxidization of fuel. For example, for methane (CH4) combustion in oxygen, the combustion reaction in Eq. 4 becomes
 <p align="center">
   <img src="https://latex.codecogs.com/svg.image?CH_4&space;&plus;&space;2O_2&space;{\rightarrow}&space;CO_2&space;&plus;&space;2H_2O" title="CH_4 + 2O_2 {\rightarrow} CO_2 + 2H_2O" />
 </p>
@@ -81,7 +79,6 @@ Therefore, one mole CH4 needs two moles of oxygen to completely consume CH4 and 
 
 In *fuel lean* and *fuel rich* cases, the *fuel/air ratio* (__FAR__) are respectively less and larger than the stoichiometric FAR. As such, it is convenient to use the ratio of actual FAR to the stoichiometric FAR to determine whether the mixture is fuel rich or fuel lean. This ratio is termed the __*mixture equivalence ratio*__,<img src="https://latex.codecogs.com/svg.image?\phi&space;" title="\phi " />, and is defined as
 
-
 <p align="center">
 <img src="https://latex.codecogs.com/svg.image?\phi&space;=&space;\frac{FAR}{FAR_{stoich}}&space;" title="\phi = \frac{FAR}{FAR_{stoich}} " />
 </p>
@@ -98,3 +95,19 @@ In *fuel lean* and *fuel rich* cases, the *fuel/air ratio* (__FAR__) are respect
 <p align="center">
 <img src="https://latex.codecogs.com/svg.image?\phi&space;<&space;1&space;" title="\phi < 1 " />, Fuel lean
 </p>
+
+Therefore, <img src="https://latex.codecogs.com/svg.image?\phi" title="\phi" /> larger, equal, and less than unity denotes fuel rich, stoichiometric, and fuel lean conditions, respectively,. Thus, from the above discussions and Eq.4, to completely consume the fuel in a combustion process, the oxygen mass (see Eq. 4) must be 
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?m_{O_2}&space;=&space;pV/RT&space;\geq&space;32a*m_F" title="m_{O_2} = pV/RT \geq 32a*m_F" />
+</p>
+<p align="center">
+  <b>Equation 9</b>
+</p>
+
+In fact, in the experiment, you know the mass of fuel (<img src="https://latex.codecogs.com/svg.image?m_F" title="m_F" />) and chamber volume V. The amount of oxygen is determined by the oxygen pressure in Eq.9. To measure the heat release Q for constant volume combustion, Eq.1 tells you that you need a system that has a very large heat capacity to absorb the combustion heat release and to keep the final temperature very close to the initial temperature. 
+
+# Setting Up the Bomb Calorimeter
+## Wiring the thermistor
+
+Measuring the temperature rise of the calorimeter due to the combustion of fuels requires a thermistor, precision 10k ohm resistor, breadboard and the 4.8V Photon power supply. A thermistor is a temperature sensitive resistor where its resistance is inversely proportional to temperature. We will be using a Pasco thermistor wand. It’s resistance is 10k ohms at 21 deg C. 
