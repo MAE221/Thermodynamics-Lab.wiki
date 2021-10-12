@@ -151,5 +151,5 @@ Then connect the output of the voltage divider to the "A1" pin on the photon as 
 <img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Photon%20Circuit.jpg" />
 </p>
 <p align="center">
-  <b>Figure 2:</b> Voltage divider circuit schematic
+  <b>Figure 3:</b> Voltage divider circuit schematic
 </p>
