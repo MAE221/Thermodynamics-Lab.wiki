@@ -148,8 +148,14 @@ Construct the circuit in the following Schematic:
 Then connect the output of the voltage divider to the "A1" pin on the photon as shown in figure 3.
 
 <p align="center">
-<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Photon%20Circuit.jpg" />
+<img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Photon%20Circuit.jpg" />
 </p>
 <p align="center">
   <b>Figure 3:</b> Voltage divider circuit schematic
 </p>
+
+## Calibration of the Bomb Calorimeter
+
+The calibration involves the operation of the calorimeter on a standard fuel sample (e.g. benzoic acid) from which the energy equivalent or effective heat capacity can be determined.  The effective heat capacity (W) of the bomb calorimeter is the heat required to raise its temperature by one degree, expressed in cal/K.  
+
+Example of calibration: By assuming a complete combustion and that the change of the heat capacity of the gas mixture before and after combustion is negligible compared with total heat capacity of water and calorimeter, the effective heat capacity can be obtained by the ratio of total heat release to the change of the temperature before and after the combustion 
