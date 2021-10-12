@@ -110,4 +110,46 @@ In fact, in the experiment, you know the mass of fuel (<img src="https://latex.c
 # Setting Up the Bomb Calorimeter
 ## Wiring the thermistor
 
-Measuring the temperature rise of the calorimeter due to the combustion of fuels requires a thermistor, precision 10k ohm resistor, breadboard and the 4.8V Photon power supply. A thermistor is a temperature sensitive resistor where its resistance is inversely proportional to temperature. We will be using a Pasco thermistor wand. It’s resistance is 10k ohms at 21 deg C. 
+Measuring the temperature rise of the calorimeter due to the combustion of fuels requires a thermistor, precision 10k ohm resistor, breadboard and the 4.8V Photon power supply. A thermistor is a temperature sensitive resistor where its resistance is inversely proportional to temperature. We will be using a Pasco thermistor wand (<b>Figure 1</b>). It’s resistance is 10k ohms at 21 deg C. 
+
+<p align="center">
+<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Thermistor.jpg" />
+</p>
+<p align="center">
+  <b>Figure 1:</b> Pasco thermistor wand
+</p>
+
+We will be using a Voltage Divider Circuit. The transfer function for this circuit is:
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?V_{out}&space;=&space;\frac{R_2}{R_1&space;&plus;&space;R_2}&space;*&space;V_{in}" title="V_{out} = \frac{R_2}{R_1 + R_2} * V_{in}" />
+</p>
+<p align="center">
+  <b>Equation 10</b>
+</p>
+
+Where <img src="https://latex.codecogs.com/svg.image?V_{out}" title="V_{out}" /> is the voltage out of the junction between <img src="https://latex.codecogs.com/svg.image?R_1" title="R_1" /> and <img src="https://latex.codecogs.com/svg.image?R_1" title="R_2" />
+
+<img src="https://latex.codecogs.com/svg.image?R_1" title="R_1" /> is the Pasco Thermistor
+
+<img src="https://latex.codecogs.com/svg.image?R_2" title="R_2" /> is the 10kOhm precision resistor
+
+<img src="https://latex.codecogs.com/svg.image?V_{in}" title="V_{in}" /> is the 4.8V power supply from the Photon
+
+Construct the circuit in the following Schematic:
+
+<p align="center">
+<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Voltage%20divider.PNG" />
+</p>
+<p align="center">
+  <b>Figure 2:</b> Voltage divider circuit schematic
+</p>
+
+Then connect the output of the voltage divider to the "A1" pin on the photon as shown in figure 3.
+
+<p align="center">
+<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Photon%20Circuit.jpg" />
+</p>
+<p align="center">
+  <b>Figure 2:</b> Voltage divider circuit schematic
+</p>
