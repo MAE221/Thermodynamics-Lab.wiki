@@ -139,7 +139,7 @@ Where <img src="https://latex.codecogs.com/svg.image?V_{out}" title="V_{out}" />
 Construct the circuit in the following Schematic:
 
 <p align="center">
-<img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Voltage%20divider.PNG" />
+<img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Voltage%20Divider.PNG" />
 </p>
 <p align="center">
   <b>Figure 2:</b> Voltage divider circuit schematic
