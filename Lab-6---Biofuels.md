@@ -128,14 +128,10 @@ We will be using a Voltage Divider Circuit. The transfer function for this circu
   <b>Equation 10</b>
 </p>
 
-Where <img src="https://latex.codecogs.com/svg.image?V_{out}" title="V_{out}" /> is the voltage out of the junction between <img src="https://latex.codecogs.com/svg.image?R_1" title="R_1" /> and <img src="https://latex.codecogs.com/svg.image?R_1" title="R_2" />
-
-<img src="https://latex.codecogs.com/svg.image?R_1" title="R_1" /> is the Pasco Thermistor
-
-<img src="https://latex.codecogs.com/svg.image?R_2" title="R_2" /> is the 10kOhm precision resistor
-
-<img src="https://latex.codecogs.com/svg.image?V_{in}" title="V_{in}" /> is the 4.8V power supply from the Photon
-
+Where <img src="https://latex.codecogs.com/svg.image?V_{out}" title="V_{out}" /> is the voltage out of the junction between <img src="https://latex.codecogs.com/svg.image?R_1" title="R_1" /> and <img src="https://latex.codecogs.com/svg.image?R_1" title="R_2" /><br/>
+<img src="https://latex.codecogs.com/svg.image?R_1" title="R_1" /> is the Pasco Thermistor<br/>
+<img src="https://latex.codecogs.com/svg.image?R_2" title="R_2" /> is the 10kOhm precision resistor<br/>
+<img src="https://latex.codecogs.com/svg.image?V_{in}" title="V_{in}" /> is the 4.8V power supply from the Photon<br/>
 Construct the circuit in the following Schematic:
 
 <p align="center">
@@ -151,7 +147,7 @@ Then connect the output of the voltage divider to the "A1" pin on the photon as 
 <img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/Photon%20Circuit.jpg" />
 </p>
 <p align="center">
-  <b>Figure 3:</b> Voltage divider circuit schematic
+  <b>Figure 3:</b> Photon Circuit
 </p>
 
 ## Calibration of the Bomb Calorimeter
@@ -159,3 +155,25 @@ Then connect the output of the voltage divider to the "A1" pin on the photon as 
 The calibration involves the operation of the calorimeter on a standard fuel sample (e.g. benzoic acid) from which the energy equivalent or effective heat capacity can be determined.  The effective heat capacity (W) of the bomb calorimeter is the heat required to raise its temperature by one degree, expressed in cal/K.  
 
 Example of calibration: By assuming a complete combustion and that the change of the heat capacity of the gas mixture before and after combustion is negligible compared with total heat capacity of water and calorimeter, the effective heat capacity can be obtained by the ratio of total heat release to the change of the temperature before and after the combustion 
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?C&space;=&space;\frac{qm_F&space;&plus;&space;l_{wire}q_{wire}}{{\Delta}T}" title="C = \frac{qm_F + l_{wire}q_{wire}}{{\Delta}T}" />
+</p>
+<p align="center">
+  <b>Equation 10</b>
+</p>
+
+where, <br/>
+C: energy equivalent of the bomb calorimeter (cal/K),<br/>
+q : heat of combustion of the standard fuel sample per unit mass at constant volume combustion in oxygen (e. g. benzoic acid q = 6,318 cal/g),<br/>  
+<img src="https://latex.codecogs.com/svg.image?m_F" title="m_F" /> : mass of the standard fuel sample (g),<br/>
+<img src="https://latex.codecogs.com/svg.image?l_{wire}" title="l_{wire}" />: length of the wire (cm),<br/>
+<img src="https://latex.codecogs.com/svg.image?q_{wire}" title="q_{wire}" />: heat of combustion per centimeter of the ignition wire (2.3 cal/cm),<br/>
+ΔT = change of temperature before and after combustion (K).
+
+<p align="center">
+<img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/BombCalorimeterSchematic.PNG" />
+</p>
+<p align="center">
+  <b>Figure 4:</b> Bomb calorimeter schematic
+</p>
