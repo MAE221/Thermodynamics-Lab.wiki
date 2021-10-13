@@ -1,6 +1,8 @@
 # Objective
 
 * Measure the heat of combustion of Biofuels per unit mass or per unit mole, in oxygen using the Bomb Calorimeter. 
+* Understand the differences in the heat of combustion between different fuels (including oxygenated fuels such as alcohol). 
+* Understand the effect of incomplete combustion on the heat of combustion.
 
 # Introduction
 ## Definition
