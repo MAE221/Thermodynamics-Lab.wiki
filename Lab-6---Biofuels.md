@@ -51,7 +51,7 @@ Let us consider the constant volume combustion of one mole of hydrocarbon fuel i
   <b>Equation 4</b>
 </p>
 
-where a is the __stoichiometric coefficient__, which means one mole fuel needs a mole oxygen to burn completely. If we can measure the combustion heat release Q, the __heat of combustion__ (q) can be simply calculated by
+where <img src="https://latex.codecogs.com/svg.image?a" title="a" /> is the __stoichiometric coefficient__, which means one mole fuel needs a mole oxygen to burn completely. If we can measure the combustion heat release Q, the __heat of combustion__ (q) can be simply calculated by
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.image?q&space;=&space;Q/m" title="q = Q/m" />
