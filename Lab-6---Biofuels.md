@@ -177,3 +177,98 @@ q : heat of combustion of the standard fuel sample per unit mass at constant vol
 <p align="center">
   <b>Figure 4:</b> Bomb calorimeter schematic
 </p>
+
+# Experiment Descriptions
+
+<b>Bio-Diesel Test Batch, Recipe and Procedure</b><br/>
+•	Potassium Hydroxide (KOH) – 2.45g <br/>
+•	Canola Oil – 500mL <br/>
+•	Methanol – 100mL <br/>
+
+<b>Experimental Equipment</b><br/>
+•	Hot Plate <br/>
+•	Thermocouple <br/>
+•	Ice Bath <br/>
+•	Matlab Program "BiofuelsThermistor.m" <br/>
+•	Blender <br/>
+•	Weight Scale <br/>
+•	Transfer Pipette (4mL) <br/>
+•	Glass Beaker (500mL) <br/>
+•	Glass Beaker (1L) <br/>
+•	Pyrex Dish <br/>
+
+<b>Safety</b>
+
+Methanol and Potassium Hydroxide (Methoxide when combined) are dangerous chemicals. Methanol if ingested can cause blindness and death. Potassium Hydroxide (KOH) can cause severe burns. Wear protective gloves and eye protection. Do not wear shorts or open toe shoes.
+In other words, minimize exposed skin. If these chemicals do contact your skin, rinse thoroughly with water. 
+
+## Creating the Biofuel
+Carefully pour 500mL of Canola oil into the 1L glass beaker. Set this aside for now.
+
+Now let’s make the Methoxide. Carefully pour 100mL of Methanol into the 500mL beaker.
+Weigh out 2.45g of Potassium Hydroxide into the Pyrex dish. Be as accurate as you can. Add the KOH to the Methanol and gently swirl until all the KOH is dissolved. 
+
+Pour the Canola oil into the blender. Add the Methoxide and secure the lid tightly.
+Turn the blender on in pulse mode to start then continue to stir using the low setting. Continue blending for 1 min.
+
+Pour this disgusting concoction into the 1L Nalgene container and secure the lid.  
+Now you must wait at least 24 hours to allow the Glycerin to separate from the Bio Diesel.
+The Glycerin will settle to the bottom.	
+
+	
+## Experimental procedures
+
+It’s a good idea to start with the high purity carbon as your first fuel sample. Note that complete combustion will require at least enough oxygen to satisfy the stoichiometric reaction, but usually more oxygen is required to actually achieve complete reaction. Therefore, you need to know how much oxygen is required from the stoichiometric mass ratio of fuel to oxygen. A bottle of charcoal along with several other fuels will be provided.  Measure out about 1 gram using the top-loading balance.  The oxygen pressure is measured using a pressure transducer mounted on the oxygen tank.  The readout is located on the bench and is calibrated in atmospheres. After preparing the bomb and turning the mixer on, run the program to collect about 1 min of base line water temperature data, then ignite the fuel.  Typical temperature rises are 2 – 3 degrees C over about 10 min.  Analyze your raw data in matlab plotting temperature vs. time. 
+
+## Experiment projects: determining the heat of combustion
+
+Choose different fuels (at one solid and two liquid fuels) in the lab and follow the experimental procedure described above. The heat of combustion (gross heat of combustion) can be computed from the measured temperature change, effective heat capacity, and burned length of the fuse wire by rewriting the above equation as
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?q&space;=&space;\frac{{\Delta}T*C-l_{wire}*q_{wire}}{m_F}" title="q = \frac{{\Delta}T*C-l_{wire}*q_{wire}}{m_F}" />
+</p>
+<p align="center">
+  <b>Equation 11</b>
+</p>
+
+Compare your results with those published in standard reference works. 
+
+# Errors and Assumptions
+
+## Incomplete combustion: 
+
+Not all of the fuel becomes CO2 and condensed H2O in the final products. For example, some of fuel may be partially oxidized into CO or form soot. As a result, the heat of combustion will be lower than the ideal case. In addition, pressure will affect the final products via the changes of the collision rate between molecules and the chemical equilibrium.
+
+## Impurity of fuel:
+
+Fuel may be contaminated by other substances. For example, when coal containing sulfur is burned not all the sulfur is oxidized as SO2 but instead carried further to SO3 which combines with water vapor to form H2SO4.  Some of the nitrogen in the bomb atmosphere is also oxidized and combined with water to form HNO3.  A correction of 13.8Kcal/mol for HNO3 and 1.4K cal/mol for each gram of sulfur converted to H2SO4 is generally applied. We will ignore the energy released from the heat of formation of these two side reactions.
+
+## Fuse-wire correction
+
+The fuse-wire generates heat through ohmic losses it presents in the firing circuit and by the heat of combustion of the portion of wire burned.  The heat input from the firing circuit will be the same as when standardizing the calorimeter so this requires no correction.  However, it would be found that the amount of wire consumed from test to test varies.  This is a simple correction and therefore must be included in your determination of the calorific value of fuels.   A correction of 2.3 cal /cm should be subtracted from your measurement.  
+
+## Adiabatic assumption 
+
+The bomb is surrounded by a quasi-adiabatic enclosure.  Therefore, a more accurate measurement is obtained by considering the preperiod and postperiod portions of the temperature vs. time curve.  By measuring temperature changes as a function of time before and after the rise period an estimation of the heat transfer through the enclosure can be obtained.  The resultant “t” is referred to as the net corrected temperature rise.  We will assume no heat is lost or gained by the calorimeter.  
+
+## Oxygen 
+	Use the compressibility factor (Z) to determine the validity of the ideal gas law when calculating the molar amount of oxygen in the bomb at high pressures.  
+
+## Water condensation
+ 	If a part of the water formed from combustion is not condensed, how will the heat of combustion change? 
+
+# Lab report content requirement
+
+Report results and calculations with at least one solid fuel and two liquid fuels.<br/>
+Compare your data with the CRC published data and calculate the accuracy.<br/>
+Do the following Error estimations or analysis  <br/>
+        a. Equipment errors <br/>
+        b. Incomplete combustion <br/>
+        c. Water vapor or condensation in bomb calorimeter. <br/>
+        d. Other possible errors in experiment assumptions. <br/>
+
+# Warnings
+Care must be taken to stay within the design limits of the apparatus.  NOT MORE THEN ONE GRAM OF CARBON (7,824 cal or 393.5 kJ/mole) EQUIVALENT of a combustible material may be burned in the oxygen atmosphere of the bomb. <br/>
+
+The oxygen pressure is RESTRICTED TO LESS THAN 2.0 MPa (20 atm). 
+
