@@ -252,10 +252,10 @@ The fuse-wire generates heat through ohmic losses it presents in the firing circ
 The bomb is surrounded by a quasi-adiabatic enclosure.  Therefore, a more accurate measurement is obtained by considering the preperiod and postperiod portions of the temperature vs. time curve.  By measuring temperature changes as a function of time before and after the rise period an estimation of the heat transfer through the enclosure can be obtained.  The resultant “t” is referred to as the net corrected temperature rise.  We will assume no heat is lost or gained by the calorimeter.  
 
 ## Oxygen 
-	Use the compressibility factor (Z) to determine the validity of the ideal gas law when calculating the molar amount of oxygen in the bomb at high pressures.  
+Use the compressibility factor (Z) to determine the validity of the ideal gas law when calculating the molar amount of oxygen in the bomb at high pressures.  
 
 ## Water condensation
- 	If a part of the water formed from combustion is not condensed, how will the heat of combustion change? 
+If a part of the water formed from combustion is not condensed, how will the heat of combustion change? 
 
 # Lab report content requirement
 
