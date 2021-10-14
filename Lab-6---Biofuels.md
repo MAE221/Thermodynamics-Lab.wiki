@@ -151,11 +151,11 @@ Then connect the output of the voltage divider to the "A1" pin on the photon as 
   <b>Figure 3:</b> Photon Circuit
 </p>
 
-## Calibration of the Bomb Calorimeter
+## Day 1: Calibration of the Bomb Calorimeter
 
-The calibration involves the operation of the calorimeter on a standard fuel sample (e.g. benzoic acid) from which the energy equivalent or effective heat capacity can be determined.  The effective heat capacity (W) of the bomb calorimeter is the heat required to raise its temperature by one degree, expressed in cal/K.  
+The calibration involves the operation of the calorimeter on a standard fuel sample (e.g. benzoic acid) from which the energy equivalent or effective heat capacity can be determined.  The effective heat capacity (C) of the bomb calorimeter is the heat required to raise its temperature by one degree, expressed in cal/K. With your photon connected with the voltage divider circuit and thermistor, download and open the BiofuelsThermistor.m matlab code.
 
-Example of calibration: By assuming a complete combustion and that the change of the heat capacity of the gas mixture before and after combustion is negligible compared with total heat capacity of water and calorimeter, the effective heat capacity can be obtained by the ratio of total heat release to the change of the temperature before and after the combustion 
+Example of calibration: By assuming a complete combustion and that the change of the heat capacity of the gas mixture before and after combustion is negligible compared with total heat capacity of water and calorimeter, the effective heat capacity can be obtained by the ratio of total heat release to the change of the temperature before and after the combustion.
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.image?C&space;=&space;\frac{qm_F&space;&plus;&space;l_{wire}q_{wire}}{{\Delta}T}" title="C = \frac{qm_F + l_{wire}q_{wire}}{{\Delta}T}" />
