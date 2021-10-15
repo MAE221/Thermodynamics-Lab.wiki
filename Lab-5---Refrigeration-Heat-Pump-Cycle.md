@@ -69,7 +69,7 @@ Measure key heat pump parameters at three different mass flow rates, following t
  
 For each measurement:
 * Adjust the throttle valve to the desired mass flow rate, keeping it between 2 and 6 kg/h.
-* Run the MATLAB script to capture the temperatures. Wait until the plotted temperature lines flatten out, indicating that the system has reached thermal equilibrium. Close the plot, and read final temperatures from the command line. At the same time, record the pressures from the pressure gauges. Record the mass flow rate and the wattage on the motor. 
+* Run the HeatPump.m MATLAB script to capture the temperatures. Wait until the plotted temperature lines flatten out, indicating that the system has reached thermal equilibrium. Close the plot, and read final temperatures from the command line. At the same time, record the pressures from the pressure gauges. Record the mass flow rate and the wattage on the motor. 
 * Adjust the throttle valve to the next mass flow rate. Repeat measurements, waiting for equilibrium. Repeat once more. You should have three data sets at three distinct refrigerant mass flow rates.
 
 ## Analysis: 
