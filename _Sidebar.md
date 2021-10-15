@@ -29,3 +29,4 @@
 * [pressureSensor.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/presssureSensor.m)
 * [PVT_diagrams.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/PVT_diagrams.m)
 * [BiofuelsThermistor.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/BiofuelsThermistor.m)
+* [HeatPump.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_5_Heatpump/HeatPump.m)
