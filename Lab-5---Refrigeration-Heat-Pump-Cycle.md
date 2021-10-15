@@ -42,7 +42,7 @@ https://render.githubusercontent.com/render/math?math=Q_{in}=\int^1_4mTds=m(h_1-
 and
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=Q_{out}=\int^3_2mTds=m(h_3-h_2)">
+https://render.githubusercontent.com/render/math?math=Q_{out}=\int^3_2mTds=m(h_2-h_3)">
 </p>
 Where m is the mass flow rate of R-134a through the heat pump system. It should be noted that the latter equality in each equation only holds in the case of a constant-pressure transition, which occurs in both the condenser and the vaporizer for our system.
 
