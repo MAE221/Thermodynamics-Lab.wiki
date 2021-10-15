@@ -260,13 +260,7 @@ If a part of the water formed from combustion is not condensed, how will the hea
 
 # Lab report content requirement
 
-Report results and calculations with at least one solid fuel and two liquid fuels.<br/>
-Compare your data with the CRC published data and calculate the accuracy.<br/>
-Do the following Error estimations or analysis  <br/>
-        a. Equipment errors <br/>
-        b. Incomplete combustion <br/>
-        c. Water vapor or condensation in bomb calorimeter. <br/>
-        d. Other possible errors in experiment assumptions. <br/>
+You will be required to submit your results in the form of a lab report: 
 
 # Warnings
 Care must be taken to stay within the design limits of the apparatus.  NOT MORE THEN ONE GRAM OF CARBON (7,824 cal or 393.5 kJ/mole) EQUIVALENT of a combustible material may be burned in the oxygen atmosphere of the bomb. <br/>
