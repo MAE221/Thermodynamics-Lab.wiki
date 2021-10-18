@@ -20,7 +20,7 @@ Abstract should be no longer than a paragraph.
 
 1. <b>Explanation of the motivation for experiments (5 points)</b>. Convince your audience why it is worth reading your lab report. Try to connect your experiment to a bigger problem that can be solved and is more easily understood by a wider audience.
 2. <b>Explicitly mention the operational principle behind the bomb calorimeter (5 points)</b>
-3. <b>Scientific background (10 points)</b>. Discuss the underlying scientific concepts that are relevant for determining the heat of combustion. You should cite at least 3 different external sources. 
+3. <b>Scientific background (10 points)</b>. Discuss the underlying scientific concepts that are relevant for determining the heat of combustion and producing biofuels. You should cite at least 3 different external sources. 
 
 # Procedure/Methodology (15 points)
 
@@ -31,20 +31,20 @@ Abstract should be no longer than a paragraph.
 
 # Results (25 points)
 Present your results in a clear and concise manner. Tables and plots may be appropriate here to better convey results, but you do not need to include every plot created during the lab experiment. This section should include the following: 
-1. <b>Temperature measurements for each fuel(5 points)</b>. You should note the uncertainty in all of these measurements. 
+1. <b>Temperature measurements for each fuel(10 points)</b>. You should show the uncertainty in all of these measurements. 
 2. <b>Calibrated heat capacity of the bomb calorimeter (5 points)</b>. Please include the uncertainty in the measurement as well as demonstrating the calculation.
-3. <b>Calculation of the heat of combustion for each fuel(10 points)</b>. Perform an error analysis.
+3. <b>Calculation of the heat of combustion for each fuel (10 points)</b>. Perform an error analysis.
 
 # Discussion (15 points)
 <b>This section will be done by each team member individually and submitted separately.</b>
-1. <b>Explanation of results (5 points)</b>. In this section, your team should try to make a connection between your observed results and the scientific concepts that were discussed in the Introduction section. Can you use some scientific concepts to explain the trends that you observe? For example, can you explain the observed relationship between mass flow rate and COP? 
-2. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with those in literature? Does this refrigeration cycle have a better or worse coefficient of performance than commercially available models? Explain the differences.
-3. <b>Discussion of experimental error (5 points)</b>. In the Introduction section, you have mentioned limitations of your setup. Can you think of any ways that those limitations may have contributed to large errors in your experiments? Attempt to quantify any large sources of error.
+1. <b>Explanation of results (5 points)</b>. In this section, your team should try to make a connection between your observed results and the scientific concepts that were discussed in the Introduction section. Can you use some scientific concepts to explain the trends that you observe? 
+2. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with those in literature? Which fuel had the largest heat of combustion? What are the advantages and disadvantages of using liquid fuels? How about solid fuels?
+3. <b>Discussion of experimental error (5 points)</b>. Discuss the limitations in the setup and experiment. Can you think of any ways that those limitations may have contributed to errors in your experiments? Attempt to quantify any large sources of error.
 
 
 # Conclusion (15 points)
 <b>This section will be done by each team member individually and submitted separately.</b>
 1. <b>Summary of the experiments (3 points)</b>
 2. <b>Statement on the main results (7 points)</b>. Try to summarize the main points of your results and discussion. You could also discuss the real-world consequences of your results.
-3. <b>Explain how the experiments could be improved (3 points)</b>. Throughout the lab report, your team has acknowledged the shortcomings and large sources of error of your experiments, so here is your chance to explain how you think they can be improved. 
+3. <b>Explain how the experiments could be improved (3 points)</b>. Throughout the lab report, your team has acknowledged the shortcomings and sources of error of your experiments, so here is your chance to explain how you think they can be improved. 
 4. <b>Future directions/recommendations for new experiments (2 points)</b>. What other information might we want to know about this or other heat pump cycles, and how might we obtain it? 
