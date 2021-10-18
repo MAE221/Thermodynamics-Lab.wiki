@@ -161,7 +161,7 @@ Example of calibration: By assuming a complete combustion and that the change of
 <img src="https://latex.codecogs.com/svg.image?C&space;=&space;\frac{qm_F&space;&plus;&space;l_{wire}q_{wire}}{{\Delta}T}" title="C = \frac{qm_F + l_{wire}q_{wire}}{{\Delta}T}" />
 </p>
 <p align="center">
-  <b>Equation 10</b>
+  <b>Equation 11</b>
 </p>
 
 where, <br/>
@@ -229,7 +229,7 @@ Choose different fuels (at one solid and two liquid fuels) in the lab and follow
 <img src="https://latex.codecogs.com/svg.image?q&space;=&space;\frac{{\Delta}T*C-l_{wire}*q_{wire}}{m_F}" title="q = \frac{{\Delta}T*C-l_{wire}*q_{wire}}{m_F}" />
 </p>
 <p align="center">
-  <b>Equation 11</b>
+  <b>Equation 12</b>
 </p>
 
 Compare your results with those published in standard reference works. 
