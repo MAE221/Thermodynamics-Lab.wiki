@@ -31,7 +31,7 @@ Abstract should be no longer than a paragraph.
 
 # Results (25 points)
 Present your results in a clear and concise manner. Tables and plots may be appropriate here to better convey results, but you do not need to include every plot created during the lab experiment. This section should include the following: 
-1. <b>Temperature measurements for each fuel(10 points)</b>. You should show the uncertainty in all of these measurements. 
+1. <b>Temperature measurements for each fuel. Report the mixture equivalence ratio for each run. You should show the uncertainty in all of these measurements. (10 points)</b>
 2. <b>Calibrated heat capacity of the bomb calorimeter (5 points)</b>. Please include the uncertainty in the measurement as well as demonstrating the calculation.
 3. <b>Calculation of the heat of combustion for each fuel (10 points)</b>. Perform an error analysis.
 
