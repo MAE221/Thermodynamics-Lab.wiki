@@ -246,7 +246,7 @@ Fuel may be contaminated by other substances. For example, when coal containing 
 
 ## Fuse-wire correction
 
-The fuse-wire generates heat through ohmic losses it presents in the firing circuit and by the heat of combustion of the portion of wire burned.  The heat input from the firing circuit will be the same as when standardizing the calorimeter so this requires no correction.  However, it would be found that the amount of wire consumed from test to test varies.  This is a simple correction and therefore must be included in your determination of the calorific value of fuels.   A correction of 2.3 cal /cm should be subtracted from your measurement.  
+The fuse-wire generates heat through ohmic losses it presents in the firing circuit and by the heat of combustion of the portion of wire burned.  The heat input from the firing circuit will be the same as when standardizing the calorimeter so this requires no correction.  However, it would be found that the amount of wire consumed from test to test varies.  This is a simple correction and therefore must be included in your determination of the calorific value of fuels.   A correction of 2.3 cal /cm should be subtracted from your measurement as shown in Equation 12.  
 
 ## Adiabatic assumption 
 
