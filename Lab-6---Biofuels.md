@@ -223,7 +223,7 @@ It’s a good idea to start with the high purity carbon as your first fuel sampl
 
 ## Experiment projects: determining the heat of combustion
 
-Choose different fuels (at one solid and two liquid fuels) in the lab and follow the experimental procedure described above. The heat of combustion (gross heat of combustion) can be computed from the measured temperature change, effective heat capacity, and burned length of the fuse wire by rewriting the above equation as
+Choose different fuels (at least one solid and two liquid fuels) in the lab and follow the experimental procedure described above. The heat of combustion (gross heat of combustion) can be computed from the measured temperature change, effective heat capacity, and burned length of the fuse wire by rewriting the above equation as
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.image?q&space;=&space;\frac{{\Delta}T*C-l_{wire}*q_{wire}}{m_F}" title="q = \frac{{\Delta}T*C-l_{wire}*q_{wire}}{m_F}" />
