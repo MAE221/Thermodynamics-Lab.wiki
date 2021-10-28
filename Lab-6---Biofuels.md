@@ -260,7 +260,7 @@ If a part of the water formed from combustion is not condensed, how will the hea
 
 # Lab report content requirement
 
-You will be required to submit your results in the form of a lab report: 
+You will be required to submit your results in the form of a [lab report](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-6-Biofuels-Report) 
 
 # Warnings
 Care must be taken to stay within the design limits of the apparatus.  NOT MORE THEN ONE GRAM OF CARBON (7,824 cal or 393.5 kJ/mole) EQUIVALENT of a combustible material may be burned in the oxygen atmosphere of the bomb. <br/>
