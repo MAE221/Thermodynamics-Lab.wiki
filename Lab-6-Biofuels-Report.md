@@ -38,7 +38,7 @@ Present your results in a clear and concise manner. Tables and plots may be appr
 # Discussion (15 points)
 <b>This section will be done by each team member individually and submitted separately.</b>
 1. <b>Explanation of results (5 points)</b>. In this section, your team should try to make a connection between your observed results and the scientific concepts that were discussed in the Introduction section. Can you use some scientific concepts to explain the trends that you observe? 
-2. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with those in literature? Which fuel had the largest heat of combustion? What are the advantages and disadvantages of using liquid fuels? How about solid fuels?
+2. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with those in literature? Which fuel had the largest heat of combustion? What are the advantages and disadvantages of using liquid fuels as opposed to solid fuels?
 3. <b>Discussion of experimental error (5 points)</b>. Discuss the limitations in the setup and experiment. Can you think of any ways that those limitations may have contributed to errors in your experiments? Attempt to quantify any large sources of error.
 
 
