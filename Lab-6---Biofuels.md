@@ -108,8 +108,7 @@ Therefore, <img src="https://latex.codecogs.com/svg.image?\phi" title="\phi" /> 
 
 In fact, in the experiment, you know the mass of fuel (<img src="https://latex.codecogs.com/svg.image?m_F" title="m_F" />) and chamber volume V. The amount of oxygen is determined by the oxygen pressure in Eq.9. To measure the heat release Q for constant volume combustion, Eq.1 tells you that you need a system that has a very large heat capacity to absorb the combustion heat release and to keep the final temperature very close to the initial temperature. 
 
-# Setting Up the Bomb Calorimeter
-## Wiring the thermistor
+# Wiring the thermistor
 
 Measuring the temperature rise of the calorimeter due to the combustion of fuels requires a thermistor, precision 10k ohm resistor, breadboard and the 4.8V Photon power supply. A thermistor is a temperature sensitive resistor where its resistance is inversely proportional to temperature. We will be using a Pasco thermistor wand (<b>Figure 1</b>). It’s resistance is 10k ohms at 21 deg C. 
 
@@ -151,34 +150,6 @@ Then connect the output of the voltage divider to the "A1" pin on the photon as 
   <b>Figure 3:</b> Photon Circuit
 </p>
 
-## Calibration of the Bomb Calorimeter
-
-The calibration involves the operation of the calorimeter on a standard fuel sample (e.g. benzoic acid) from which the energy equivalent or effective heat capacity can be determined.  The effective heat capacity (C) of the bomb calorimeter is the heat required to raise its temperature by one degree, expressed in cal/K. With your photon connected with the voltage divider circuit and thermistor, download and open the [BiofuelsThermistor.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/BiofuelsThermistor.m) matlab code.
-
-Example of calibration: By assuming a complete combustion and that the change of the heat capacity of the gas mixture before and after combustion is negligible compared with total heat capacity of water and calorimeter, the effective heat capacity can be obtained by the ratio of total heat release to the change of the temperature before and after the combustion.
-
-<p align="center">
-<img src="https://latex.codecogs.com/svg.image?C&space;=&space;\frac{qm_F&space;&plus;&space;l_{wire}q_{wire}}{{\Delta}T}" title="C = \frac{qm_F + l_{wire}q_{wire}}{{\Delta}T}" />
-</p>
-<p align="center">
-  <b>Equation 11</b>
-</p>
-
-where, <br/>
-C: energy equivalent of the bomb calorimeter (cal/K),<br/>
-q : heat of combustion of the standard fuel sample per unit mass at constant volume combustion in oxygen (e. g. benzoic acid q = 6,318 cal/g),<br/>  
-<img src="https://latex.codecogs.com/svg.image?m_F" title="m_F" /> : mass of the standard fuel sample (g),<br/>
-<img src="https://latex.codecogs.com/svg.image?l_{wire}" title="l_{wire}" />: length of the wire (cm),<br/>
-<img src="https://latex.codecogs.com/svg.image?q_{wire}" title="q_{wire}" />: heat of combustion per centimeter of the ignition wire (2.3 cal/cm),<br/>
-ΔT = change of temperature before and after combustion (K).
-
-<p align="center">
-<img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/BombCalorimeterSchematic.PNG" />
-</p>
-<p align="center">
-  <b>Figure 4:</b> Bomb calorimeter schematic
-</p>
-
 # Experiment Descriptions
 
 <b>Bio-Diesel Test Batch, Recipe and Procedure</b><br/>
@@ -216,6 +187,34 @@ Turn the blender on in pulse mode to start then continue to stir using the low s
 Pour this disgusting concoction into the 1L Nalgene container and secure the lid.  
 Now you must wait at least 24 hours to allow the Glycerin to separate from the Bio Diesel.
 The Glycerin will settle to the bottom.	
+
+## Calibration of the Bomb Calorimeter
+
+The calibration involves the operation of the calorimeter on a standard fuel sample (e.g. benzoic acid) from which the energy equivalent or effective heat capacity can be determined.  The effective heat capacity (C) of the bomb calorimeter is the heat required to raise its temperature by one degree, expressed in cal/K. With your photon connected with the voltage divider circuit and thermistor, download and open the [BiofuelsThermistor.m](https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/BiofuelsThermistor.m) matlab code.
+
+Example of calibration: By assuming a complete combustion and that the change of the heat capacity of the gas mixture before and after combustion is negligible compared with total heat capacity of water and calorimeter, the effective heat capacity can be obtained by the ratio of total heat release to the change of the temperature before and after the combustion.
+
+<p align="center">
+<img src="https://latex.codecogs.com/svg.image?C&space;=&space;\frac{qm_F&space;&plus;&space;l_{wire}q_{wire}}{{\Delta}T}" title="C = \frac{qm_F + l_{wire}q_{wire}}{{\Delta}T}" />
+</p>
+<p align="center">
+  <b>Equation 11</b>
+</p>
+
+where, <br/>
+C: energy equivalent of the bomb calorimeter (cal/K),<br/>
+q : heat of combustion of the standard fuel sample per unit mass at constant volume combustion in oxygen (e. g. benzoic acid q = 6,318 cal/g),<br/>  
+<img src="https://latex.codecogs.com/svg.image?m_F" title="m_F" /> : mass of the standard fuel sample (g),<br/>
+<img src="https://latex.codecogs.com/svg.image?l_{wire}" title="l_{wire}" />: length of the wire (cm),<br/>
+<img src="https://latex.codecogs.com/svg.image?q_{wire}" title="q_{wire}" />: heat of combustion per centimeter of the ignition wire (2.3 cal/cm),<br/>
+ΔT = change of temperature before and after combustion (K).
+
+<p align="center">
+<img width="50%" height="50%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab_6/BombCalorimeterSchematic.PNG" />
+</p>
+<p align="center">
+  <b>Figure 4:</b> Bomb calorimeter schematic
+</p>
 
 	
 ## Experimental procedures
