@@ -187,9 +187,7 @@ q : heat of combustion of the standard fuel sample per unit mass at constant vol
 •	Methanol – 100mL <br/>
 
 <b>Experimental Equipment</b><br/>
-•	Hot Plate <br/>
 •	Thermocouple <br/>
-•	Ice Bath <br/>
 •	Matlab Program "BiofuelsThermistor.m" <br/>
 •	Blender <br/>
 •	Weight Scale <br/>
@@ -197,6 +195,9 @@ q : heat of combustion of the standard fuel sample per unit mass at constant vol
 •	Glass Beaker (500mL) <br/>
 •	Glass Beaker (1L) <br/>
 •	Pyrex Dish <br/>
+•	Bomb Calorimeter <br/>
+•	Oxygen Supply <br/>
+•	Fuse Wire <br/>
 
 <b>Safety</b>
 
