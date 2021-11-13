@@ -17,7 +17,7 @@
 * [Lab 4 - PVT Diagrams](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
 * [Lab 5 - Refrigeration/Heat Pump](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5---Refrigeration-Heat-Pump-Cycle) 
 * [Lab 6 - Biofuels](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-6---Biofuels)
-* Lab 7 - Engine assembly
+* [Lab 7 - Engine assembly](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-7-Engine-Disassembly-Assembly)
 
 ## Programs
 * [setup_photon.cpp](https://github.com/MAE221/Thermodynamics-Lab/wiki/setup_photon.cpp)
