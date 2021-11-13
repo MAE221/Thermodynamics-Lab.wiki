@@ -8,7 +8,6 @@
 * To become familiar with components of a gasoline engine
 * To learn the tools needed for disassembly and see mechanical design needed to make the Otto cycle happen!
 
-***
 # Engines
 
 There are a two different types of engines used in this lab; you and your group will either be working with the Honda GX-120 / GX-160, or the GX-25. All are single cylinder engines. 
