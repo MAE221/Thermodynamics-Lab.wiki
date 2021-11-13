@@ -7,3 +7,12 @@
 # Objectives
 * To become familiar with components of a gasoline engine
 * To learn the tools needed for disassembly and see mechanical design needed to make the Otto cycle happen!
+
+***
+# Engines
+
+There are a few different engines used in this lab; you and your group will either be working with the Honda GX-120, GX-160, or the GX-25. All three are single cylinder engines. 
+
+## [GX-120 and GX-160 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
+
+## [GX-25 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
