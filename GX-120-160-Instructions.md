@@ -1,6 +1,3 @@
-# Introduction
-
-
 # Disassembly Instructions: Honda GX 120/160
 
 <b>Note:</b><br/>
