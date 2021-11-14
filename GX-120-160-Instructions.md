@@ -4,7 +4,7 @@
 When loosening/removing a screw, nut, or bolt, the turning direction is counter clockwise. Of course tightening is clockwise. There are no reverse thread fasteners on this engine.
 
 <b>Muffler</b><br/>
-Remove the muffler and gasket by removing the two 8x1mm nuts. Use a 12mm combination wrench or socket and ratchet. 
+Remove the muffler and gasket by removing the two nuts. Use a 12mm combination wrench or socket and ratchet. 
 
 <b>Spark Plug Wire</b><br/>
 Grab the hard plastic part of spark plug wire (socket) and pull it off. Never pull on the soft insulated part of the wire. You can damage the connection.
@@ -57,7 +57,6 @@ Remove the valve cover and gasket by removing four 6x1mm 14mm bolts. Be careful 
 <b>Heat Shroud</b><br/> 
 Remove the heat shroud by removing the two 6x1mm 14mm bolts.
 
-
 <b>Head</b><br/>
 Remove the head by removing the four 8x1.25mm 55mm bolts. Use your 12mm 1/4" drive socket, 3” extension and 1/4" drive ratchet. The valve push rods will come out as well.
 
@@ -79,4 +78,5 @@ Remove the crankshaft by sliding it out of the crankshaft bearing.
 
 # Assembly
 
-
+1. Insert the crankshaft.<br/>
+2.  Use the piston tool (a cylinder with adjustable diameter) to squeeze the piston rings to the correct diameter and insert the piston.<br/>
