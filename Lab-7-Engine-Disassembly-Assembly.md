@@ -14,6 +14,10 @@
 
 There are a two different types of engines used in this lab: The GX-120/160 and the GX025. You and your group will either be working with one of these engines. All are single cylinder four-stroke engines. 
 
+### [GX-120 and GX-160 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/GX-120-160-Instructions)
+
+### [GX-25 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/Small-Motor-Instructions)
+
 ## Week 1: 
 
 - Get one toolbox and one engine from your lab AI. 
@@ -27,8 +31,4 @@ There are a two different types of engines used in this lab: The GX-120/160 and 
 - Complete the Worksheet questions under "Assembly" 
 
 
-### [GX-120 and GX-160 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/GX-120-160-Instructions)
 
-The [GX-120/160](engines.honda.com/models/model-detail/mid-gx#Features)is the larger of the engines
-
-### [GX-25 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/Small-Motor-Instructions)
