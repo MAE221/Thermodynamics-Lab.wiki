@@ -31,4 +31,3 @@ There are a two different types of engines used in this lab: The GX-120/160 and 
 - Complete the Worksheet questions under "Assembly" 
 
 
-
