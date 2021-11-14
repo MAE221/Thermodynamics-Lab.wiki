@@ -10,11 +10,11 @@
 
 # Engines
 
-There are a two different types of engines used in this lab; you and your group will either be working with the Honda GX-120 / GX-160, or the GX-25. All are single cylinder engines. 
+There are a two different types of engines used in this lab: The GX-120/160 and the GX025. You and your group will either be working with one of these engines. All are single cylinder four-stroke engines. 
 
-Week 1 - Get one toolbox and one engine from your lab AI. Disassemble the engine completely following the directions below for your specific engine. As you disassemble, remember that you will need to put it back together again AND the engine needs to start when assembled. So you can't lose nuts or bolts in the process. Take a group photo with the completely disassembled engine; this serves as documentation that you completed the disassembly. Complete the Worksheet questions under "Disassembly" before putting the engine back together. 
+## Week 1 - Get one toolbox and one engine from your lab AI. Disassemble the engine completely following the directions below for your specific engine. As you disassemble, remember that you will need to put it back together again AND the engine needs to start when assembled. So you can't lose nuts or bolts in the process. Take a group photo with the completely disassembled engine; this serves as documentation that you completed the disassembly. Complete the Worksheet questions under "Disassembly" before putting the engine back together. 
 
-Week 2 - Reassemble your engine. When you're done, call Mike over and we will start the engine and see how you did! If it doesn't start, you will need to troubleshoot till it starts. 
+## Week 2 - Reassemble your engine. When you're done, call Mike over and we will start the engine and see how you did! If it doesn't start, you will need to troubleshoot till it starts. 
 
 ### [GX-120 and GX-160 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/GX-120-160-Instructions)
 
