@@ -54,5 +54,6 @@ When loosening/removing a screw, nut, or bolt, the turning direction is counter 
 
 # Assembly
 
-1. Insert the crankshaft.<br/>
-2.  Use the piston tool (a cylinder with adjustable diameter) to squeeze the piston rings to the correct diameter and insert the piston.<br/>
+Notes: Insert the crankshaft first.<br/> Use the piston tool (a cylinder with adjustable diameter) to squeeze the piston rings to the correct diameter and insert the piston.<br/>
+
+Complete the disassembly instructions in reverse with the exception of step 20, installing the crankcase cover (you may want to save this step until you have finished most of the maneuvers with the engine).
