@@ -13,7 +13,7 @@
 
 # Engines
 
-There are a two different types of engines used in this lab: The GX-120/160 and the GX025. You and your group will either be working with one of these engines. All are single cylinder four-stroke engines. 
+There are two different types of engines used in this lab: The GX-120/160 and the GX025. You and your group will either be working with one of these engines. All are single cylinder four-stroke engines. 
 
 ### [GX-120 and GX-160 Instructions](https://github.com/MAE221/Thermodynamics-Lab/wiki/GX-120-160-Instructions)
 
