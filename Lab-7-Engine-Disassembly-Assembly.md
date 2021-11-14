@@ -8,7 +8,7 @@
 * To become familiar with components of a gasoline engine
 * To learn the tools needed for disassembly and see mechanical design features used to make the Otto cycle happen
 * To roll up your sleeves, get your hands dirty, and have some fun
-* Complete this [Worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MAE221_Worksheet.docx)
+* Complete this [Worksheet](https://github.com/MAE221/Thermodynamics-Lab/blob/master/MAE221_Worksheet.docx) and submit it on Canvas
 
 
 # Engines
