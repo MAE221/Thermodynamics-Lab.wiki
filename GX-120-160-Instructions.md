@@ -5,27 +5,77 @@ When loosening/removing a screw, nut, or bolt, the turning direction is counter 
 
 1. Remove the <b>muffler</b> and gasket by removing the two nuts. Use a 12mm combination wrench or socket and ratchet.
 
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/Muffler.PNG">                                   
+</p>
+
 2. Grab the hard plastic part of <b>spark plug wire</b> (socket) and pull it off. Never pull on the soft insulated part of the wire. You can damage the connection.
+
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/SparkPlugWire.PNG">                                   
+</p>
 
 3. Use the 3/16” 3/8 drive socket and 3/8” drive ratchet to remove the <b>spark plug</b>.
 
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/SparkPlug.PNG">                                   
+</p>
+
 4. Remove the <b>air filter</b> housing and filter by removing the two wing nuts. With it, the crankcase vent hose. 
+
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/AirFilter.PNG">                                   
+</p>
 
 5. The <b>fuel hose</b> can be removed using your long nose pliers. Squeeze the tabs together on the clamp and slide it down the hose. Pull the hose off the carburetor. 
 
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/FuelHose.PNG">                                   
+</p>
+
 6. To remove the <b>carburetor</b>, remove the two 6x1mm nuts and one 6x1mm 20mm bolt. Use the 10mm 1/4” drive socket and ratchet. Slide the carb intake manifold and gasket off the long 6x1mm studs. Do the same to remove the carb. There is also a plastic insulator and gaskets.
+
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/Carburetor.PNG">                                   
+</p>
 
 7. Remove the <b>throttle</b> lever by removing the 6x1mm nut. Use the 10mm socket and 1/4” drive ratchet. There is a spring washer and nylon washer as well. Disconnect the connecting rod and springs using the long nose pliers.
 
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/Throttle.PNG">  
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/Throttle2.PNG">                                                                    
+</p>
+
 8. Remove the <b>gas tank</b> by removing the two 6x1mm nuts and one 6x1mm 20mm bolt. Use a 10mm wrench or socket. The fuel hose should come with it.
+
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/GasTank.PNG">                                   
+</p>
 
 9. Remove the <b>governor</b> springs and connecting rod by loosening the 6x1mm 20mm bolt and nut. The connecting rod should slid off the shaft. BUT make note of the position of the rod on the shaft.
 
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/GovernorLinkage.PNG">                                   
+</p>
+
 10. Remove the four 6x1mm 12mm bolts using your 10mm socket and ratchet to remove the <b>pull starter</b>. Remove the white plastic cooling fan.
+
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/PullStarter.PNG">                                   
+</p>
 
 11. Remove the engine stop oil alert unit by removing the 6x1mm nut. Disconnect the two wires. Disconnect the oil level switch feedthrough nut. Use your 14mm combination wrench.
 
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/OilSystem1.PNG">      
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/OilSystem2.PNG">                                
+</p>
+
 12. Remove the <b>magneto</b> along with the spark plug wire by removing the two 6x1mm 25mm bolts. Use your 10mm socket and ratchet.
+
+<p align="center">
+   <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/Magneto.PNG">                                   
+</p>
 
 13. Remove one 6x1mm 20mm bolt and one 6x1mm 12mm bolt using your 10mm socket and ratchet to remove the <b>throttle control base</b>.
 
