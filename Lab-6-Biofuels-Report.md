@@ -32,14 +32,14 @@ Abstract should be no longer than a paragraph.
 # Results (25 points)
 Present your results in a clear and concise manner. Tables and plots may be appropriate here to better convey results, but you do not need to include every plot created during the lab experiment. This section should include the following: 
 1. <b>Temperature measurements for each fuel (i.e. the temperature before and post combustion).</b> You should include a figure for each measurement with the necessary error bars. Show the temperature difference before and after combustion on the plots. (10 points)
-2. <b>Calibrated heat capacity of the bomb calorimeter (5 points)</b>. Please include the uncertainty in the measurement as well as demonstrating the calculation.
-3. <b>Calculation of the heat of combustion for each fuel (10 points)</b>. Include your error analysis.
+2. <b>Calibrated heat capacity of the bomb calorimeter (5 points)</b>. Please include the uncertainty in the measurement.
+3. <b>Calculation of the heat of combustion for each fuel (10 points)</b>. 
 
 # Discussion (15 points)
 <b>This section will be done by each team member individually and submitted separately.</b>
 1. <b>Explanation of results (5 points)</b>. In this section, your team should try to make a connection between your observed results and the scientific concepts that were discussed in the Introduction section. Can you use some scientific concepts to explain the trends that you observe? 
 2. <b>Comparison of performance metrics with other results (5 points)</b>. How do your results compare with those in literature? Which fuel had the largest heat of combustion? What are the advantages and disadvantages of using liquid fuels as opposed to solid fuels?
-3. <b>Discussion of experimental error (5 points)</b>. Discuss the limitations in the setup and experiment. Can you think of any ways that those limitations may have contributed to errors in your experiments? Attempt to quantify any large sources of error.
+3. <b>Discussion of experimental error (5 points)</b>. Discuss the limitations in the setup and experiment. Can you think of any ways that those limitations may have contributed to errors in your experiments? Attempt to quantify any large sources of error. Show your error analysis for the calculated quantities from the results section.
 
 
 # Conclusion (15 points)
