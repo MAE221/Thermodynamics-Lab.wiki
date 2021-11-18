@@ -71,7 +71,7 @@ When loosening/removing a screw, nut, or bolt, the turning direction is counter 
    <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/OilsSystem2.PNG">                                
 </p>
 
-12. Remove the <b>magneto</b> along with the spark plug wire by removing the two 6x1mm 25mm bolts. Use your 10mm socket and ratchet.
+12. Measure the gap between the <b>magneto</b> and flywheel using a feeler gauge. Remove the <b>magneto</b> along with the spark plug wire by removing the two 6x1mm 25mm bolts. Use your 10mm socket and ratchet.
 
 <p align="center">
    <img width="30%" height="30%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab7/Magneto.PNG">                                   
