@@ -11,7 +11,7 @@ Welcome to the first week of the MAE221 lab course. This week will be focused on
 This laboratory begins by setting up the photon and exploring the basics of the equipment that you will be using in the electronics lab. Then, the concepts of series and parallel circuits are reviewed before proceeding to a detailed investigation of voltage dividers and data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits).
 
 ## Step 1 - Setting up the photon
-The first step of this lab is to set up your Particle Photon. The lab TA will guide you through the tutorial [to set up your photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon) and also to [connect your photon to MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB). If you have trouble reach out to your TA. They can help!
+**Your Photon should already be set up for the lab computers, and you need not complete this step**. The first step of this lab is to set up your Particle Photon. The lab TA will guide you through the tutorial [to set up your photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon) and also to [connect your photon to MATLAB](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB). If you have trouble reach out to your TA. They can help!
 
 ## Step 2 - Getting familiar with laboratory tools and instruments
 
