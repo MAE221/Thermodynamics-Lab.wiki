@@ -223,10 +223,9 @@ Replace the light bulbs with three resistors of your choice (greater than 500Ω)
 ### Voltage Division
 Figure 8 contains a voltage divider circuit. The transfer function for this circuit is
 
-<p align="center">
-  <img width="50%" height="50%" src="
-https://render.githubusercontent.com/render/math?math=V_{out} = \frac{R_2}{R_1 %2B R_2} \times V_{in} ">
-</p>
+$$
+V_{out} = \frac{R_2}{R_1 + R_2} \times V_{in}
+$$
 <p align="center">
   <b>Equation 3</b>
 </p>
