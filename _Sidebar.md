@@ -11,7 +11,7 @@
 
 ## Labs
 * [Lab 1 - Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
-* [Lab 2 - Thermocouples](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
+* [Lab 2 - Thermocouples](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-Thermocouples)
 * [Lab 2: Walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2:-Walkthrough)
 * [Lab 3 - Pressure Transducers](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
 * [Lab 4 - PVT Diagrams](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
