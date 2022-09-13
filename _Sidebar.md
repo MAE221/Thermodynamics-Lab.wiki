@@ -10,7 +10,7 @@
 <!---https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines)--->
 
 ## Labs
-* [Lab 1 - Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
+* [Lab 1 - Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Electronics)
 * [Lab 2 - Thermocouples](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2-Thermocouples)
 * [Lab 2: Walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2:-Walkthrough)
 * [Lab 3 - Pressure Transducers](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
