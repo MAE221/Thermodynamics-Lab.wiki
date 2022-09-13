@@ -64,10 +64,9 @@ Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and th
    <b>Figure 4</b>   
 </p>
 
-<p align="center">
-  <img width="40%" height="40%" src="
-https://render.githubusercontent.com/render/math?math=V_{out} = (1 %2B \frac{100k \Omega}{R_g}) \times V_{in} ">
-</p>
+$$
+V_{out} = (1 + \frac{100k \Omega}{R_g}) \times V_{in}
+$$
 <p align="center">
   <b>Equation 1</b>
 </p>
@@ -90,10 +89,9 @@ Boil a cup of water either on the stove or in a microwave. Immerse the active ju
 
 Remove the multimeter and connect pin 6 from your AD623 amplifier to one of the analog pins on your Photon. Create a program using [Thermocouple.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Thermocouple.m) to convert the thermoelectric voltage to temperature by reading the voltage at the input pin and converting it using the function we have provided. The program should take multiple inputs from the amplifier and then convert those inputs to the correct voltage by dividing it by the gain to find the input voltage into the amplifier. The program should then run these voltages through the function we have provided you. Run the program and record various temperatures. You can use ice water, boiling water, room temperature, etc for these temperature points. Compare your temperature readings to the Dial Thermometer. Which instrument do you think is more accurate? Why? You will also notice that the function that we have provided you uses a polynomial curve rather than the table. Is there a difference between the equation and the table? If so, why?
 
-<p align="center">
-  <img width="80%" height="80%" src="
-https://render.githubusercontent.com/render/math?math=T = T_0 %2B \frac{(v-v_0)(p_1 %2B (v-v_0)(p_2 %2B (v-v_0)(p_3 %2B p_4(v-v_0))))}{1 %2B (v-v_0)(q_1 %2B (v-v_0)(q_2 %2B q_3(v-v_0)))}">
-</p>
+$$
+T = T_0 + \frac{(v-v_0)(p_1 + (v-v_0)(p_2 + (v-v_0)(p_3 + p_4(v-v_0))))}{1 + (v-v_0)(q_1 + (v-v_0)(q_2 + q_3(v-v_0)))}
+$$
 <p align="center">
   <b>Equation 2<br>Type T Calibration Equation</b>
   <br>
