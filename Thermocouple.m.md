@@ -15,8 +15,8 @@ atoken = 'TOKEN';
 % this, leave it blank and the Photon will connect via the Cloud (though
 % much slower than the port)
 
-port = 'COM6';
-
+port = 'Port';
+pin = 'A1';
 g = Photon(name, atoken, port);
 
 % Enter true if you are using a serial connection and false if you are using a cloud connection. If you having issues, just put false.
@@ -36,7 +36,7 @@ tempVolts=zeros(numTests,numTestTemps); %initializing the matrix
 for I=1:numTestTemps
     for i=1:numTests
         disp('Taking voltage measurements');
-        tempVolts(i,I)=g.analogRead('A0');
+        tempVolts(i,I)=g.analogRead(pin);
         %Output will be formatted as a matrix. You can look at the values
         %in the Matlab Workspace. Each column is for a different
         %temperature case and each row represents a different measurement 
@@ -54,7 +54,7 @@ dialTemps=([0,0,0]-32)*(5/9); %fahrenheit to celsius
 %Useful place to store dial temp information
 tempPhoton=zeros(1,numTestTemps);%Initializing matrix
 for I=1:numTestTemps
-        tempPhoton(I)=volt2temp(tempVoltsCorr(I)*1000);
+        tempPhoton(I)=volt2temp(tempVoltsCorr(I)*1000); %the input to this function is in mV
         %Converting gain-compensated raw voltage data into temperature
 end
 
