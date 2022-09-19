@@ -46,7 +46,7 @@ for I=1:numTestTemps
 end
 
 %%
-resistor=676;
+resistor=100;
 gain=(1+100e3/resistor);
 tempVoltsAvg=mean(tempVolts,1); %Taking the average of all the rows in the same column
 tempVoltsCorr=tempVoltsAvg/gain; %Correcting the raw voltage for the gain of the system
