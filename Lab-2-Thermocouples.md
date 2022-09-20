@@ -27,7 +27,7 @@ This situation can be remedied in one of two ways. One way is to use an electron
    <b>Figure 1: Thermocouple Setup</b>   
 </p>
 
-## Constructing Dual Power Supply
+## Constructing the Dual Power Supply
 
 Your photon outputs +4.8 volts (single supply) on the pin labeled VIN. The AD623 requires a dual supply +/- 4.8 volts. We can construct a very simple circuit to do this using the ICL7660 and 2 capacitors. <br />
 <b>Note:</b> From now on we will be referring to the supply voltage as either 4.8 volts or 5 volts interchangeably
