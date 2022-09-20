@@ -27,20 +27,32 @@ This situation can be remedied in one of two ways. One way is to use an electron
    <b>Figure 1: Thermocouple Setup</b>   
 </p>
 
+## Constructing Dual Power Supply
+
+Your photon outputs +4.8 volts (single supply) on the pin labeled VIN. The AD623 requires a duel supply +/- 4.8 volts. We can construct a very simple circuit to do this using the ICL7660 and 2 capacitors. <br />
+<b>Note:</b> From now on we will be referring to the supply voltage as either 4.8 volts or 5 volts interchangeably
+
+<p align="center">
+   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/DualSupply.PNG">                                   
+</p>
+<p align="center">
+   <b>Figure 2:</b> Dual Power Supply Circuit   
+</p>
+
 ## Instrumentation Amplifier
 
 <p align="center">
    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/InstrumentationAmplifier.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 2: AD623</b>   
+   <b>Figure 3: AD623</b>   
 </p>
 
 <p align="center">
    <img width="75%" height="75%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/pin%20config.png">                                   
 </p>
 <p align="center">
-   <b>Figure 3:</b> AD623 pinout diagram  
+   <b>Figure 4:</b> AD623 pinout diagram  
 </p>
 
 Transfer function for the AD623. Where Vi is defined as Vin on the non-inverting terminal minus Vin on the inverting terminal. <br />
@@ -57,10 +69,10 @@ $$
    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermocoupleCircuit.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 4: Thermocouple Circuit</b>   
+   <b>Figure 5: Thermocouple Circuit</b>   
 </p>
 
-Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for these experiments aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
+Figure 3 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for these experiments aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
 
 ## Setting up the Type T Thermocouple Wire
  
@@ -69,19 +81,6 @@ You have been given a four-feet long piece of thermocouple wire. Remove about 2 
 Remove about 3 inches of the brown insulation around the center of the wire. Cut the blue wire in half and strip about **<sup>1</sup>&frasl;<sub>4</sub>** inch of insulation from both blue wires. This is the thermoelectric output from the wire. Refer to Figure 1.
 
 Immerse one of the twisted junctions in a cup of ice water. This will be your CJC junction. This junction generates 0V at 0°C. For now, leave your active junction sitting on the table. 
-
-## Constructing Dual Power Supply
-
-Your photon outputs +4.8 volts (single supply) on the pin labeled VIN. The AD623 requires a duel supply +/- 4.8 volts. We can construct a very simple circuit to do this using the ICL7660 and 2 capacitors. <br />
-<b>Note:</b> From now on we will be referring to the supply voltage as either 4.8 volts or 5 volts interchangeably
-
-<p align="center">
-   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/DualSupply.PNG">                                   
-</p>
-<p align="center">
-   <b>Figure 5:</b> Dual Power Supply Circuit   
-</p>
-
 
 ## Building the Themperature Measurement Circuit
 
