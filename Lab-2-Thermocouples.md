@@ -24,16 +24,38 @@ This situation can be remedied in one of two ways. One way is to use an electron
    <img width="65%" height="65%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/thermoelectric2.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 1</b>   
+   <b>Figure 1: Thermocouple Setup</b>   
 </p>
 
 ## Instrumentation Amplifier
 
 <p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/instrument%20amplifier.PNG">                                   
+   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/InstrumentationAmplifier.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 2</b>   
+   <b>Figure 2: AD623</b>   
+</p>
+
+<p align="center">
+   <img width="75%" height="75%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/pin%20config.png">                                   
+</p>
+<p align="center">
+   <b>Figure 3:</b> AD623 pinout diagram  
+</p>
+
+Transfer function for the AD623. Where Vi is defined as Vin on the non-inverting terminal minus Vin on the inverting terminal. <br />
+$$
+V_{out} = (1 + 100k \Omega/R_{g})\times V_{i}
+$$
+<p align="center">
+  <b>Equation 1</b>
+</p>
+
+<p align="center">
+   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermocoupleCircuit.PNG">                                   
+</p>
+<p align="center">
+   <b>Figure 3: Thermocouple Circuit</b>   
 </p>
 
 Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for these experiments aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
@@ -46,6 +68,19 @@ Remove about 3 inches of the brown insulation around the center of the wire. Cut
 
 Immerse one of the twisted junctions in a cup of ice water. This will be your CJC junction. This junction generates 0V at 0°C. For now, leave your active junction sitting on the table. 
 
+## Constructing Dual Power Supply
+
+Your photon outputs +4.8 volts (single supply) on the pin labeled VIN. The AD623 requires a duel supply +/- 4.8 volts. We can construct a very simple circuit to do this using the ICL7660 and 2 capacitors. <br />
+<b>Note:</b> From now on we will be referring to the supply voltage as either 4.8 volts or 5 volts interchangeably
+
+<p align="center">
+   <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/DualSupply.PNG">                                   
+</p>
+<p align="center">
+   <b>Figure 4:</b>Dual Power Supply Circuit   
+</p>
+
+
 ## Building the Thermocouple Circuit
 
 Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and their function. Use your clip to clip patch cables to connect one blue wire to pin 2 and the other blue wire to pin 3.
@@ -57,21 +92,6 @@ Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and th
    <b>Figure 3</b>   
 </p>
 
-<p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/pin%20config.png">                                   
-</p>
-<p align="center">
-   <b>Figure 4</b>   
-</p>
-
-$$
-V_{out} = (1 + \frac{100k \Omega}{R_g}) \times V_{in}
-$$
-<p align="center">
-  <b>Equation 1</b>
-</p>
-
-**NOTE**: Please hook up the resistor using wires and wire clips instead of just plugging the resistor into the board. We have noticed that the resistor sometimes doesn't make good contact with the breadboard resulting in sporadic voltages.
 
 **NOTE**: Please follow Mike's instructions as to how the power supply will be hooked up to the circuit. Basically, you don't want to be current limited and you want to set both channels of the supply to 5 Volts. For the negative supply, you will be using a metal jumper to connect the ground and positive together. For the positive supply, you will be using a metal jumper to connect the ground and negative together. PLEASE TALK WITH MIKE OR YOUR TA TO CONFIRM YOU HAVE CONFIGURED YOUR CIRCUIT PROPERLY BEFORE TURNING ANYTHING ON!
 
