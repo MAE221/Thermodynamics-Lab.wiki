@@ -44,9 +44,7 @@ This situation can be remedied in one of two ways. One way is to use an electron
 </p>
 
 Transfer function for the AD623. Where Vi is defined as Vin on the non-inverting terminal minus Vin on the inverting terminal. <br />
-$$
-V_{out} = (1 + 100k \Omega/R_{g})\times V_{i}
-$$
+$$ V_{out} = (1 + 100k \Omega/R_{g})\times V_{i} $$
 <p align="center">
   <b>Equation 1</b>
 </p>
@@ -55,7 +53,7 @@ $$
    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/ThermocoupleCircuit.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 3: Thermocouple Circuit</b>   
+   <b>Figure 4: Thermocouple Circuit</b>   
 </p>
 
 Figure 2 shows the inner workings of an amplifier. You don't have to worry too much about knowing how it works; modern amplifiers are pretty complex devices so we don't expect you to know how exactly it works. All amplifiers work by amplifying a signal using a complicated array of resistors, transistors, and diodes. The amplifiers that you are using for these experiments aren't exactly like the ones that you see in your cars or speaker systems; however, they share several similar properties by amplifying tiny voltages (in this case, the voltage from the thermocouple wire, in the case of speaker systems, by amplifying analog sound signals). 
@@ -77,25 +75,25 @@ Your photon outputs +4.8 volts (single supply) on the pin labeled VIN. The AD623
    <img width="70%" height="70%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/DualSupply.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 4:</b>Dual Power Supply Circuit   
+   <b>Figure 5:</b>Dual Power Supply Circuit   
 </p>
 
 
-## Building the Thermocouple Circuit
+## Building the Themperature Measurement Circuit
 
-Construct the circuit in Figure 3. Refer to Figure 4 to identify the pins and their function. Use your clip to clip patch cables to connect one blue wire to pin 2 and the other blue wire to pin 3.
+Construct the circuit in Figure 4 and Figure 5 Your final circuit should look like the one in Figure 6. The gain resistor (Rg = 100 Ω) Connect the +4.8 from the ICL7660 to pin 7 of the AD623. Connect the -4.8 from the ICL7660 to pin 4 of the AD623. Connect the ground pin from the ICL7660 to the ground on the AD623. Refer to Figure 3.4 to identify the pins and their function. Important: On the chip you will see a dot in one corner. The pin closest to the dot is pin 1.  O the thermocouple wire, use your clip to clip patch cables to connect one blue wire to pin 2 and the other blue wire to pin 3. <b>Important: Polarity matters so the blue wire coming from the ice bath (CJC) connects to pin 2. The blue wire coming from the active junction connects to pin 3.</b>
 
 <p align="center">
-   <img width="85%" height="85%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part2/thermocouple.PNG">                                   
+   <img width="75%" height="75%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part2/TemperatureMeasurementCircuit.PNG">                                   
 </p>
 <p align="center">
-   <b>Figure 3</b>   
+   <b>Figure 6:</b> Temperature Measurement Circuit   
 </p>
 
 
 **NOTE**: Please follow Mike's instructions as to how the power supply will be hooked up to the circuit. Basically, you don't want to be current limited and you want to set both channels of the supply to 5 Volts. For the negative supply, you will be using a metal jumper to connect the ground and positive together. For the positive supply, you will be using a metal jumper to connect the ground and negative together. PLEASE TALK WITH MIKE OR YOUR TA TO CONFIRM YOU HAVE CONFIGURED YOUR CIRCUIT PROPERLY BEFORE TURNING ANYTHING ON!
 
-**NOTE**: On the chip, you will see a dot in one corner. The pin closest to the dot is pin 1.
+**NOTE**: On the AD623 chip, you will see a dot in one corner. The pin closest to the dot is pin 1.
 
 **NOTE**: Polarity matters so the blue wire coming from the ice bath (CJC) connects to pin 2. The blue wire coming from the active junction connects to pin 3.
 
