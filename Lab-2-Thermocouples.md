@@ -44,7 +44,11 @@ This situation can be remedied in one of two ways. One way is to use an electron
 </p>
 
 Transfer function for the AD623. Where Vi is defined as Vin on the non-inverting terminal minus Vin on the inverting terminal. <br />
-$$ V_{out} = (1 + 100k \Omega/R_{g})\times V_{i} $$
+
+$$ 
+V_{out} = (1 + 100k \Omega/R_{g}) \times V_{i} 
+$$
+
 <p align="center">
   <b>Equation 1</b>
 </p>
