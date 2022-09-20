@@ -103,9 +103,9 @@ Construct the circuit in Figure 4 and Figure 5 Your final circuit should look li
 
 ## Testing the Thermocouple Circuit
 
-Connect your multimeter red clip lead to pin 6 and black to ground from your power supply using the banana plug to clip wire you were provided. You should read about ~0.87V depending on the temperature of the room. Now immerse the active junction in the ice water along with the CJC. You should read ~0V.
+Connect your multimeter red clip lead to pin 6 and black to ground from your power supply using the banana plug to clip wire you were provided. You should read about ~0.8V depending on the temperature of the room. Now immerse the active junction in the ice water along with the CJC. You should read ~0V.
 
-Boil a cup of water either on the stove or in a microwave. Immerse the active junction in the boiling water. You should read ~4.3V. Divide these voltages by the gain (calculated from Equation 1) and compare your results to the [table for a type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf).
+Boil a cup of water either on the stove or in a microwave. Immerse the active junction in the boiling water. You should read ~0.4V. Divide these voltages by the gain (calculated from Equation 1) and compare your results to the [table for a type T thermocouple](https://www.thermocoupleinfo.com/pdf/type-t-thermocouple-reference-table.pdf).
 
 ## Use Your Photon to Make a Thermometer
 
