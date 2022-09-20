@@ -8,7 +8,7 @@
 
 ## Introduction
 
-One of the main motivations for teaching electronics and data acquisition in this lab is to help you understand the data acquisition and processing that will occur in the thermodynamics labs that will follow. The final link to this is sensors. This lab introduces thermocouples and signal conditioning. This lab will combine what you have learned in Lab 1 Part 1 - using resistors in series and parallel networks to analyze the behavior of mechanical devices. 
+One of the main motivations for teaching electronics and data acquisition in this lab is to help you understand the data acquisition and processing that will occur in the thermodynamics labs that will follow. The final link to this is sensors. This lab introduces thermocouples and signal conditioning. This lab will combine what you have learned in Lab 1 - using resistors in series and parallel networks to analyze the behavior of mechanical devices. 
 
 ## The Thermocouple
 
