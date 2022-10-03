@@ -36,8 +36,8 @@ where <br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure}\hspace{3mm}[kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume}\hspace{3mm}[m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=n=\text{number of moles}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=\overline{R}=\text{universal gas constant}=8.314 \frac{kPa \times L}{mol \times K}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=T=\text{absolute temperature}\hspace{3mm}[K]"><br/>
+$\overline{R}= \text{universal gas constant} = 8.314 \frac{kPa \times L}{mol \times K}$<br/>
+$T=\text{absolute temperature}\space[K]$
 
 It may also be written in terms of mass; by definition mass is the product of the number of moles (n) of a gas and the molecular mass (M) of the gas. 
 Equation 2 shows the ideal gas law in terms of mass: 
@@ -54,17 +54,16 @@ where <br/>
 <img src="https://render.githubusercontent.com/render/math?math=P=\text{absolute pressure}\hspace{3mm}[kPa]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=V=\text{volume}\hspace{3mm}[m^3]"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=m=\text{mass of gas}\hspace{3mm}[kg]"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}=\frac{\overline{R}}{M}\hspace{8mm}">
+<img src="https://render.githubusercontent.com/render/math?math=R=\text{gas constant of the gas}=\frac{\overline{R}}{M}\hspace{8mm}"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=R_{air}=0.287 \frac{kJ}{kgK}"><br/>
-<img src="https://render.githubusercontent.com/render/math?math=T=\text{absolute temperature}\hspace{3mm}[K]"><br/>
+$T=\text{absolute temperature}\space[K]$<br/>
 
 From the Ideal Gas Law, one can derive special cases for different processes. 
 
 Boyle’s Law states that the volume of a given amount of gas is inversely related to pressure when temperature is constant.
 
 <p align="center">
-  <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=P_1 V_1=P_2 V_2">
+$P_{1} V_{1} = P_{2} V_{2}$
 </p>
 <p align="center">
   <b>Equation 3</b>
