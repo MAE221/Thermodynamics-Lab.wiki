@@ -72,8 +72,7 @@ $P_{1} V_{1} = P_{2} V_{2}$
 Charles’s Law states that the volume of a given amount of gas at constant pressure is directly proportional to its temperature.
 
 <p align="center">
-  <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=\frac{V_1}{T_1}=\frac{V_2}{T_2}">
+$\frac{V_1}{T_1}=\frac{V_2}{T_2}$
 </p>
 <p align="center">
   <b>Equation 4</b>
@@ -82,8 +81,7 @@ https://render.githubusercontent.com/render/math?math=\frac{V_1}{T_1}=\frac{V_2}
 Gay-Lussac’s Law states that for a given mass and constant volume of an ideal gas the pressure exerted on the sides of the container is directly proportional to its absolute temperature.
 
 <p align="center">
-  <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=\frac{P_1}{T_1}=\frac{P_2}{T_2}">
+$\frac{P_1}{T_1}=\frac{P_2}{T_2}$
 </p>
 <p align="center">
   <b>Equation 5</b>
@@ -92,8 +90,7 @@ https://render.githubusercontent.com/render/math?math=\frac{P_1}{T_1}=\frac{P_2}
 Avogadro’s Law states that the volume occupied by an ideal gas is directly proportional to the number of molecules of the gas in the container.
 
 <p align="center">
-  <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=\frac{V_1}{n_1}=\frac{V_2}{n_2}">
+$\frac{V_1}{n_1}=\frac{V_2}{n_2}$
 </p>
 <p align="center">
   <b>Equation 6</b>
@@ -104,8 +101,7 @@ where n is equal to the number of molecules of gas (or the number of moles).
 Combining Equations 3 – 6:
 
 <p align="center">
-  <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math=\frac{P_1 V_1}{T_1}=\frac{P_2 V_2}{T_2}">
+$\frac{P_1 V_1}{T_1}=\frac{P_2 V_2}{T_2}$
 </p>
 <p align="center">
   <b>Equation 7</b>
