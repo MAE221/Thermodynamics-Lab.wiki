@@ -63,6 +63,8 @@ From the Ideal Gas Law, one can derive special cases for different processes.
 Boyle’s Law states that the volume of a given amount of gas is inversely related to pressure when temperature is constant.
 
 <p align="center">
+  <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/p1v1.PNG">
+
 $P_{1} V_{1} = P_{2} V_{2}$
 </p>
 <p align="center">
@@ -72,6 +74,8 @@ $P_{1} V_{1} = P_{2} V_{2}$
 Charles’s Law states that the volume of a given amount of gas at constant pressure is directly proportional to its temperature.
 
 <p align="center">
+  <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/v1t1.PNG">
+
 $\frac{V_1}{T_1}=\frac{V_2}{T_2}$
 </p>
 <p align="center">
@@ -81,6 +85,8 @@ $\frac{V_1}{T_1}=\frac{V_2}{T_2}$
 Gay-Lussac’s Law states that for a given mass and constant volume of an ideal gas the pressure exerted on the sides of the container is directly proportional to its absolute temperature.
 
 <p align="center">
+  <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/p1t1.PNG">
+
 $\frac{P_1}{T_1}=\frac{P_2}{T_2}$
 </p>
 <p align="center">
@@ -90,6 +96,8 @@ $\frac{P_1}{T_1}=\frac{P_2}{T_2}$
 Avogadro’s Law states that the volume occupied by an ideal gas is directly proportional to the number of molecules of the gas in the container.
 
 <p align="center">
+  <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/v1n1.PNG">
+
 $\frac{V_1}{n_1}=\frac{V_2}{n_2}$
 </p>
 <p align="center">
@@ -101,13 +109,14 @@ where n is equal to the number of molecules of gas (or the number of moles).
 Combining Equations 3 – 6:
 
 <p align="center">
-<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/p1v1t1.png">
-
-$\frac{P_1 V_1}{T_1}=\frac{P_2 V_2}{T_2}$
+  <img width="20%" height="20%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/p1v1t1.PNG">
 </p>
 <p align="center">
   <b>Equation 7</b>
 </p>
+
+
+$\frac{P_1 V_1}{T_1}=\frac{P_2 V_2}{T_2}$
 
 This is a good approximation for most gases under moderate pressure and temperature conditions. 
 
