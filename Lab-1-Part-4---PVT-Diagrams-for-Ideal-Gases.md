@@ -65,7 +65,7 @@ Boyle’s Law states that the volume of a given amount of gas is inversely relat
 <p align="center">
 \text{\LARGE{$ P_{1}V_{1}=P_{2}V_{2} $}}
 
-\LARGE{$P_{1} V_{1} = P_{2} V_{2}$}
+$P_{1} V_{1} = P_{2} V_{2}$
 </p>
 <p align="center">
   <b>Equation 3</b>
