@@ -1,14 +1,3 @@
-\documentclass[12pt]{article}
-\pagestyle{empty}
-
-\usepackage{amssymb}
-\usepackage{amsmath}
-\usepackage[usenames]{color}
-
-\DeclareMathSizes{12}{16}{12}{9}
-
-\begin{document}
-
 # Objectives
 
 * Understand the relationship between Pressure, Volume and Temperature for ideal gases
@@ -73,8 +62,11 @@ From the Ideal Gas Law, one can derive special cases for different processes.
 
 Boyle’s Law states that the volume of a given amount of gas is inversely related to pressure when temperature is constant.
 
+.MathJax_SVG {
+font-size: 110% !important;
+}
 <p align="center">
-\text{\LARGE{$$ P_{1}V_{1}=P_{2}V_{2} $$}}
+\text{\LARGE{$ P_{1}V_{1}=P_{2}V_{2} $}}
 $P_{1} V_{1} = P_{2} V_{2}$
 </p>
 <p align="center">
