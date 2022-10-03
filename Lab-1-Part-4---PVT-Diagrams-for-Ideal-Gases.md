@@ -101,7 +101,7 @@ where n is equal to the number of molecules of gas (or the number of moles).
 Combining Equations 3 – 6:
 
 <p align="center">
-<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/p1v1t1.png" alt="p1v1t1">
+<img width="25%" height="25%" src="https://github.com/MAE221/Thermodynamics-Lab/blob/master/Lab1Part4/p1v1t1.png">
 
 $\frac{P_1 V_1}{T_1}=\frac{P_2 V_2}{T_2}$
 </p>
