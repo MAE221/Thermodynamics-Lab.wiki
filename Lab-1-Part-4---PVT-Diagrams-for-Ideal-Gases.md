@@ -1,3 +1,14 @@
+\documentclass[12pt]{article}
+\pagestyle{empty}
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage[usenames]{color}
+
+\DeclareMathSizes{12}{16}{12}{9}
+
+\begin{document}
+
 # Objectives
 
 * Understand the relationship between Pressure, Volume and Temperature for ideal gases
