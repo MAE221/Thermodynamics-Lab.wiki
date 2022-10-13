@@ -15,8 +15,8 @@
 <!---* [Lab 2: Walkthrough](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-2:-Walkthrough)--->
 * [Lab 3 - Pressure Transducers](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
 * [Lab 4 - PVT Diagrams](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
-* [Lab 5 - Biofuels](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-6---Biofuels)
-* [Lab 6 - Refrigeration/Heat Pump](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5---Refrigeration-Heat-Pump-Cycle) 
+* [Lab 5 - Biofuels](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-5---Biofuels)
+* [Lab 6 - Refrigeration/Heat Pump](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-6---Refrigeration-Heat-Pump-Cycle) 
 * [Lab 7 - Engine assembly](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-7-Engine-Disassembly-Assembly)
 
 ## Programs
