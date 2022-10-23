@@ -13,7 +13,7 @@ Heat of combustion depends on the thermodynamic process and the final combustion
 
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math={\Delta}Q = Q_R - Q_P = U_P - U_R = {\Delta}U_{P-R}">
+https://latex.codecogs.com/svg.image?\Delta&space;Q&space;=&space;Q_R&space;-Q_P&space;=&space;U_P&space;-&space;U_R&space;=&space;\Delta&space;U_{P-R}" title="https://latex.codecogs.com/svg.image?\Delta Q = Q_R -Q_P = U_P - U_R = \Delta U_{P-R}">
 </p>
 <p align="center">
   <b>Equation 1</b>
@@ -23,7 +23,7 @@ Here Q is the total heat and U the total internal energy, and R and p indicate t
 
 <p align="center">
   <img width="25%" height="25%" src="
-https://render.githubusercontent.com/render/math?math={\Delta}Q = Q_R - Q_P = H_P - H_R = {\Delta}H_{P-R}">
+https://latex.codecogs.com/svg.image?\Delta&space;Q&space;=&space;Q_R&space;-Q_P&space;=&space;H_P&space;-&space;H_R&space;=&space;\Delta&space;H_{P-R}" title="https://latex.codecogs.com/svg.image?\Delta Q = Q_R -Q_P = H_P - H_R = \Delta H_{P-R}">
 </p>
 <p align="center">
   <b>Equation 2</b>
@@ -33,7 +33,7 @@ Here H is the total enthalpy, H = U + pV, P is the pressure, and V is the total 
 
 <p align="center">
   <img width="30%" height="30%" src="
-https://render.githubusercontent.com/render/math?math={\Delta}H_{P-R} - {\Delta}U_{P-R} = p(V_P - V_R) = (n_P - n_R)RT">
+https://latex.codecogs.com/svg.image?\Delta&space;H_{P-R}&space;=&space;p(V_P&space;-&space;V_R)&space;=&space;(n_P&space;-&space;n_R)RT" title="https://latex.codecogs.com/svg.image?\Delta H_{P-R} = p(V_P - V_R) = (n_P - n_R)RT">
 </p>
 <p align="center">
   <b>Equation 3</b>
