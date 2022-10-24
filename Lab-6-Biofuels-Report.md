@@ -24,13 +24,13 @@ Abstract should be no longer than a paragraph.
 # Procedure/Methodology (15 points)
 
 1. <b>Explanation of general setup (3 points)</b>. Walk your audience through how your experiments were conducted and using what types of equipment. This is where figures can be useful.
-2. <b>Limitations of the setup (2 points)</b>. Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
-3. <b>Measurement procedure (5 points)</b>. How did you actually take measurements and what was measured? For example, to measure the temperature you need to measure the output voltage of your voltage divider circuit. How does this translate to temperature? 
+2. <b>Measurement procedure (5 points)</b>. How did you actually take measurements and what was measured? For example, to measure the temperature you need to measure the output voltage of your voltage divider circuit. How does this translate to temperature?
+3. <b>Limitations of the setup (2 points)</b>. Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
 4. <b>Useful figures for understanding setup (5 points)</b>. Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
 
 # Results (25 points)
 Present your results in a clear and concise manner. Tables and plots may be appropriate here to better convey results, but you do not need to include every plot created during the lab experiment. This section should include the following: 
-1. <b>Temperature measurements for each fuel (i.e. the temperature before and post combustion).</b> You should include a figure for each measurement with the necessary error bars. Show the temperature difference before and after combustion on the plots. (10 points)
+1. <b>Temperature measurements for each fuel (i.e. the temperature before and post combustion)(10 points).</b> You should include a figure for each measurement with the necessary error bars. Show the temperature difference before and after combustion on the plots.
 2. <b>Calibrated heat capacity of the bomb calorimeter (5 points)</b>. Please include the uncertainty in the measurement.
 3. <b>Calculation of the heat of combustion for each fuel (10 points)</b>. 
 
@@ -46,4 +46,4 @@ Present your results in a clear and concise manner. Tables and plots may be appr
 1. <b>Summary of the experiments (3 points)</b>
 2. <b>Statement on the main results (7 points)</b>. Try to summarize the main points of your results and discussion. You could also discuss the real-world consequences of your results.
 3. <b>Explain how the experiments could be improved (3 points)</b>. Throughout the lab report, your team has acknowledged the shortcomings and sources of error of your experiments, so here is your chance to explain how you think they can be improved. 
-4. <b>Future directions/recommendations for new experiments (2 points)</b>. What other information might we want to know about this or other heat pump cycles, and how might we obtain it? 
+4. <b>Future directions/recommendations for new experiments (2 points)</b>. What other information might we want to know about our fuel, and how might we obtain it? 
