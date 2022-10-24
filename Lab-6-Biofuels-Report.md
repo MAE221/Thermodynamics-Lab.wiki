@@ -19,8 +19,7 @@ Abstract should be no longer than a paragraph.
 # Introduction (20 points)
 
 1. <b>Explanation of the motivation for experiments (5 points)</b>. Convince your audience why it is worth reading your lab report. Try to connect your experiment to a bigger problem that can be solved and is more easily understood by a wider audience.
-2. <b>Explicitly mention the operational principle behind the bomb calorimeter (5 points)</b>
-3. <b>Scientific background (10 points)</b>. Discuss the underlying scientific concepts that are relevant for determining the heat of combustion and producing biofuels. You should cite at least 3 different external sources. 
+2. <b>Scientific background (15 points)</b>. Discuss the underlying scientific concepts that are relevant for determining the heat of combustion and producing biofuels. Explicitly mention the operational principle behind the bomb calorimeter. You should cite at least 3 different external sources. 
 
 # Procedure/Methodology (15 points)
 
