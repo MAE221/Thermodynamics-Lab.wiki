@@ -62,7 +62,7 @@ There are four thermistors located at different points on the heat pump. The col
 * T3, after the condenser: orange
 * T4, after the expansion valve: green
 
-The built-in thermistor circuits will be powered by 5V from your benchtop DC power supply. Connect the thermistor array to the 5V fixed output on the DC power supply and the corresponding ground. Also, connect the photon ground to that same ground. Connect the four thermistor outputs for pins T1, T2, T3, and T4 (large red cables) to the photon pins A0, A1, A2, and A7, respectively. Pin A7 is labeled 'WKP' on the photon.
+The built-in thermistor circuits will be powered by the photon 3.3V power supply. Connect the thermistor array to the photon '3V3' port and the photon ground. Connect the four thermistor outputs for pins T1, T2, T3, and T4 (large red cables) to pins A0, A1, A2, and A7, respectively. Pin A7 is labeled 'WKP' on the photon.
 
 ## Procedure:
 Measure key heat pump parameters at three different mass flow rates, following the descriptions given below. Note that every time there is a change to the mass flow rate, the system will take time to reach a new thermal equilibrium. Take care to only take new measurements once you are satisfied that the system has reached this state. 
