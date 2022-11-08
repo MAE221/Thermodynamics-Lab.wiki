@@ -7,14 +7,14 @@ In this document, your team will discuss the laboratory experiment on biofuels a
 <b>Each team member will be responsible for writing their own Discussion and Conclusion sections. Each individual submission has a maximum page limit of 2 pages. Each student should upload their individual submission through Gradescope before the start of your next lab.</b>
 
 
-# Abstract (10 points)
+# Abstract (8 points)
 Abstract should be no longer than a paragraph.
 
 1. <b>Aim of the lab (5 points)</b>. Try to summarize the motivation and the goal of the experiments in a few sentences.
 
-2. <b>Succinct summary of main results/conclusions (3 points)</b>
+2. <b>Succinct summary of main results/conclusions (2 points)</b>
 
-3. <b>Succinct summary of measurement methods (2 points)</b>
+3. <b>Succinct summary of measurement methods (1 point)</b>
 
 # Introduction (20 points)
 
@@ -28,11 +28,11 @@ Abstract should be no longer than a paragraph.
 3. <b>Limitations of the setup (2 points)</b>. Your setup won't be perfect so try to discuss why. This discussion can also get your team thinking about sources of error in your experiment.
 4. <b>Useful figures for understanding setup (5 points)</b>. Figures are a great way for your audience to follow along with your experiment. However, be careful with how many figures you use as the maximum page limit is only 5 pages.
 
-# Results (25 points)
+# Results (27 points)
 Present your results in a clear and concise manner. Tables and plots may be appropriate here to better convey results, but you do not need to include every plot created during the lab experiment. This section should include the following: 
 1. <b>Temperature measurements for each fuel (i.e. the temperature before and post combustion)(10 points).</b> You should include a figure for each measurement with the necessary error bars. Show the temperature difference before and after combustion on the plots.
 2. <b>Calibrated heat capacity of the bomb calorimeter (5 points)</b>. Please include the uncertainty in the measurement.
-3. <b>Calculation of the heat of combustion for each fuel (10 points)</b>. 
+3. <b>Calculation of the heat of combustion and fuel/air ratio (FAR) for each fuel (12 points)</b>. 
 
 # Discussion (15 points)
 <b>This section will be done by each team member individually and submitted separately.</b>
