@@ -33,7 +33,7 @@ Abstract should be no longer than a paragraph.
 Present your results in a clear and concise manner. Tables and plots may be appropriate here to better convey results, but you do not need to include every plot created during the lab experiment. Any unused p-h and T-s diagrams should be included in an Appendix section. This section should include the following: 
 1. <b>Temperature, pressure, and power measurements for three different mass flow rates (5 points)</b>. You should note the uncertainty in all of these measurements. 
 2. <b>p-h and T-s diagrams (5 points)</b>. Please present these diagrams for at least one mass flow rate and discuss their significance.
-3. <b>Calculation of coefficients of performance (10 points)</b>. Calculate COPs for both refrigeration and heat pump cycles at each mass flow rate. Perform an error analysis.  
+3. <b>Calculation of coefficients of performance (10 points)</b>. Calculate COPs for both refrigeration and heat pump cycles at each mass flow rate.  
 4. <b>Calculation of power use (5 points)</b>. Calculate the power used by the compressor based on your pressure and temperature measurements for each mass flow rate. Compare this result to the wattage measured at the wall socket, and perform an error analysis.
 
 # Discussion (15 points)
